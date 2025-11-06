@@ -41,3 +41,11 @@ app-example
 # generated native folders
 /ios
 /android
+
+# Fichier jar BFG
+bfg-1.15.0.jar
+
+# Fichiers secrets
+serviceAccountKey.json
+old serviceAccountKey.json
+finder-halal-europe-firebase-adminsdk-fbsvc-e86fceaa1c.json
