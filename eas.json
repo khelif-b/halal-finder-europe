@@ -1,0 +1,18 @@
+{
+  "cli": {
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "preview": {
+      "env": {
+        "ANDROID_GOOGLE_SERVICES_FILE": "@androidGoogleServicesFile"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "ANDROID_GOOGLE_SERVICES_FILE": "@androidGoogleServicesFile"
+      }
+    }
+  }
+}

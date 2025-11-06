@@ -1,0 +1,4 @@
+nom,adresse,codepostal,ville,type,tel,porc,alcool,certifiehalal,organismehalal,datevaliditehalal,sallepriere
+Ankara Kepbab,Rue Longarini,69700,Givors,Restaurant,334 72 48 96 00,non,non,oui,AVS,2026,non
+Burger's,Rue Longarini,69700,Givors,Restaurant,334 72 48 96 00,non,non,oui,AVS,2026,non
+Big M,Rue Longarini,69700,Givors,Snack,334 72 48 96 00,non,non,oui,AVS,2026,oui

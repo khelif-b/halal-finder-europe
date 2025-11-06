@@ -1,0 +1,43 @@
+type User @table {
+  displayName: String!
+  email: String
+  photoUrl: String
+  createdAt: Timestamp!
+}
+
+type Location @table {
+  name: String!
+  address: String!
+  latitude: Float!
+  longitude: Float!
+  type: String!
+  phoneNumber: String
+  website: String
+  description: String
+  photoUrl: String
+  createdAt: Timestamp!
+}
+
+type Restaurant @table {
+  location: Location!
+  cuisineType: String!
+  hasHalalCertificate: Boolean!
+  openingHours: String
+  averagePriceRange: String
+}
+
+type Mosque @table {
+  location: Location!
+  hasSeparateWuduAreaForWomen: Boolean!
+  hasSeparatePrayerAreaForWomen: Boolean!
+  prayerTimesSchedule: String
+}
+
+type Review @table {
+  user: User!
+  location: Location!
+  rating: Int!
+  comment: String
+  createdAt: Timestamp!
+  updatedAt: Timestamp!
+}

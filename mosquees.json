@@ -1,0 +1,26 @@
+[
+  {
+    "nom": "Mosquée GMG",
+    "adresse": "Rue Longarini",
+    "codepostal": 69700,
+    "ville": "Givors",
+    "salleprierefemme": "oui",
+    "tel": "334 78 73 73 73"
+  },
+  {
+    "nom": "Mosquée El Badr",
+    "adresse": "Rue Henri Barbuse",
+    "codepostal": 69700,
+    "ville": "Givors",
+    "salleprierefemme": "non",
+    "tel": "334 78 73 73 73"
+  },
+  {
+    "nom": "Mosquée de Lyon",
+    "adresse": "Rue de Bron",
+    "codepostal": 69008,
+    "ville": "Givors",
+    "salleprierefemme": "oui",
+    "tel": "334 78 73 73 73"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "Nom": "Ankara Kepbab",
+    "adresse": "Rue Longarini",
+    "codepostal": 69700,
+    "Ville": "Givors",
+    "type": "Restaurant",
+    "tel": "334 72 48 96 00",
+    "porc": "non",
+    "alcool": "non",
+    "certifiehalal": "oui",
+    "organismehalal": "AVS",
+    "datevaliditehalal": 2026,
+    "sallepriere": "non"
+  },
+  {
+    "Nom": "Burger's",
+    "adresse": "Rue Longarini",
+    "codepostal": 69700,
+    "Ville": "Givors",
+    "type": "Restaurant",
+    "tel": "334 72 48 96 00",
+    "porc": "non",
+    "alcool": "non",
+    "certifiehalal": "oui",
+    "organismehalal": "AVS",
+    "datevaliditehalal": 2026,
+    "sallepriere": "non"
+  },
+  {
+    "Nom": "Big M",
+    "adresse": "Rue Longarini",
+    "codepostal": 69700,
+    "Ville": "Givors",
+    "type": "Snack",
+    "tel": "334 72 48 96 00",
+    "porc": "non",
+    "alcool": "non",
+    "certifiehalal": "oui",
+    "organismehalal": "AVS",
+    "datevaliditehalal": 2026,
+    "sallepriere": "oui"
+  }
+]
