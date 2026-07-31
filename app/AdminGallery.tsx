@@ -10,8 +10,7 @@ import {
   Alert,
 } from "react-native";
 
-// ✅ Corrigé : import depuis la racine du projet
-import { firestore, storage } from "../firebase";
+import { db, storage } from "../firebaseConfig";
 
 import {
   collection,
@@ -25,7 +24,6 @@ export default function AdminGallery() {
   const [images, setImages] = useState<any[]>([]);
   const [loading, setLoading] = useState(false);
 
-  // 🔄 Chargement initial des images
   useEffect(() => {
     fetchImages();
   }, []);
@@ -33,7 +31,7 @@ export default function AdminGallery() {
   const fetchImages = async () => {
     setLoading(true);
     try {
-      const snapshot = await getDocs(collection(firestore, "images"));
+      const snapshot = await getDocs(collection(db, "images"));
       const list: any[] = [];
       snapshot.forEach((docSnap) =>
         list.push({ id: docSnap.id, ...docSnap.data() })
@@ -45,7 +43,6 @@ export default function AdminGallery() {
     setLoading(false);
   };
 
-  // 🗑️ Suppression d'une image
   const handleDelete = async (item: any) => {
     Alert.alert(
       "Confirmer la suppression",
@@ -66,7 +63,7 @@ export default function AdminGallery() {
 
               const storageRef = ref(storage, filePath);
               await deleteObject(storageRef);
-              await deleteDoc(doc(firestore, "images", item.id));
+              await deleteDoc(doc(db, "images", item.id));
 
               setImages((prev) => prev.filter((i) => i.id !== item.id));
               Alert.alert("🗑️ Supprimé avec succès !");
@@ -111,7 +108,6 @@ export default function AdminGallery() {
   );
 }
 
-// --- Styles ---
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: "#FFF8E1", paddingTop: 40 },
   title: {

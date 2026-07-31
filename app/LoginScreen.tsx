@@ -1,8 +1,17 @@
 // app/LoginScreen.tsx
 import React, { useState } from "react";
-import { View, TextInput, Button, Text, StyleSheet, Alert } from "react-native";
-import { signInWithEmailAndPassword } from "firebase/auth";
-import { auth } from "../firebaseConfig";
+import {
+  View,
+  TextInput,
+  Button,
+  Text,
+  StyleSheet,
+  Alert,
+} from "react-native";
+import { signInWithEmailAndPassword, Auth } from "firebase/auth";
+// firebaseConfig est en JS, on tape auth ici
+// eslint-disable-next-line @typescript-eslint/no-var-requires
+const { auth }: { auth: Auth } = require("../firebaseConfig");
 import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 
 // -----------------------------
@@ -19,7 +28,7 @@ type LoginScreenNavigationProp = NativeStackNavigationProp<
 >;
 
 // -----------------------------
-// Écran de connexion
+// Écran de connexion administrateur
 // -----------------------------
 export default function LoginScreen({
   navigation,
@@ -33,6 +42,7 @@ export default function LoginScreen({
 
   const handleLogin = async () => {
     setError(null);
+
     if (!email || !password) {
       Alert.alert("Champs vides", "Veuillez saisir vos identifiants.");
       return;
@@ -55,11 +65,16 @@ export default function LoginScreen({
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Connexion</Text>
+      <Text style={styles.title}>Connexion administrateur</Text>
+
+      <Text style={styles.subtitle}>
+        Cette page est réservée à l’administrateur de l’application.
+        Les utilisateurs n’ont pas besoin de compte pour utiliser l’app.
+      </Text>
 
       <TextInput
         style={styles.input}
-        placeholder="Email"
+        placeholder="Email administrateur"
         value={email}
         onChangeText={setEmail}
         keyboardType="email-address"
@@ -98,6 +113,12 @@ const styles = StyleSheet.create({
   title: {
     fontWeight: "bold",
     fontSize: 24,
+    textAlign: "center",
+    marginBottom: 10,
+  },
+  subtitle: {
+    fontSize: 13,
+    color: "#555",
     textAlign: "center",
     marginBottom: 20,
   },

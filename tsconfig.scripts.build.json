@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmitOnError": false,
+    "outDir": "dist-scripts"
+  },
+  "include": [
+    "scripts/shiaEvents.ts",
+    "scripts/getTodayShiaEvent.ts"
+  ]
+}

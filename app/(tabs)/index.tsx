@@ -1,9 +1,11 @@
 import React from "react";
 import { View, Text, TouchableOpacity, StyleSheet } from "react-native";
 import { useRouter } from "expo-router";
+import { useTranslation } from "react-i18next";
 
 export default function MainTabs() {
   const router = useRouter();
+  const { t } = useTranslation();
 
   return (
     <View style={styles.container}>
@@ -12,7 +14,7 @@ export default function MainTabs() {
         style={styles.menuButton}
         onPress={() => router.push("/restaurants")}
       >
-        <Text style={styles.buttonText}>Restaurants</Text>
+        <Text style={styles.buttonText}>{t("menu.restaurants")}</Text>
       </TouchableOpacity>
 
       {/* Bouton Mosquées */}
@@ -20,7 +22,7 @@ export default function MainTabs() {
         style={styles.menuButton}
         onPress={() => router.push("/mosquees")}
       >
-        <Text style={styles.buttonText}>Mosquées</Text>
+        <Text style={styles.buttonText}>{t("menu.mosques")}</Text>
       </TouchableOpacity>
 
       {/* Bouton Horaires des prières */}
@@ -28,7 +30,7 @@ export default function MainTabs() {
         style={styles.menuButton}
         onPress={() => router.push("/horaires-prieres")}
       >
-        <Text style={styles.buttonText}>Horaires des prières</Text>
+        <Text style={styles.buttonText}>{t("menu.prayerTimes")}</Text>
       </TouchableOpacity>
 
       {/* Bouton Espace Admin - Validation Avis */}
@@ -36,7 +38,7 @@ export default function MainTabs() {
         style={styles.menuButton}
         onPress={() => router.push("/admin/validation-avis")}
       >
-        <Text style={styles.buttonText}>Espace Admin (Avis reçus)</Text>
+        <Text style={styles.buttonText}>{t("menu.adminReviews")}</Text>
       </TouchableOpacity>
     </View>
   );
@@ -51,10 +53,13 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     marginVertical: 10,
     elevation: 3,
+    minWidth: 260,
+    alignItems: "center",
   },
   buttonText: {
     color: "#fff",
     fontSize: 18,
     fontWeight: "bold",
+    textAlign: "center",
   },
 });

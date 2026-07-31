@@ -1,19 +1,130 @@
 rules_version = '2';
-
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // This rule allows anyone with your Firestore database reference to view, edit,
-    // and delete all data in your Firestore database. It is useful for getting
-    // started, but it is configured to expire after 30 days because it
-    // leaves your app open to attackers. At that time, all client
-    // requests to your Firestore database will be denied.
-    //
-    // Make sure to write security rules for your app before that time, or else
-    // all client requests to your Firestore database will be denied until you Update
-    // your rules
+    // ====== FONCTION ADMIN ======
+    // Admin = utilisateur connecté avec l'email kbeghri@gmail.com
+    function isAdmin() {
+      return request.auth != null
+             && request.auth.token.email == "kbeghri@gmail.com";
+    }
+
+    // ========= USERS =========
+    match /users/{doc} {
+      // Lecture : tout le monde peut lire
+      allow read: if true;
+
+      // Création : tout le monde peut créer sa fiche d'inscription
+      allow create: if true;
+
+      // Mise à jour / suppression : uniquement l'admin
+      allow update, delete: if isAdmin();
+    }
+
+    // ========= JANAZAS =========
+    match /janazas/{doc} {
+      // Lecture: tout le monde peut lire
+      allow read: if true;
+
+      // Création / mise à jour / suppression: utilisateur connecté
+      allow create, update, delete: if request.auth != null;
+    }
+
+    // ========= MOSQUEES (données officielles) =========
+    match /mosquees/{doc} {
+      // Lecture: tout le monde peut lire
+      allow read: if true;
+
+      // Seul l'admin peut créer / modifier / supprimer
+      allow create, update, delete: if isAdmin();
+    }
+
+    // ========= RESTAURANTS (données officielles) =========
+    match /restaurants/{doc} {
+      // Tout le monde peut lire
+      allow read: if true;
+
+      // Seul l'admin peut créer / modifier / supprimer
+      allow create, update, delete: if isAdmin();
+    }
+
+    // ========= AVIS =========
+    // Tous les utilisateurs (même non connectés) peuvent créer un avis.
+    // Seul l'admin peut valider (champ "valide") ou supprimer / modifier.
+    match /avis/{doc} {
+      // Lecture : tout le monde peut lire
+      // (ton front peut choisir de n'afficher que les avis validés)
+      allow read: if true;
+
+      // Création : TOUT LE MONDE peut donner un avis,
+      // même sans compte Firebase Auth.
+      allow create: if
+        // restaurant_id requis et de type string non vide
+        request.resource.data.restaurant_id is string
+        && request.resource.data.restaurant_id.size() > 0
+        // Note requise et dans l'intervalle 1..5
+        && request.resource.data.Note is int
+        && request.resource.data.Note >= 1
+        && request.resource.data.Note <= 5
+        // l'utilisateur ne peut pas mettre valide = true
+        && (
+          !('valide' in request.resource.data)
+          || request.resource.data.valide == false
+        );
+
+      // Mise à jour / suppression : uniquement l'admin
+      allow update, delete: if isAdmin();
+    }
+
+    // ========= PROPOSITIONS RESTAURANTS =========
+    match /restaurantProposals/{doc} {
+      // Lecture: admin uniquement (back-office)
+      allow read: if isAdmin();
+
+      // Création: TOUT LE MONDE peut proposer (même sans être connecté)
+      allow create: if true;
+
+      // Validation / refus / suppression: uniquement l'admin
+      allow update, delete: if isAdmin();
+    }
+
+    // ========= PROPOSITIONS MODIFICATIONS RESTAURANTS =========
+    match /suggestions_modifications/{doc} {
+      allow read: if isAdmin();
+      allow create: if true;
+      allow update, delete: if isAdmin();
+    }
+
+    // ========= PROPOSITIONS MODIFICATIONS MOSQUEES =========
+    match /suggestions_modifications_mosquees/{doc} {
+      allow read: if isAdmin();
+      allow create: if true;
+      allow update, delete: if isAdmin();
+    }
+
+    // ========= PROPOSITIONS NOUVELLES MOSQUEES =========
+    match /mosquees_propositions/{doc} {
+      allow read: if isAdmin();
+      allow create: if true;
+      allow update, delete: if isAdmin();
+    }
+
+    // ========= DUAS (ADMIN) =========
+    // Utilisé par app/admin/edit-dua.tsx (collection "duas")
+    match /duas/{doc} {
+      // Lecture : tout le monde peut lire les duas
+      allow read: if true;
+
+      // Création / mise à jour / suppression : uniquement l'admin
+      // (isCurrentUserAdmin côté app doit correspondre à isAdmin() ici)
+      allow create, update, delete: if isAdmin();
+    }
+
+    // ========= AUTRES COLLECTIONS =========
+    // Par défaut, on interdit toute écriture ailleurs
     match /{document=**} {
-      allow read, write: if request.time < timestamp.date(2025, 11, 20);
+      allow read: if true;
+      allow write: if false;
     }
   }
 }

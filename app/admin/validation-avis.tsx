@@ -1,3 +1,4 @@
+// app/admin/validation-avis.tsx
 import React, { useEffect, useState, useCallback } from "react";
 import {
   View,
@@ -8,9 +9,10 @@ import {
   ActivityIndicator,
   Alert,
   Platform,
+  useWindowDimensions,
 } from "react-native";
 import { useRouter } from "expo-router";
-import { getAuth, onAuthStateChanged, User } from "firebase/auth";
+import AsyncStorage from "@react-native-async-storage/async-storage";
 import { db } from "@/firebaseConfig";
 import {
   collection,
@@ -26,8 +28,11 @@ import {
 import * as Notifications from "expo-notifications";
 import * as Device from "expo-device";
 import Constants from "expo-constants";
+import { isCurrentUserAdmin } from "@scripts/adminAccess";
+import { SafeAreaView } from "react-native-safe-area-context";
 
 const ADMIN_EMAILS = ["kbeghri@gmail.com"];
+const USER_EMAIL_KEY = "user_email";
 
 interface CustomExpoConfig {
   extra?: {
@@ -48,39 +53,44 @@ async function registerForPushNotificationsAsync(userId: string) {
     finalStatus = (await Notifications.requestPermissionsAsync()).status;
   }
   if (finalStatus !== "granted") {
-    Alert.alert(
-      "Permission refusée",
-      "Impossible d’obtenir la permission pour les notifications."
-    );
     return;
   }
 
-  const projectId = (Constants.expoConfig as CustomExpoConfig)?.extra?.eas?.projectId;
+  const projectId = (Constants.expoConfig as CustomExpoConfig)?.extra?.eas
+    ?.projectId;
 
-  const token = await Notifications.getExpoPushTokenAsync(
-    projectId ? { projectId } : {}
-  );
+  try {
+    const token = await Notifications.getExpoPushTokenAsync(
+      projectId ? { projectId } : {}
+    );
 
-  const tokensRef = doc(db, "admin_tokens", userId);
-  await setDoc(tokensRef, { token }, { merge: true });
+    const tokensRef = doc(db, "admin_tokens", userId);
+    await setDoc(tokensRef, { token }, { merge: true });
 
-  if (Platform.OS === "android") {
-    await Notifications.setNotificationChannelAsync("default", {
-      name: "default",
-      importance: Notifications.AndroidImportance.MAX,
-      vibrationPattern: [0, 250, 250, 250],
-      lightColor: "#FF231F7C",
-    });
+    if (Platform.OS === "android") {
+      await Notifications.setNotificationChannelAsync("default", {
+        name: "default",
+        importance: Notifications.AndroidImportance.MAX,
+        vibrationPattern: [0, 250, 250, 250],
+        lightColor: "#FF231F7C",
+      });
+    }
+
+    return token;
+  } catch (e) {
+    console.log("[Notifications] Expo token error", e);
+    return;
   }
-  return token;
 }
 
 export default function ValidationAvis() {
-  const [user, setUser] = useState<User | null>(null);
-  const [isAdmin, setIsAdmin] = useState(false);
+  const [isAdmin, setIsAdmin] = useState<boolean | null>(null);
   const [avis, setAvis] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
   const router = useRouter();
+
+  const { width: screenWidth } = useWindowDimensions();
+  const isTablet = screenWidth >= 768;
 
   const fetchAvis = useCallback(async () => {
     setLoading(true);
@@ -88,7 +98,9 @@ export default function ValidationAvis() {
       const q = query(collection(db, "avis"), where("valide", "==", false));
       const qs = await getDocs(q);
       const data: any[] = [];
-      qs.forEach((doc) => data.push({ id: doc.id, ...doc.data() }));
+      qs.forEach((docSnap) =>
+        data.push({ id: docSnap.id, ...docSnap.data() })
+      );
       setAvis(data);
     } catch (error) {
       Alert.alert("Erreur", "Impossible de charger les avis non validés.");
@@ -99,29 +111,40 @@ export default function ValidationAvis() {
   }, []);
 
   useEffect(() => {
-    const auth = getAuth();
-    const unsubscribe = onAuthStateChanged(auth, async (currentUser) => {
-      setUser(currentUser);
-      if (
-        currentUser &&
-        currentUser.email &&
-        ADMIN_EMAILS.includes(currentUser.email)
-      ) {
+    const checkAdminAndInit = async () => {
+      try {
+        const ok = await isCurrentUserAdmin();
+        if (!ok) {
+          setIsAdmin(false);
+          setLoading(false);
+          return;
+        }
+
         setIsAdmin(true);
+
+        const email = await AsyncStorage.getItem(USER_EMAIL_KEY);
+        const emailNorm = email?.trim().toLowerCase() || null;
+        const isAdminEmail = emailNorm && ADMIN_EMAILS.includes(emailNorm);
+
+        if (isAdminEmail) {
+          await registerForPushNotificationsAsync("admin-" + emailNorm);
+        }
+
         await fetchAvis();
-        await registerForPushNotificationsAsync(currentUser.uid);
-      } else {
+      } catch (e) {
+        console.error("Erreur check admin/avis:", e);
         setIsAdmin(false);
         setLoading(false);
       }
-    });
-    return () => unsubscribe();
+    };
+
+    checkAdminAndInit();
   }, [fetchAvis]);
 
   const handleValidate = async (id: string) => {
     try {
       await updateDoc(doc(db, "avis", id), { valide: true });
-      Alert.alert("Validé ✅", "L’avis a été publié avec succès.");
+      Alert.alert("Validé ✅", "L'avis a été publié avec succès.");
       await fetchAvis();
     } catch (error) {
       console.error("Erreur validation :", error);
@@ -141,7 +164,7 @@ export default function ValidationAvis() {
           onPress: async () => {
             try {
               await deleteDoc(doc(db, "avis", id));
-              Alert.alert("Supprimé 🗑️", "L’avis a été supprimé.");
+              Alert.alert("Supprimé 🗑️", "L'avis a été supprimé.");
               await fetchAvis();
             } catch (error) {
               console.error("Erreur suppression :", error);
@@ -155,13 +178,18 @@ export default function ValidationAvis() {
 
   const renderAvis = ({ item }: { item: any }) => (
     <View style={styles.card}>
-      <Text style={styles.nom}>{item.nom_utilisateur || "Utilisateur inconnu"}</Text>
+      <Text style={styles.nom}>
+        {item.nom_utilisateur || "Utilisateur inconnu"}
+      </Text>
       <Text style={styles.note}>Note : {item.note}/10</Text>
       <Text style={styles.commentaire}>{item.commentaire}</Text>
       {item.facture_url && (
         <TouchableOpacity
           onPress={() =>
-            router.push({ pathname: "/ajout-avis", params: { image: item.facture_url } })
+            router.push({
+              pathname: "/ajout-avis",
+              params: { image: item.facture_url },
+            })
           }
         >
           <Text style={styles.link}>Voir la facture 🧾</Text>
@@ -184,58 +212,112 @@ export default function ValidationAvis() {
     </View>
   );
 
-  if (!user) {
+  if (isAdmin === null) {
     return (
-      <View style={styles.container}>
-        <Text style={styles.title}>Connexion requise pour accéder à l'administration</Text>
-      </View>
+      <SafeAreaView style={styles.container} edges={["top", "left", "right"]}>
+        <View
+          style={[
+            styles.inner,
+            isTablet && { maxWidth: 720, width: "100%", alignSelf: "center" },
+          ]}
+        >
+          <View style={styles.loadingCenter}>
+            <ActivityIndicator size="large" color="#4CAF50" />
+          </View>
+        </View>
+      </SafeAreaView>
     );
   }
 
   if (!isAdmin) {
     return (
-      <View style={styles.container}>
-        <Text style={styles.title}>Accès réservé aux administrateurs</Text>
-      </View>
+      <SafeAreaView
+        style={styles.container}
+        edges={["top", "bottom", "left", "right"]}
+      >
+        <View
+          style={[
+            styles.inner,
+            isTablet && { maxWidth: 720, width: "100%", alignSelf: "center" },
+          ]}
+        >
+          <View style={styles.loadingCenter}>
+            <Text style={styles.title}>
+              Connexion requise pour accéder à l'administration
+            </Text>
+            <TouchableOpacity
+              style={styles.returnButton}
+              onPress={() => router.back()}
+            >
+              <Text style={styles.returnText}>Retour</Text>
+            </TouchableOpacity>
+          </View>
+        </View>
+      </SafeAreaView>
     );
   }
 
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>Validation des avis en attente 🕓</Text>
-      {loading ? (
-        <ActivityIndicator size="large" color="#4CAF50" style={{ marginTop: 30 }} />
-      ) : avis.length === 0 ? (
-        <Text style={styles.noAvis}>Aucun avis en attente 📭</Text>
-      ) : (
-        <FlatList
-          data={avis}
-          keyExtractor={(item) => item.id}
-          renderItem={renderAvis}
-          contentContainerStyle={styles.flatListContent}
-        />
-      )}
+    <SafeAreaView
+      style={styles.container}
+      edges={["top", "bottom", "left", "right"]}
+    >
+      <View
+        style={[
+          styles.inner,
+          isTablet && { maxWidth: 720, width: "100%", alignSelf: "center" },
+        ]}
+      >
+        <Text style={styles.title}>Validation des avis en attente 🕓</Text>
 
-      <View style={styles.bottomContainer}>
-        <TouchableOpacity
-          style={styles.returnButton}
-          onPress={() => router.back()}
-        >
-          <Text style={styles.returnText}>Retour</Text>
-        </TouchableOpacity>
+        {loading ? (
+          <View style={styles.loadingCenter}>
+            <ActivityIndicator size="large" color="#4CAF50" />
+          </View>
+        ) : avis.length === 0 ? (
+          <Text style={styles.noAvis}>Aucun avis en attente 📭</Text>
+        ) : (
+          <FlatList
+            data={avis}
+            keyExtractor={(item) => item.id}
+            renderItem={renderAvis}
+            contentContainerStyle={styles.flatListContent}
+          />
+        )}
+
+        <View style={styles.bottomContainer}>
+          <TouchableOpacity
+            style={styles.returnButton}
+            onPress={() => router.back()}
+          >
+            <Text style={styles.returnText}>Retour</Text>
+          </TouchableOpacity>
+        </View>
       </View>
-    </View>
+    </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#FFFDE7", padding: 16 },
+  container: {
+    flex: 1,
+    backgroundColor: "#FFFDE7",
+  },
+  inner: {
+    flex: 1,
+    padding: 16,
+  },
   title: {
     fontSize: 22,
     fontWeight: "bold",
     textAlign: "center",
     color: "#4E342E",
     marginBottom: 20,
+  },
+  loadingCenter: {
+    flex: 1,
+    justifyContent: "center",
+    alignItems: "center",
   },
   card: {
     backgroundColor: "#FFF",
@@ -253,10 +335,20 @@ const styles = StyleSheet.create({
   note: { fontSize: 14, color: "#4E342E", marginTop: 4 },
   commentaire: { fontSize: 14, color: "#555", marginTop: 8 },
   link: { color: "#1E88E5", marginTop: 10, textDecorationLine: "underline" },
-  actions: { flexDirection: "row", justifyContent: "space-between", marginTop: 15 },
+  actions: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    marginTop: 15,
+  },
   button: { paddingVertical: 10, paddingHorizontal: 20, borderRadius: 8 },
   buttonText: { color: "#fff", fontWeight: "bold", fontSize: 15 },
-  noAvis: { textAlign: "center", color: "#666", fontStyle: "italic", marginTop: 50, fontSize: 16 },
+  noAvis: {
+    textAlign: "center",
+    color: "#666",
+    fontStyle: "italic",
+    marginTop: 50,
+    fontSize: 16,
+  },
   flatListContent: {
     paddingVertical: 15,
   },

@@ -1,0 +1,32 @@
+{
+  "cli": {
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "ANDROID_GOOGLE_SERVICES_FILE": "@androidGoogleServicesFile"
+      }
+    },
+    "preview": {
+      "env": {
+        "ANDROID_GOOGLE_SERVICES_FILE": "@androidGoogleServicesFile"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "ANDROID_GOOGLE_SERVICES_FILE": "@androidGoogleServicesFile"
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "ascAppId": "6758450862"
+      }
+    }
+  }
+}

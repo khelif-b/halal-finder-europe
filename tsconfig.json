@@ -2,32 +2,39 @@
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
     "target": "esnext",
-    "lib": ["dom", "esnext"],
+    "lib": ["esnext"],
     "allowJs": true,
     "skipLibCheck": true,
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
     "strict": true,
     "forceConsistentCasingInFileNames": true,
-
-    "module": "NodeNext",
-    "moduleResolution": "NodeNext",
-
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
     "jsx": "react-native",
     "types": ["react", "react-native"],
-
-    "baseUrl": ".",
+    "ignoreDeprecations": "6.0",
     "paths": {
-      "@/components/*": ["app/components/*"],
-      "@/hooks/*": ["hooks/*"],
-      "@/constants/*": ["app/constants/*"],
-      "@/firebaseConfig": ["firebaseConfig.ts"],
-      "@/*": ["./*"]
+      "@/components/*": ["./app/components/*"],
+      "@/hooks/*": ["./hooks/*"],
+      "@/constants/*": ["./app/constants/*"],
+      "@/firebaseConfig": ["./firebaseConfig.js"],
+      "@/*": ["./"],
+      "@utils/*": ["./scripts/utils/*"],
+      "@models/*": ["./scripts/types/*"],
+      "@scripts/*": ["./scripts/*"]
     }
   },
-  "include": ["**/*.ts", "**/*.tsx", "firebase.json", "declarations.d.ts"],
+  "include": [
+    "app",
+    "hooks",
+    "scripts",
+    "index.ts",
+    "index.tsx",
+    "firebase.json",
+    "declarations.d.ts",
+    "firebaseConfig.js"
+  ],
   "exclude": ["node_modules"]
 }

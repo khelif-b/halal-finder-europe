@@ -28,7 +28,7 @@ export default function HomeScreen({
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Bienvenue sur Finder Halal Europe !</Text>
+      <Text style={styles.title}>Bienvenue sur Halal Vibe !</Text>
       <Button title="Se déconnecter" onPress={handleLogout} />
     </View>
   );

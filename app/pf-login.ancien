@@ -1,0 +1,165 @@
+// app/pf-login.tsx
+import React, { useState } from "react";
+import {
+  View,
+  TextInput,
+  Button,
+  Text,
+  StyleSheet,
+  Alert,
+  TouchableOpacity,
+} from "react-native";
+import { useRouter } from "expo-router";
+import {
+  Auth,
+  signInWithEmailAndPassword,
+} from "firebase/auth";
+// eslint-disable-next-line @typescript-eslint/no-var-requires
+const { auth }: { auth: Auth } = require("../firebaseConfig");
+import { doc, getDoc } from "firebase/firestore";
+import { db } from "../firebaseConfig";
+
+type UserDoc = {
+  role?: string;
+  displayName?: string;
+  email?: string;
+};
+
+export default function PfLoginScreen() {
+  const router = useRouter();
+
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [errorText, setErrorText] = useState<string | null>(null);
+  const [loading, setLoading] = useState(false);
+
+  const handleLogin = async () => {
+    setErrorText(null);
+
+    if (!email || !password) {
+      Alert.alert("Champs vides", "Veuillez saisir vos identifiants.");
+      return;
+    }
+
+    setLoading(true);
+    try {
+      const cred = await signInWithEmailAndPassword(
+        auth,
+        email.trim().toLowerCase(),
+        password
+      );
+
+      const ref = doc(db, "users", cred.user.uid);
+      const snap = await getDoc(ref);
+
+      if (!snap.exists()) {
+        setErrorText(
+          "Compte non configuré dans la base utilisateurs. Contactez l'administrateur."
+        );
+        return;
+      }
+
+      const data = snap.data() as UserDoc;
+      const role = (data.role || "").toLowerCase();
+
+      if (role !== "pompes_funebres" && role !== "admin") {
+        setErrorText("Accès réservé aux pompes funèbres.");
+        return;
+      }
+
+      // Connexion OK + rôle OK → on envoie vers le menu PF
+      router.replace("/duas/pompes-funebres");
+    } catch (e: any) {
+      console.log("Erreur connexion PF:", e);
+      if (e.code === "auth/invalid-credential") {
+        setErrorText("Identifiants incorrects.");
+      } else {
+        setErrorText(e.message || "Erreur de connexion.");
+      }
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const handleBack = () => {
+    router.back();
+  };
+
+  return (
+    <View style={styles.container}>
+      <Text style={styles.title}>Connexion pompes funèbres</Text>
+
+      <TextInput
+        style={styles.input}
+        placeholder="Email"
+        value={email}
+        onChangeText={setEmail}
+        keyboardType="email-address"
+        autoCapitalize="none"
+      />
+
+      <TextInput
+        style={styles.input}
+        placeholder="Mot de passe"
+        value={password}
+        onChangeText={setPassword}
+        secureTextEntry
+      />
+
+      {errorText && <Text style={styles.errorText}>{errorText}</Text>}
+
+      <Button
+        title={loading ? "Connexion..." : "Se connecter"}
+        onPress={handleLogin}
+        disabled={loading}
+      />
+
+      <TouchableOpacity style={styles.backBtn} onPress={handleBack}>
+        <Text style={styles.backBtnText}>Retour</Text>
+      </TouchableOpacity>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: "center",
+    padding: 20,
+    backgroundColor: "#FFFDE7",
+  },
+  title: {
+    fontWeight: "bold",
+    fontSize: 22,
+    textAlign: "center",
+    marginBottom: 24,
+    color: "#4E342E",
+  },
+  input: {
+    borderWidth: 1,
+    borderColor: "#ccc",
+    padding: 10,
+    marginVertical: 8,
+    borderRadius: 8,
+    fontSize: 16,
+    backgroundColor: "#fff",
+  },
+  errorText: {
+    color: "red",
+    textAlign: "center",
+    marginBottom: 10,
+  },
+  backBtn: {
+    marginTop: 16,
+    alignSelf: "center",
+    backgroundColor: "#FFEB3B",
+    paddingHorizontal: 28,
+    paddingVertical: 10,
+    borderRadius: 20,
+  },
+  backBtnText: {
+    color: "#000",
+    fontWeight: "600",
+    fontSize: 14,
+  },
+});

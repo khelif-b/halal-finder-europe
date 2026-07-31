@@ -1,0 +1,25 @@
+// tsconfig.seed.json
+{
+  "ts-node": {
+    "transpileOnly": true,
+    "moduleTypes": {
+      "scripts/seed-*.ts": "cjs"
+    }
+  },
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "es2020",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true
+  },
+  "include": [
+    "scripts/seed-duas-ramadan-shia.ts",
+    "scripts/seed-shia-grandes-duas.ts",
+    "scripts/seed-shia-quotidiennes-duas.ts",
+    "data/**/*",
+    "firebaseConfig.ts"
+  ]
+}

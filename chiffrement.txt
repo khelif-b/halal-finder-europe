@@ -1,0 +1,3 @@
+je n'utilises pas de chiffrement soumis à autorisation spéciale, car :
+
+J'utilises uniquement HTTPS, Firebase, etc. → c’est considéré comme du chiffrement standard fourni par les OS / services, pas du chiffrement propriétaire.

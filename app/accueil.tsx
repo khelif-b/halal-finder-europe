@@ -443,7 +443,15 @@ export default function Accueil() {
     onPress: () => router.push("/jeux"),
     allowWrap: true,
   });
-
+  menuButtons.push({
+    key: "gps_carte",
+    label: "Restos+Mosquées sur Carte Map",
+    icon: undefined,
+    onPress: () => router.push("/gps/carte"),
+    allowWrap: true,
+    showNewBadge: true,
+  });
+  
   const horizontalPaddingTotal = 24;
   const buttonWidth = Math.min(220, (screenWidth - horizontalPaddingTotal) / 2);
     const renderStatusBanner = () => {

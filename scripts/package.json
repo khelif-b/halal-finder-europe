@@ -1,3 +1,16 @@
 {
-  "type": "module"
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "geocode": "npm run build && node dist/geocode-firestore.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "firebase-admin": "^14.2.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
 }

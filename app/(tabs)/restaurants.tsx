@@ -1,15 +1,6 @@
 import React from "react";
-import { View, Text, StyleSheet } from "react-native";
+import RestaurantsScreen from "../restaurants";
 
-export default function RestaurantsScreen() {
-  return (
-    <View style={styles.container}>
-      <Text style={styles.text}>Page Restaurants</Text>
-    </View>
-  );
+export default function RestaurantsTabScreen() {
+  return <RestaurantsScreen />;
 }
-
-const styles = StyleSheet.create({
-  container: { flex: 1, justifyContent: "center", alignItems: "center" },
-  text: { fontSize: 24, fontWeight: "bold", color: "#4CAF50" },
-});

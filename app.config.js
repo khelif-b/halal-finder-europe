@@ -5,7 +5,7 @@ export default {
     scheme: "halalvibe",
 
     // Version marketing (visible sur les stores)
-    version: "1.2.7",
+    version: "1.2.8",
 
     orientation: "portrait",
     platforms: ["ios", "android", "web"],
@@ -24,7 +24,7 @@ export default {
       googleServicesFile: "./GoogleService-Info.plist",
       bundleIdentifier: "com.kbeghri.halalfinder",
       // Numéro de build iOS incrémenté
-      buildNumber: "29",
+      buildNumber: "30",
       sound: true,
       infoPlist: {
         NSLocationWhenInUseUsageDescription:
@@ -36,7 +36,7 @@ export default {
     android: {
       package: "com.kbeghri.halalfinder.android",
       // versionCode incrémenté
-      versionCode: 46,
+      versionCode: 47,
       adaptiveIcon: {
         foregroundImage: "./app/logo.jpg",
         backgroundColor: "#FFE082",
@@ -67,7 +67,7 @@ export default {
     },
 
     plugins: [
-      "expo-router",               // <-- ajouté
+      "expo-router",
       "expo-localization",
       "expo-asset",
       "@react-native-community/datetimepicker",

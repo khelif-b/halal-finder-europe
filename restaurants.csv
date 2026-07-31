@@ -1,4 +1,920 @@
-nom,adresse,codepostal,ville,type,tel,porc,alcool,certifiehalal,organismehalal,datevaliditehalal,sallepriere
-Ankara Kepbab,Rue Longarini,69700,Givors,Restaurant,334 72 48 96 00,non,non,oui,AVS,2026,non
-Burger's,Rue Longarini,69700,Givors,Restaurant,334 72 48 96 00,non,non,oui,AVS,2026,non
-Big M,Rue Longarini,69700,Givors,Snack,334 72 48 96 00,non,non,oui,AVS,2026,oui
+﻿osm_id;name;address;postcode;city;country;phone;amenity;cuisine;diet_halal;lat;lon
+node/30023735;Arena Balkan Bäckerei;59b Sophienstraße;76133;Karlsruhe;France;;restaurant;;yes;49.0074415;8.3882024
+node/48941531;Tripple M American Dinner;3 Unterländer Straße;70435;Stuttgart;France;+49 800 20207702;restaurant;burger;yes;48.8313544;9.1739784
+node/91277389;City Kebap;62 Robert-Bosch-Straße;61184;Karben;France;+49 6039 1821;fast_food;kebab;yes;50.2332668;8.7571785
+node/241793430;FelFela;99 Worringer Straße;40210;Düsseldorf;Allemagne;+49 176 87915188;fast_food;"arab;egyptian";only;51.2232697;6.7951772
+node/247609458;McDonald's;3-5 Große Friedberger Straße;60313;Frankfurt am Main;Allemagne;+49 69 292782;fast_food;burger;yes;50.114882;8.6862027
+node/256709760;Chiko's Grill;7 Ludwigstraße;63739;Aschaffenburg;France;;fast_food;"cevape;burger";yes;49.9797871;9.1428998
+node/276383032;Kebap-Treff;11 Bahnhofstraße;78120;Furtwangen im Schwarzwald;France;+4977233093;fast_food;"kebab;pizza";yes;48.0493965;8.2065548
+node/283313010;Safran Persisch-Afghanische Spezialitäten;11 M2;68161;Mannheim;France;+49 621 43754003;restaurant;"afghan;persian";yes;49.4854727;8.4659529
+node/286876581;Agora bei Schatzi;294 Endenicher Straße;53121;Bonn;Allemagne;;fast_food;turkish;yes;50.7263113;7.0714912
+node/292011342;Werdener Imbiss;15 Abteistraße;45239;Essen;Allemagne;;fast_food;"turkish;fast_food;kebab";yes;51.3876772;7.0017028
+node/292403541;Chef Makloub;66a Kaiserstraße;76133;Karlsruhe;Allemagne;;fast_food;;yes;49.0096927;8.404974
+node/299016645;Restaurant Chef Sinan;49 Schröcker Straße;35043;Marburg;Allemagne;;restaurant;;yes;50.7829582;8.8304782
+node/299287208;Döner House;119 Heerstraße;53111;Bonn;Allemagne;+49 1638 463881;fast_food;kebab;yes;50.738734;7.0917025
+node/300949191;Museum;2 Zollernstraße;72379;Hechingen;Allemagne;+49 7471 6201710;restaurant;indian;yes;48.3497561;8.9625068
+node/301612142;Chada Thai;24 Richard-Wagner-Straße;79104;Freiburg im Breisgau;France;+49 761 88157905;restaurant;thai;yes;48.010807;7.8632512
+node/315987043;Mezzo Di Pasta;3 Avenue Alsace Lorraine;38000;Grenoble;France;+33 9 62 50 46 86;fast_food;pasta;yes;45.1888344;5.7224195
+node/318377873;Nazar;100 Kölnstraße;53111;Bonn;France;+49 228 97 68 563;fast_food;kebab;yes;50.7421943;7.0954466
+node/323980802;Ashford Pizza & Kebab House;25-27 Tufton Street;;Ashford;France;+44 1233 660 660;fast_food;"kebab;pizza";yes;51.1484202;0.8715743
+node/366555750;King of Döner & Pizza;14 Ulmer Straße;73066;Uhingen;Allemagne;+49 7161 8082604;fast_food;kebab;yes;48.7064002;9.5854051
+node/369343682;Star Kebap;13 Ulmer Straße;73066;Uhingen;Allemagne;+49 7161 352336;fast_food;kebab;yes;48.7066086;9.5850128
+node/379770044;World of Kebap;55 a Dormagener Straße;50129;Bergheim;Allemagne;+49 178 9236764;fast_food;"kebab;pizza";yes;50.9813735;6.671096
+node/384464154;Stern Kebap;43/1 Färberstraße;78050;Villingen-Schwenningen;France;+49 7721 4080096;fast_food;"kebab;pizza";yes;48.0575361;8.4597876
+node/411747269;Helal Kebap Haus;13 Landgraf-Georg-Straße;64283;Darmstadt;Allemagne;;fast_food;kebab;yes;49.8730349;8.6579846
+node/412408908;Öz Urfa Grillhaus;50 Wilhelmstraße;74074;Heilbronn;France;+49 7131 9190525;fast_food;"kebab;turkish";yes;49.1337988;9.218431
+node/415651493;Burger King;2 Saint Honoré;2000;;France;+4132 721 07 29;fast_food;burger;yes;46.9908031;6.930824
+node/417690985;Dino Imbiss;37 Bonner Talweg;53113;Bonn;France;+49 228 5507745;fast_food;"pizza;kebab";yes;50.7261259;7.101581
+node/440970718;FOOD BROTHER;28 Herzogstraße;42103;Wuppertal;Allemagne;+49202 87053848;fast_food;burger;yes;51.2573079;7.1434178
+node/443346927;Kebap 98 Pizza;57b Nieder-Ramstädter Straße;64287;Darmstadt;Allemagne;;fast_food;;only;49.8686616;8.6625654
+node/444526125;Mahmoud's;3 Heugasse;69117;Heidelberg;Allemagne;+49 172 4604441;fast_food;arab;yes;49.4113938;8.7078168
+node/444849703;Alladin Grill;8 Hoffmeisterstraße;58802;Balve;Allemagne;;fast_food;turkish;yes;51.329804;7.8620982
+node/452603578;Eventa Grillhaus;128 Gemarkenstraße;45147;Essen;Allemagne;+49 201 37641398;fast_food;"kebab;pizza";yes;51.4404593;6.9874425
+node/480444156;Kebab Haus;35 Vohwinkeler Straße;42329;Wuppertal;Allemagne;;fast_food;kebab;yes;51.2298851;7.0668995
+node/480444174;Ararat Grill;12 Kaiserstraße;42329;Wuppertal;France;;fast_food;;yes;51.2312886;7.0708935
+node/485812918;Pizzeria Schaulin und Döner Gaststätte;57 Rheinfelser Straße;35625;Hüttenberg;Allemagne;+49 6441 4491944;fast_food;"kebab;pizza";yes;50.5047243;8.5479997
+node/521313075;Amara Schlemmer Stüble;37 Engelbergerstraße;79106;Freiburg im Breisgau;France;+49 761 1567326;fast_food;"kebab;pizza";yes;47.9968265;7.8351752
+node/526339378;My Kebap House;11 Erbacher Straße;64283;Darmstadt;Allemagne;+49 6151 7873500;restaurant;kebab;yes;49.8743223;8.6625413
+node/565516793;Meti Thai;592 Brücker Mauspfad;51109;Köln;Allemagne;+49 221 89060555;restaurant;thai;yes;50.947197;7.0803369
+node/566662048;Chillies Grill;7B-7C St Georges Circus;SE1 6HS;London;France;;restaurant;"burger;curry;wrap";only;51.4983886;-0.1048227
+node/569979434;Kahler Kebab Haus;36 Aschaffenburger Straße;63796;Kahl am Main;Allemagne;;fast_food;kebab;yes;50.065219;9.0052715
+node/570762036;Alpatraa;9 Berneckstraße;78713;Schramberg;France;+49 1764 762 1930;fast_food;"turkish;jordanian";yes;48.2231675;8.3852104
+node/570886001;Ristorante Fornelli;34 Jakobstraße;54290;Trier;Allemagne;+49 651 43385;restaurant;italian;only;49.7571838;6.6411484
+node/582458403;Restaurante Turco Lal Ali;Valentin de Foronda zidorra;01010;Vitoria-Gasteiz;France;+34 945 19 75 04;fast_food;kebab;yes;42.8570732;-2.6955187
+node/599513428;Caffé Vito;12 Rue des Archives;75004;Paris;France;+33 1 42 74 08 84;restaurant;italian;yes;48.8576092;2.3546532
+node/601113500;Ristorante Da Pino;3 Altmarkt;58332;Schwelm;France;+49 2336 1 36 23;restaurant;"pizza;italian";yes;51.2835975;7.2925343
+node/639362512;Peking Garden;47 Bahnhofstrasse;8600;Dübendorf;Suisse;+41 44 822 18 28;restaurant;asian;yes;47.3992293;8.6211314
+node/660189647;Jean le Croquant - Gamebtta;19 Avenue Georges Clemenceau;34000;Montpellier;France;;fast_food;"croque-monsieur;bières;french;sandwich";yes;43.6039238;3.8732182
+node/677577534;Il Maestro;152 Berger Straße;60385;Frankfurt am Main;France;+49 69 434073;restaurant;pizza;yes;50.124199;8.7041799
+node/677967628;Sama Beyrouth;26 Rue Saint-Denis;75001;Paris;France;+33951874901;fast_food;international;yes;48.8598999;2.3482192
+node/691721089;La Boule Maître Kebabier;118 Rue Saint-Denis;75002;Paris;France;;fast_food;kebab;yes;48.8644934;2.3502995
+node/722231692;Euro Fried Chicken;60 Boulevard de Sébastopol;;;France;;fast_food;chicken;yes;48.863552;2.3513197
+node/737818165;Belek Restaurant;Kölner Straße;51702;Bergneustadt;France;+49 2261 9476942;fast_food;fast_food;only;51.0202861;7.6478909
+node/747035354;Ashourya;26 Cours Julien;13006;Marseille;France;+33 4 65 95 21 38;restaurant;syrian;yes;43.2952729;5.3824967
+node/760000836;Remo;48 Brabanter Straße;41849;Wassenberg;France;+49 2432 9347577;fast_food;kebab;yes;51.102464;6.1829139
+node/817339707;Chicken Queen;7 Place de l'Éperon;;;France;;fast_food;;yes;48.0052083;0.1951273
+node/840870728;Le Confidentiel;6 Rue Robert Estienne;;;France;+33 1 53 76 37 38;restaurant;;yes;48.8686735;2.3050032
+node/853620308;Smashys;21 Jülicher Straße;52070;Aachen;France;+49 241 95789988;fast_food;burger;yes;50.7788793;6.0969478
+node/854802552;Tayebat;82 Jülicher Straße;52070;Aachen;Allemagne;+49 241 41238667;fast_food;"lebanese;arab";yes;50.7804445;6.1016533
+node/858881950;Bushof Kebab's;Peterstraße;52062;Aachen;France;;fast_food;"kebab;sandwich";yes;50.7769516;6.0909675
+node/903428085;Grillstation Nied Kirche;Mainzer Landstraße;65934;Frankfurt am Main;France;;fast_food;chicken;yes;50.0983696;8.5668393
+node/912555028;Le Villars;29 Avenue du Général Leclerc;;;France;;fast_food;kebab;yes;46.5618004;3.3380449
+node/913551573;Fø Pizza;25 Rue Françoise Dolto;75013;Paris;France;+33 1 43 40 37 20;restaurant;pizza;yes;48.8283892;2.3805802
+node/942793880;Arbil Restaurant;2 Rohrbacher Straße;69115;Heidelberg;Allemagne;;fast_food;turkish;yes;49.4086793;8.6922677
+node/944510123;Coté Jardin;405 Promenade des Anglais;;Nice;France;+33 4 97 07 92 97;fast_food;sandwich;yes;43.669004;7.2176632
+node/959803541;BUGGI Döner & Pizza;54 Bugginger Straße;79114;Freiburg im Breisgau;France;+497615197198;fast_food;"pizza;kebab";yes;47.9976844;7.8068658
+node/981249478;Central Grill;12 Große Bleiche;55116;Mainz;France;;fast_food;"turkish;pizza;burger";yes;50.0009492;8.2651253
+node/992606398;Oriental Grill;24 Passagehof;76133;Karlsruhe;France;;restaurant;turkish;yes;49.0107005;8.3959383
+node/1017046017;Tele-Pizza;6-12 Fritz-Vomfelde-Straße;40547;Düsseldorf;Allemagne;+49 211 5228960;fast_food;pizza;yes;51.239288;6.7346128
+node/1048679676;Oriental Grill;11 Marktplatz;78054;Villingen-Schwenningen;Allemagne;+49 7720 9970808;fast_food;"pizza;kebab";yes;48.0662271;8.536197
+node/1097197487;Kaschmir-Tandoori;59 Rohrbacher Straße;69115;Heidelberg;Allemagne;;fast_food;indian;yes;49.4028381;8.6919577
+node/1164061952;Selman Döner & Pizza;58 Kaiser-Wilhelm-Straße;67059;Ludwigshafen am Rhein;France;"+49 163 4592480; +49 176 34189341";fast_food;"kebab;pizza";yes;49.4788523;8.4430684
+node/1203374441;Popular Pizza;50 Smedenstraat;8000;Rugge;France;;restaurant;pizza;yes;51.2054761;3.214445
+node/1249709954;Manolya Kebab;2 Petite Rue du Vieux Marché aux Vins;67000;Strasbourg;France;+33388226060;fast_food;kebab;yes;48.5839576;7.7411228
+node/1278434369;Istanbul Saronno;140/A Via Varese;21047;Saronno;France;+39296705985;fast_food;kebab;yes;45.625767;9.0251917
+node/1317826609;Le Lyonnais;7 Rue du Professeur Joseph Nicolas;69008;Lyon;France;+33 4 78 76 21 93;fast_food;"burger;pasta;sandwich";yes;45.7348485;4.8823988
+node/1319371306;Spitz;8 Sterntorbrücke;53111;Bonn;Allemagne;;restaurant;;yes;50.7368285;7.0970748
+node/1359653262;Oriento;6 Rastpfuhl;66113;Saarbrücken;Allemagne;+49 681 99274300;fast_food;"falafel;kebab;pasta;pita;pizza;salad;sandwich;schnitzel";yes;49.2513864;6.9630361
+node/1370513106;New Marahaja Grill;16 Rue Jesse Owens;93200;Saint-Denis;France;+33 148211414;restaurant;"indian;pakistani";yes;48.9252957;2.3648052
+node/1375695925;My Burger;9 Kappenstraße;66111;Saarbrücken;Allemagne;+49 681 6860 1476;restaurant;burger;yes;49.2331786;6.9969131
+node/1376125524;Snack Millenium;2B Rue des Boucheries;25000;Besançon;France;+33984101865;fast_food;kebab;yes;47.2395761;6.0214655
+node/1390996981;Damasca;4 Entenanger;;;France;+49 561 202 700 50;fast_food;"syrian;falafel;kebab";yes;51.3152422;9.4999838
+node/1416343862;Buffet & Bistro;13 Furtwänglerstraße;69121;Heidelberg;Allemagne;+49 6221 6590011;fast_food;kebab;yes;49.4212552;8.6802799
+node/1418667941;Pizza Family;10 Rue de Dijon;;;France;+33 9 81 55 70 38;restaurant;pizza;yes;48.8355297;2.3861736
+node/1449608619;Maxim Grill;2 Bahnhofsplatz;58644;Iserlohn;Allemagne;;fast_food;kebab;only;51.3731955;7.6926301
+node/1472194129;Chez Mex;Route de Landrecies;59720;Louvroil;France;+33 3 27 65 80 36;restaurant;"pizza;burger;sandwich;ice_cream;steak_house;friture";yes;50.2571548;3.9524557
+node/1484809618;Marrakech;3 Steinweg;34117;Kassel;France;;restaurant;moroccan;yes;51.3137964;9.4995358
+node/1485287818;Grill Haus;8 Am Propsthof;53121;Bonn;Allemagne;;fast_food;;yes;50.7398815;7.0749183
+node/1526751314;Best Döner/Pizza-Haus;16h Elbinger Straße;76139;Karlsruhe;Allemagne;+49 721 3548415;fast_food;"kebab;pizza";yes;49.0416752;8.4434428
+node/1535166613;Chamas Tacos;46 Rue de Paris;03200;;France;;fast_food;french_tacos;yes;46.1264378;3.4268371
+node/1568529879;Döneria Ikram;1 Rather Kreuzweg;40472;Düsseldorf;Allemagne;+4921143716666;fast_food;"turkish;kebab";yes;51.2622878;6.8098757
+node/1592198767;Stern Pizzaria;29 Mintropstraße;40215;Düsseldorf;Allemagne;;fast_food;kebab;yes;51.2173022;6.7898613
+node/1596526899;Divan;13 Kölnstraße;53111;Bonn;France;;restaurant;turkish;yes;50.7385124;7.1007799
+node/1604289284;Foodoor – BBQ & Sushi Restaurant;350 Münsterstraße;40470;Düsseldorf;Allemagne;+4917664633077;restaurant;korean;yes;51.2542715;6.8026811
+node/1632479129;Lana Pizza;24 Elsassstraße;52068;Aachen;France;+49 241 99 76 09 91;restaurant;pizza;yes;50.7728159;6.1145893
+node/1703352760;G La Dalle;9 Avenue André-Marie Ampère;77420;Champs-sur-Marne;France;+33 1 86 33 02 02;fast_food;burger;yes;48.843932;2.583653
+node/1722703687;Rock'n'Rolls Mtp;21 Rue Henri René;34000;Montpellier;France;+33499641160;fast_food;"sushi;japanese;peruvian;sushi-burrito";yes;43.603836;3.8826125
+node/1739959489;Smiley’z;135 Rue du Pont Neuf;84100;;France;+33955012566;fast_food;"burger;tacos;sandwich";yes;44.137583;4.8091098
+node/1767580269;Le Martil;Avenue du Général de Gaulle;;;France;;fast_food;;only;43.9204203;2.1395363
+node/1804468500;Popeyes;43 George Street;CR0 1LB;Croydon;France;;fast_food;chicken;yes;51.3742851;-0.0972591
+node/1823306634;Raj mahal;2 Rue Mignard;;Avignon;France;;fast_food;indian;yes;43.947261;4.806209
+node/1834760871;Poulet Grillé;53 Rue de Paris;03200;;France;;restaurant;chicken;yes;46.1267153;3.4274162
+node/1837589879;Babylon Grill;25 Hindemithstraße;55127;Mainz;France;;restaurant;arab;yes;49.9595525;8.1997974
+node/1879723149;Adana;50 Place des Capucins;;;France;;restaurant;kebab;yes;44.8310025;-0.567922
+node/1881726036;Chicken Box;35 bis Cours de la Marne;;;France;;fast_food;"kebab;chicken";yes;44.8302118;-0.5702774
+node/1881728386;O' Berlinois;81 Cours Aristide Briand;;;France;;fast_food;kebab;yes;44.8311903;-0.5746245
+node/1885029586;Istanbul Pizza & Kebap;23 Corso Santo Ignazio da Santhià;13048;Santhià;France;;fast_food;"pizza;kebab;turkish";yes;45.3675892;8.1681912
+node/1898757915;L'Atelier Artisan Crêpier;65 Rue de Pologne;78100;;France;+33 1 30 82 46 32;restaurant;;yes;48.8979753;2.0881008
+node/1956888956;Orient;18-20 Adalbertsteinweg;52070;Aachen;France;+49 241 95788810;restaurant;oriental;yes;50.7743781;6.0987964
+node/1977257127;Stoke & Smoke Flame Station;31c Am Lemmchen;55120;Mainz;France;+49 6131 685854;restaurant;barbecue;yes;50.0197536;8.2169011
+node/1982601322;Adonis;49 Place des Capucins;33800;Bordeaux;France;+33 5 56 94 35 06;restaurant;lebanese;yes;44.8310217;-0.5680145
+node/2042630750;Desi Dhaba;44 Promenadenstraße;52062;Aachen;France;;restaurant;"indian;pakistani";only;50.7763045;6.0939309
+node/2073780079;Hanedan;146 Bornheimer Straße;53119;Bonn;Allemagne;+49 228 85 05 06 36;restaurant;"mediterranean;steak";yes;50.737827;7.0817593
+node/2086972533;Ramoosh;6 Martinsplatz;34117;Kassel;Allemagne;+49 151 66 87 09 55;restaurant;"syrian;falafel;kebab";yes;51.3171401;9.500494
+node/2091411316;Hochheimer Döneria;1 Alte Malzfabrik;65239;Hochheim am Main;Allemagne;+49 6146 836738;fast_food;;yes;50.0107665;8.353105
+node/2097232180;Roosters Piri Piri;Wellesley Road;CR0 1LH;Croydon;France;;fast_food;chicken;yes;51.3746507;-0.0967463
+node/2097232185;Fillings;Wellesley Road;CR0 1LH;Croydon;France;+442087749982;fast_food;"indian;pakistani";yes;51.3749534;-0.0969888
+node/2103161662;Afghan Palace;13 Rue Basse Combalot;69007;Lyon;France;+33 9 87 53 85 28;restaurant;"afghan;indian";yes;45.7551923;4.8422196
+node/2103370496;Restaurant Maza;3 Ludwigstraße;63739;Aschaffenburg;France;+49 6021 5844044;restaurant;"afghan;oriental";yes;49.9797438;9.1434562
+node/2107582545;Baskent;231 A Bevrijdingslaan;;;France;+32 14 72 67 76;fast_food;"kebab;pizza";yes;51.1209991;5.0539722
+node/2226688602;Mr. Chicken;1 Hachestraße;45127;Essen;Allemagne;;fast_food;imbiss;yes;51.4517121;7.0125487
+node/2273154245;Street Point;57 Rue Beaunier;75014;Paris;France;+33 1 89 32 16 20;restaurant;"burger;chicken;kebab;sandwich";yes;48.8245871;2.3263627
+node/2282420099;Ramen;11a Via Melchiorre Gioia;10121;;France;;restaurant;"ramen;japanese";yes;45.0650975;7.6765557
+node/2283535941;Dokkebi;121 Rue Raymond Losserand;75014;Paris;France;+33 1 45 43 35 12;restaurant;korean;yes;48.8322843;2.3152081
+node/2285726422;Morak;12 Saaruferstraße;66117;Saarbrücken;France;+49 681 94739960;restaurant;korean;yes;49.2352973;6.990464
+node/2299631676;La Strada;24 Place Beauvoisine;;;France;+33 2 35 72 77 45;fast_food;turkish;only;49.4486324;1.1001643
+node/2377345483;Kebabi;2 Kaiserpassage;76133;Karlsruhe;France;+49 721 98192916;fast_food;kebab;yes;49.010141;8.3976021
+node/2378416373;Istanbul grill;10 Rue de Tolbiac;75013;;France;;fast_food;kebab;only;48.829878;2.375227
+node/2394065576;Pita Tacos;64 Rue Saint-Denis;;;France;;fast_food;;yes;48.8615372;2.3491473
+node/2410182652;Istanbul Ayasofia;114 Viale Monza;;Milano;France;;fast_food;"kebab;turkish;pizza";yes;45.5005921;9.2212598
+node/2412528749;Beef Buddies;65 Koblenzer Straße;53173;Bonn;Allemagne;+49 228 50212070;fast_food;burger;yes;50.6834477;7.1562526
+node/2449723578;Doktor's Döner;74 Dotzheimer Straße;;;France;+49 611 1575104;fast_food;kebab;yes;50.0777735;8.2263713
+node/2454091900;Star Imbiss;1 Bahnhofstraße;88074;Meckenbeuren;Allemagne;+497542406139;restaurant;turkish;yes;47.7005559;9.5624315
+node/2479454903;Le Royaume d'Anatolie;25 Rue de Satory;78000;Versailles;France;+33139502658;restaurant;kebab;yes;48.8000138;2.1248144
+node/2485563790;Nobi Nobi;262 Rue Sainte-Catherine;;Bordeaux;France;;restaurant;japanese;yes;44.8325097;-0.5728795
+node/2489449221;Bun's garden;17 Rue Alfred Kastler;17000;La Rochelle;France;+33 6 77 38 29 36;restaurant;regional;yes;46.1399288;-1.1596354
+node/2511398480;Best Eat;10 Cours de la Marne;;;France;;fast_food;;yes;44.8306469;-0.5713614
+node/2575207521;Chicken Spot;Rue Xavier Privas;;;France;;fast_food;"burger;chicken";yes;48.8527933;2.3454077
+node/2580578117;Le Sésame;431 Avenue Raymond Poincaré;60280;Margny-lès-Compiègne;France;+33 3 44 86 87 82;restaurant;moroccan;yes;49.4253099;2.82735
+node/2590620015;Falafel Grill Point;20 Werner-Hilpert-Straße;34117;Kassel;France;+49 1573 77 40 622;fast_food;"kebab;falafel;shawarma";yes;51.3184971;9.4928463
+node/2606470384;Antalya Grill;112 Avenue Aristide Briand;92120;Montrouge;France;;fast_food;kebab;yes;48.8134959;2.3256425
+node/2620044839;Ocakbasi Diyar;26 Mauerstraße;34117;Kassel;Allemagne;+49 561 20198968;restaurant;turkish;yes;51.3194782;9.4990422
+node/2621471843;aga;3 Franzstraße;52064;Aachen;France;+49 241 91793637;fast_food;kebab;yes;50.7717352;6.0849792
+node/2631720430;Istanbul Döner;16 Lindenstraße;58256;Ennepetal;France;+49 23336082788;fast_food;kebab;yes;51.3080068;7.3861606
+node/2638335529;Pizza Bordeneuve;Chemin de Bordeneuve;;;France;+33 5 61 06 52 25;fast_food;pizza;yes;43.5775494;1.3262057
+node/2638543606;Chickenland;85 Untere Königsstraße;34117;Kassel;Allemagne;+49 177 6877154;fast_food;kebab;yes;51.318758;9.5004764
+node/2671952412;Im Dreieck - Döner;7 Sebastianusstraße;52222;Stolberg (Rhld.);France;+49 2402 124373;fast_food;kebab;yes;50.7868298;6.2138967
+node/2687061491;Tibits;3 Gurtengasse;3011;Bern;France;+41 31 313 02 22;restaurant;;yes;46.947;7.44202
+node/2688519755;ChefET;18 Kirchstraße;64283;Darmstadt;Allemagne;;fast_food;kebab;yes;49.8709185;8.6569161
+node/2703054728;African fusion;89 Cours de la République;76600;Le Havre;France;;restaurant;african;yes;49.4962771;0.1266494
+node/2704174069;Chicken Street;53 Avenue René Coty;76600;Le Havre;France;;fast_food;chicken;only;49.4974045;0.1125493
+node/2716675462;Basilic & Co;1 Avenue Albert 1er de Belgique;38000;Grenoble;France;+33 4 76 18 02 47;restaurant;pizza;yes;45.1818226;5.7341731
+node/2751428856;mangal Döner;14 Poststraße;53111;Bonn;Allemagne;;fast_food;kebab;yes;50.7331088;7.097666
+node/2754998842;MOOD Strijp-S;40-08 Torenallee;5617BD;Eindhoven;France;+31 40 303 13 20;restaurant;asian;yes;51.4470261;5.4566691
+node/2821726465;Erkan's Kebap;167 Hauptstraße;58675;Hemer;France;+49 2372 3987;fast_food;"kebab;pasta;pizza";only;51.3831089;7.7668189
+node/2845116027;Andiamo Pizza;64 Rue de Concy;91330;Yerres;France;;restaurant;"pizza;sandwich";yes;48.7091793;2.4838074
+node/2850347057;Dönerium;30 Elisabethenstraße;64283;Darmstadt;Allemagne;;fast_food;kebab;yes;49.8700425;8.6502973
+node/2859889207;ISTANBUL Grill;11 Vohwinkeler Straße;42329;Wuppertal;France;+49 202 74718142;fast_food;turkish;yes;51.230459;7.0688508
+node/2881688461;Casa Mia;58 Rue Henri Wallon;38400;Saint-Martin-d'Hères;France;+33 4 76 54 86 32;restaurant;"pizza;italian";yes;45.173194;5.7591262
+node/2913609648;Olivia;149 Breisacher Straße;79110;Freiburg im Breisgau;France;+49 761 38415944;fast_food;kebab;yes;48.0060553;7.8274536
+node/2916349149;Yamma Cafétéria;124 Place de la Victoire;44370;Loireauxence;France;;fast_food;"international;burger;sandwich;kebab;french;american;regional;mexican;pizza;italian;fish_and_chips;indian";yes;47.3849103;-1.0284609
+node/2916490180;Chez Christian Pino;4 Rue Jean Joseph Génissieu;;;France;+33 4 75 41 65 95;restaurant;"italian_pizza;pizza";yes;44.9246296;4.8942416
+node/2931123646;Çiğköftem;5 Kleine Beekstraat;5911JZ;Venlo;France;;fast_food;turkish;only;51.3679564;6.1679292
+node/2933462929;Cigkoftem;1A Hamstraat;6041HA;Roermond;France;;fast_food;;only;51.1924703;5.9914546
+node/2935416915;Eethuis Palestina;18 Hendriklaan;6043BS;Roermond;France;;restaurant;"pizza;steak_house;turkish";only;51.1889524;5.9953135
+node/2940075181;Délices de Pantin;131 Avenue Jean Lolive;93500;Pantin;France;+33 1 48 40 36 80;fast_food;asian;yes;48.8929882;2.4115193
+node/2945416458;Ummy;19c Via Luigi Girardi;20025;Legnano;France;+39 0331 1770361;restaurant;moroccan;yes;45.6024151;8.9384778
+node/2961394591;Bäckerei & Imbiss Keban;16 Im Burgacker;53123;Bonn;France;;fast_food;kebab;yes;50.7152618;7.0482712
+node/3032599612;Brothers Smash & More;40 Rue de la Tour;;;France;;fast_food;burger;yes;48.8226836;2.3041559
+node/3041504108;Tasty;50 Brixton Road;SW9 6BT;London;France;;restaurant;"chicken;burger;fast_food";yes;51.4793219;-0.111958
+node/3041528356;The Big Taste Cafe;54 Brixton Road;SW9 6BS;London;France;;restaurant;caribbean;yes;51.4791295;-0.1120438
+node/3057474210;Un voyage à Damas;13 Quai de Marans;;;France;+33 5 46 56 71 15;restaurant;syrian;only;46.1553781;-1.1478395
+node/3109222441;ELZ Döner & Pizza;5a Emmendinger Straße;79331;Teningen;France;+49 7641 9622718;fast_food;"kebab;turkish;pizza;burger;arab";yes;48.1277725;7.8112655
+node/3127745829;L'Escale;8 Rue Méchin;;;France;;fast_food;;yes;48.9358682;2.3400315
+node/3168902404;Otantik;17 Am Wollhaus;74072;Heilbronn;France;+49 71315943226;fast_food;kebab;yes;49.1384127;9.220352
+node/3213219741;Bonnz Burger & Chicken;7 Rheingasse;53113;Bonn;Allemagne;;fast_food;burger;only;50.7359632;7.1055034
+node/3226771752;Samuraï sushis;2 Avenue Maréchal Foch;25000;Besançon;France;+33 3 81 26 76 67;restaurant;sushi;yes;47.246027;6.0228885
+node/3273756528;Istanbul Kebab;3 Rue du Bercail;;;France;+33 2 33 26 12 70;restaurant;kebab;yes;48.4300889;0.0882832
+node/3286375776;Mam'Ayoka Pajol;20 Esplanade Nathalie Sarraute;75018;Paris;France;+33 607005247;restaurant;"cambodian;african;maghrebi;equatorian;guadeloupean";yes;48.8886005;2.3627172
+node/3290200271;BABA Kitchen;51 Avenue Édouard Vaillant;92100;Boulogne-Billancourt;France;+33 9 85 12 46 33;restaurant;;yes;48.835637;2.250567
+node/3290575878;Döner XXL Pizza;39 Bismarckring;65183;Wiesbaden;France;+49 611 4 111 444;fast_food;"kebab;pizza";yes;50.0821145;8.2296211
+node/3314335578;mahmoud's;47 Bergheimer Straße;69115;Heidelberg;Allemagne;+49 172 4604441;fast_food;arab;yes;49.4082548;8.6882735
+node/3335139746;Al Madina;71 Falcon Road;SW11 2PG;London;France;;restaurant;;yes;51.4678955;-0.1704662
+node/3340036230;Marrakesch;3 Fritz-Erler-Straße;76133;Karlsruhe;France;;fast_food;moroccan;yes;49.0088378;8.4104123
+node/3427564283;Four Brothers;11 Avenue de Paris;45000;Orléans;France;+332 38 73 22 75;fast_food;"pizza;burger;sandwich;chicken";yes;47.9082129;1.9037936
+node/3430529493;Kroran;93 Boulevard de Sébastopol;;;France;+33 9 79 26 25 57;restaurant;uyghur;yes;48.8654654;2.351834
+node/3431736389;NOVA FOOD;66 Boulevard des Poilus;44300;Nantes;France;+33 9 53 30 15 55;fast_food;kebab;yes;47.2306113;-1.5290734
+node/3446536469;Sofra;162 Via Nicola Antonio Porpora;20131;Milano;France;;restaurant;turkish;only;45.4860035;9.2325328
+node/3453977904;Les Épices de l'Inde;7 Rue de Mazagran;;;France;+33 2 40 47 35 04;restaurant;indian;yes;47.2096626;-1.5686052
+node/3460800673;Die Teigtasche;98 Schmidener Straße;70374;Stuttgart;France;;fast_food;;yes;48.8119112;9.2274264
+node/3513133295;Deluxe Grillhaus;94 Rüppurrer Straße;76137;Karlsruhe;Allemagne;+49 721 47004773;fast_food;"kebab;pizza";yes;48.9972965;8.4105293
+node/3518919997;Efendi's Kebap Haus;17 Landgraf-Georg-Straße;64283;Darmstadt;Allemagne;+49 6151 969 88 88;restaurant;"kebab;turkish;pizza";yes;49.8730159;8.6583835
+node/3519423581;Kiwa;148 Rue Montmartre;75002;;France;+33 9 83 29 17 67;fast_food;korean;yes;48.8692872;2.3432344
+node/3542723924;Grill 30;30 Ochshäuser Straße;;;France;;fast_food;kebab;yes;51.2937205;9.5341198
+node/3572685493;City Kebab;15 Hailerer Straße;63571;Gelnhausen;Allemagne;+49 6051 9776262;fast_food;turkish;yes;50.1966201;9.1879292
+node/3657646879;Coluche;40 Rue du Pas Saint-Georges;33000;Bordeaux;France;;fast_food;kebab;yes;44.8391653;-0.5719253
+node/3680774398;Galice Burger Grill;106 Rue Saint-Denis;;;France;;restaurant;;yes;48.8637603;2.3501602
+node/3734283423;Saray;5 Kölnstraße;53111;Bonn;France;;restaurant;turkish;yes;50.7380713;7.1009527
+node/3743739173;Maxi Tacos;10 Avenue Marie Reynoard;;;France;+33476218096;fast_food;kebab;yes;45.1661751;5.7282201
+node/3757017424;Niefern Döner;72 Hauptstraße;75223;Niefern-Öschelbronn;France;+49 7233 9424393;restaurant;"döner, pizza";yes;48.9152067;8.7855964
+node/3759201042;Abu Karmo;27 Marktstraße;35390;Gießen;Allemagne;+49 641 13276472;restaurant;"lebanese;syrian";yes;50.5858098;8.6730752
+node/3767560713;Hevalo;18 Hans-Böckler-Straße;44787;Bochum;Allemagne;+49 234 96294240;fast_food;turkish;yes;51.4834843;7.2158178
+node/3771702563;Resto Rapide;8 Place de l'Hôtel de Ville;28240;La Loupe;France;+33 237545069;fast_food;kebab;yes;48.4719448;1.0141301
+node/3793814902;Happy Kebab;80 Rue de la Bourgeonnière;;;France;;fast_food;"burger;kebab";yes;47.2533724;-1.5587579
+node/3804637272;PSK;72 Rue de la Bourgeonnière;44300;;France;+33 981240715;fast_food;kebab;yes;47.2532307;-1.5577711
+node/3817766833;Kashmir Grill;11 Via Domenico Scarlatti;20124;Milano;Italie;;restaurant;indian;yes;45.4828821;9.2092508
+node/3817767680;Gandhi;93 Via Benedetto Marcello;20124;Milano;Italie;;restaurant;indian;yes;45.4830203;9.209645
+node/3820297935;Nebsi's Burger;10 Ortelsburger Straße;68307;Mannheim;France;+49178 8618414;fast_food;burger;yes;49.5472667;8.4739708
+node/3820744660;G'faim;2 Rue Grande la Réal;66000;Perpignan;France;+33 4 49 08 99 22;fast_food;kebab;yes;42.6973705;2.8949692
+node/3900072301;Parkdeck Arian Grill 2;3 Kaiserstraße;66111;Saarbrücken;Allemagne;+49 681 40170801;fast_food;"pasta;kebab;pizza";yes;49.2366533;6.9957542
+node/3951947030;Schnitzery;28 Am Hof;53113;Bonn;France;;fast_food;chicken;yes;50.7340397;7.1014594
+node/3979429900;Sticky's Fried Chicken;20 Obermarkt;67547;Worms;France;;fast_food;;yes;49.6320903;8.3615644
+node/3979429903;Miran Döner Center;Wilhelm-Leuschner-Straße;67547;Worms;France;;fast_food;kebab;yes;49.6330273;8.3597989
+node/3993619391;Zum Dawid;93 Bebelstraße;67549;Worms;France;+49 6241 8541800;fast_food;kebab;yes;49.6411716;8.3549237
+node/4003438424;Kebap House;17 Bärenstraße;78054;Villingen-Schwenningen;Allemagne;+49 7720 9974554;fast_food;kebab;yes;48.0615874;8.5339267
+node/4037209291;Pizzeria per Fratelli;98 Bahnhofstraße;63263;Neu-Isenburg;Allemagne;+49 6102 7798640;restaurant;"italian;pizza";yes;50.0530915;8.6869593
+node/4046470183;Amore Mio;149 Rue Saint-Hilaire;;;France;+33 7 58 82 93 41;restaurant;italian;yes;49.4423046;1.1066499
+node/4139362989;Le Rif;62 Rue Saint-Nicolas;17000;La Rochelle;France;;fast_food;kebab;yes;46.156224;-1.148973
+node/4143618590;Bodrum Grill;12 Avenue d'Andromède;;;France;+33 5 34 28 97 06;restaurant;kebab;yes;43.6553549;1.3693243
+node/4171957164;Tigris Grill;15 Neustadt;35390;Gießen;France;;fast_food;"chicken;burger";yes;50.5864299;8.6711816
+node/4217607338;CambodgEat;20 Avenue Thiers;33100;Bordeaux;France;+33 5 56 32 32 84;restaurant;asian;yes;44.8413354;-0.5585288
+node/4238294490;Au falafel du Liban;33 Rue Monge;29200;Brest;France;+33298447883;restaurant;lebanese;yes;48.3850049;-4.4924455
+node/4248728182;eTacos;111 Avenue Raymond Poincaré;60280;Margny-lès-Compiègne;France;+33 6 09 80 18 37;fast_food;"french_tacos;kebab";yes;49.4234058;2.8240772
+node/4254505571;La paillote à crepes;69 Avenue de la Biste;34670;Baillargues;France;+33 4 99 24 17 13;restaurant;french;yes;43.6569184;3.9995242
+node/4254777089;Pizzeria Sun;7 Hagebuttenweg;60433;Frankfurt am Main;France;"+49 69 95209928;+49 69 41074160;+49 176 34947252";restaurant;italian;yes;50.1673158;8.6774648
+node/4291567781;Le Shalimar;6 Place Saint-Jean;;;France;+33 9 70 35 17 74;restaurant;indian;yes;44.9348705;4.8913238
+node/4324333919;Sieglarer Grill;1 Frieslandring;53844;Troisdorf;France;+49 2241 8993288;restaurant;"kebab;burger;pizza;turkish";yes;50.8099276;7.1189541
+node/4330282389;Le Gyros;1 Place du Parc;33370;Artigues-près-Bordeaux;France;;fast_food;"burger;kebab;pizza;tacos";yes;44.8623546;-0.4906462
+node/4338188189;Bulis Imbiss;35 Neckarstraße;78056;Villingen-Schwenningen;Allemagne;+49 7720 9684677;fast_food;"kebab;pizza";yes;48.0587167;8.5370921
+node/4366266775;Adana Kebab;13 Marktplatz;78647;Trossingen;Allemagne;+49 7425 4043;fast_food;kebab;yes;48.0768756;8.6396752
+node/4382292792;AlSafir;Calle Castillo de Maya;;;France;;restaurant;arab;yes;42.8104128;-1.6366694
+node/4406765103;Hot Döner;12 Wilhelm-Leuschner-Straße;67547;Worms;France;;fast_food;kebab;yes;49.63347;8.3592574
+node/4408333097;Antalya Kebab;3 Am Stadtgraben;88677;Markdorf;Allemagne;;fast_food;"pizza;kebab";yes;47.7205936;9.3890309
+node/4421931290;Domino's;16 Place Saint-Pierre;35310;Mordelles;France;+33 2 99 33 95 21;fast_food;pizza;yes;48.0721208;-1.8499541
+node/4472121102;Kebab Saint-Hilaire;140 Rue Saint-Hilaire;76000;Rouen;France;;fast_food;kebab;yes;49.4424248;1.1069581
+node/4481820929;Fratellos;86 Fahrstraße;64832;Babenhausen;Allemagne;;fast_food;"pizza;burger;fried_chicken;sandwich";yes;49.9651712;8.950064
+node/4494880187;Namaste;40 Osborne Road;PO5 3LT;Southsea;France;+44 23 9279 0765;restaurant;"indian;South Indian";yes;50.7849955;-1.0914024
+node/4508859416;Shalimar junior;8 Place Saint-Jean;;;France;+33 9 70 35 17 74;restaurant;indian;yes;44.9348123;4.8912792
+node/4555664013;Pizza Express;53 Indestraße;52249;Eschweiler;France;+49 2403 8382120;fast_food;pizza;yes;50.8206475;6.2618974
+node/4575369986;Tajine Marrakech;37 Grafenstraße;64283;Darmstadt;Allemagne;+4915208264953;restaurant;;yes;49.8707611;8.6495255
+node/4581985710;Kayani's;Rue Édouard Vaillant;;;France;;restaurant;indian;yes;48.9238461;2.2083841
+node/4588811906;Palu Grill Haus;32 Leipziger Straße;60487;Frankfurt am Main;France;+496926018148;restaurant;turkish;only;50.1217009;8.6478047
+node/4603274272;3h's Burger & Chicken;1-9 Koblenzer Straße;;;France;+49 221 30193025;fast_food;"burger;chicken";yes;50.9145684;6.9622637
+node/4708830543;Döner Yildirim;175 Friedrich-Ebert-Straße;42117;Wuppertal;France;;fast_food;kebab;yes;51.248567;7.1233334
+node/4711571666;Pizza GoGo;5-5a Union Street;GU11 1EG;Aldershot;France;+44 1252 344449;fast_food;pizza;yes;51.2491014;-0.7668695
+node/4767602769;Döner Bude – Pizza & Burger;57 Endenicher Straße;53115;Bonn;Allemagne;+49 228 62975195;fast_food;kebab;yes;50.7336836;7.0862994
+node/4784695302;Saka Kebab;146 Rue de Fougères;35700;Rennes;France;;fast_food;kebab;only;48.1224811;-1.6610185
+node/4791582770;Pitaya;82 Rue de Franche-Comté;45160;Olivet;France;;fast_food;thai;yes;47.8437019;1.9208919
+node/4810025933;Mangal Kebab;27 Cours de la Libération et du Général de Gaulle;;;France;+33 9 50 19 94 70;fast_food;kebab;yes;45.1778739;5.7159748
+node/4828428327;Chiche Kebab;41 Rue de la Poudrette;;;France;+33 9 82 46 51 56;restaurant;"kebab;turkish;sandwich";yes;45.757856;4.9210479
+node/4846674722;Sur Le Pouce;2 Rue des Convalescents;13001;;France;+33 4 91 56 13 28;restaurant;arab;yes;43.2997873;5.3785445
+node/4863577729;O'Tacos;24 Boulevard Général de Gaulle;;;France;;fast_food;french_tacos;yes;44.9302124;4.8930638
+node/4867056051;Le Palmier;Place Cauchoise;76000;Rouen;France;;fast_food;kebab;only;49.4455711;1.0867278
+node/4870366121;Chez la Meilleure Crêpe;116 Rue de Bercy;75012;Paris;France;;fast_food;crepe;only;48.8397059;2.3800684
+node/4874514814;City Hähnchen & Falafel;24 Mittelgasse;34117;Kassel;France;+49 561 50345919;fast_food;lebanese;yes;51.317128;9.5020814
+node/4917528041;Mangal Kebap Haus;3 - 5 Fuldaer Straße;36119;Neuhof;France;+49 6655 9349026;restaurant;"kebab;pizza;turkish";yes;50.4551558;9.6147564
+node/4958239514;Uzbek-ish;91 Bahnhofstraße;70736;Fellbach;France;;restaurant;"asian;middle_eastern";yes;48.8160199;9.2734542
+node/4986702181;Beytna;44 Theaterstraße;52062;Aachen;France;+49 241 46836273;restaurant;lebanese;yes;50.7709139;6.0907934
+node/4998968995;Beef & Co.;43 Friedrich-Ebert-Straße;42103;Wuppertal;Allemagne;;restaurant;"burger;salad";yes;51.2552664;7.1375468
+node/5028541163;Picknick Imbiss;39 Alleenstraße;78054;Villingen-Schwenningen;Allemagne;+49 7720 32425;fast_food;"kebab;pizza";yes;48.0591066;8.5281456
+node/5088342823;CFC;69 Cours de la Marne;;;France;;fast_food;;yes;44.829834;-0.5686238
+node/5103798366;KFC;15 Kruichling;73230;Kirchheim unter Teck;Allemagne;+49 7021 5717270;fast_food;chicken;yes;48.6439765;9.4295512
+node/5108604821;Hey Jerry Sandwich & Co;133-134 Goldsteinstraße;60528;Frankfurt am Main;France;;fast_food;sandwich;yes;50.0847696;8.6301537
+node/5125048956;Domino's;22 Rue de l'Hôtel de Ville;35470;Bain-de-Bretagne;France;+33 2 23 31 10 10;fast_food;pizza;yes;47.8428729;-1.6837085
+node/5127021443;Chez Elie;67 Rue Rambuteau;75004;Paris;France;+33142777970;fast_food;lebanese;yes;48.8618336;2.3504845
+node/5176356630;Beef Bra's Troisdorf - Burger Restaurant;8 Wilhelmstraße;53840;Troisdorf;Allemagne;+49 2241 8985200;restaurant;"burger;american;cake;salad;dessert;fries;wraps";yes;50.8152785;7.1546364
+node/5194544253;Gjakova Imbiss;9 Parkstrasse;6410;Goldau;France;;fast_food;"sandwich;balkan";yes;47.0499745;8.5482958
+node/5207476811;El Tinglado;4 Calle de San Nicolás;;;France;"+34 948 10 87 87; +34 663 96 24 78";restaurant;spanish;yes;42.8167166;-1.6438421
+node/5223899422;Bella Pizza;7 Rue du Village;77185;Lognes;France;+33 1 60 05 00 00;fast_food;pizza;yes;48.8377319;2.6276128
+node/5248323047;tat;44 Markt;52062;Aachen;France;+49 241 56006542;fast_food;kebab;yes;50.7762941;6.0844639
+node/5317216163;Hanedan;32 Avenue Aristide Briand;67100;Strasbourg;France;+33 9 56 22 78 20;restaurant;"pizza;turkish;grill";yes;48.5684718;7.7770194
+node/5335328566;B-Chef;6 Allée Simone Signoret;74100;Annemasse;France;+33 4 50 75 64 15;fast_food;burger;yes;46.1971433;6.2358288
+node/5461735337;Istanbul Pizza;3 Rue de la Paix;1820;Montreux;France;;restaurant;pizza;yes;46.4315259;6.9110187
+node/5489225679;MyDöner;99 Frankfurter Straße;63263;Neu-Isenburg;Allemagne;+49 6102 3259416;fast_food;turkish;yes;50.0523109;8.6950592
+node/5489556819;O'delys;22 Rue Saint-Corneille;;;France;+33 3 44 95 94 20;fast_food;"kebab;burger";yes;49.4172526;2.8240403
+node/5509129584;Milano;17 Harzerstraße;78054;Villingen-Schwenningen;Allemagne;+49 7720 3046720;fast_food;kebab;yes;48.0621383;8.532214
+node/5538072657;König Kebap by Dogan;1 Dieburger Straße;63225;Langen (Hessen);France;+49 6103 2022469;fast_food;kebab;yes;49.9868844;8.6797342
+node/5552776593;Esra;17 Sint-Joriskaai;9000;Gent;France;+32 9 234 24 11;fast_food;kebab;only;51.0568936;3.7321484
+node/5554140514;FOOD BROTHER;1 Lessingstraße;40721;Hilden;France;+49 511 21582210;fast_food;burger;yes;51.1756829;6.9273026
+node/5564158126;Blumenhaus;15 Steinenbergstraße;72622;Nürtingen;Allemagne;+491791351502;restaurant;"italian_pizza;indian;breakfast;burger;german;greek;coffee_shop;tea;mediterranean";yes;48.6290233;9.3400096
+node/5583337347;PizzaTal;2 Hunsrückstraße;42289;Wuppertal;France;;fast_food;"kebab;pizza";yes;51.272449;7.2210087
+node/5585711499;City-Express 2 Shawurma;56 Bornheimer Straße;53111;Bonn;Allemagne;;fast_food;"kebab;pizza;syrian";yes;50.7367728;7.090171
+node/5586723759;Harput Kebab;139 Oxford Road;RG1 7UU;Reading;France;;fast_food;turkish;yes;51.4548325;-0.9821123
+node/5591191829;Schloss Restaurant;58 Friedrich-Ebert-Straße;42103;Wuppertal;France;+4917620588929;restaurant;"arab;oriental;kebab";yes;51.2549997;7.13633
+node/5597568514;Mevlana Restaurant;51 Wichlinghauser Straße;42277;Wuppertal;France;;restaurant;"turkish;oriental;kebab";yes;51.2792507;7.2186867
+node/5597568515;chicken SAJ;179 Berliner Straße;42277;Wuppertal;France;;restaurant;"arab;lebanese;kebab;chicken;oriental";yes;51.2755474;7.2220271
+node/5597568517;Östlicher Imbiss;5 Wupperfelder Straße;42275;Wuppertal;France;;restaurant;"oriental;arab;kebab;shawarma;chicken;syrian";yes;51.2748432;7.2139859
+node/5606949427;Jas Cafe&Grill;40 Coronation Square;RG30 3QN;Reading;France;;fast_food;kebab;yes;51.4425437;-1.0104473
+node/5641919969;Pizza du petit village;Rue de Stalingrad;38130;Échirolles;France;+33 6 13 03 28 61;fast_food;pizza;yes;45.134945;5.7145268
+node/5670464659;Aux Délices;13 Rue Henri Labeyrie;40800;Aire-sur-l'Adour;France;;fast_food;"kebab;tacos;burger;sandwich";yes;43.6998812;-0.2635132
+node/5673092885;Pizza Party;21 Via Amilcare Bietti;24043;Caravaggio;France;+39 0363 174 6402;restaurant;pizza;yes;45.4959799;9.639658
+node/5683356493;Mister Ben;20 Rue de Montfort;35132;Vezin-le-Coquet;France;+33953611803;fast_food;"mexican;burger;pizza;sandwich;salad;kebab";only;48.1190247;-1.7576751
+node/5696986823;À la Broche;110 Avenue de l'Europe;60180;Nogent-sur-Oise;France;+33 3 44 71 27 72;restaurant;;yes;49.2701732;2.4816537
+node/5719678691;La Kazdalerie;79 Rue Louise Michel;92300;Levallois-Perret;France;+33 4 41 62 59 66;fast_food;moroccan;yes;48.8905236;2.2910441
+node/5739663134;Sea Bistro;96 de Smet de Naeyerlaan;;;France;;fast_food;;yes;51.3119692;3.1299005
+node/5745008029;Chrono PIzza;5 Rue du Môle;;;France;+33 4 50 92 05 11;fast_food;pizza;yes;46.1977173;6.2366762
+node/5758117646;doen doen planted kebap;8 Josef-Hirn-Platz;70173;Stuttgart;Allemagne;;fast_food;kebab;yes;48.7728746;9.1776254
+node/5777252786;La Quai Bab Tréportais;Quai François 1er;76470;Le Tréport;France;;fast_food;kebab;yes;50.0600054;1.3748869
+node/5792300059;Omusubi Gonbei;27 Rue des Petits Champs;75001;;France;+33 9 84 17 60 18;fast_food;japanese;yes;48.8666098;2.3372128
+node/5794388053;Turkish Kebap-Pizza;2 Via Lazzaro Palazzi;;Milano;France;;fast_food;"kebab;falafel;pizza";yes;45.4763156;9.2062089
+node/5799522345;O'Tacos;11 Avenue Garibaldi;21000;Dijon;France;;fast_food;french_tacos;yes;47.3282039;5.0436755
+node/5818255352;doen doen;19 Böblinger Straße;70178;Stuttgart;Allemagne;;fast_food;kebab;only;48.763836;9.1655186
+node/5841568786;Monsieur le Kébabier;42 Rue Saint-Rémi;;;France;+33 6 63 31 19 52;restaurant;turkish;yes;44.8412147;-0.5725683
+node/5843602350;Paşa Kebap;7 Kalkofenstraße;71384;Weinstadt;Allemagne;+49 7151 2721222;fast_food;"kebab;pizza;turkish";yes;48.8147391;9.3642601
+node/5856720598;Karadeniz Döner;15 Stengerstraße;63741;Aschaffenburg;France;+49 1639 667721;fast_food;kebab;yes;49.9847725;9.1508509
+node/5884461104;Mezem;26 Grand'Rue;67500;Haguenau;France;+33 3 88 94 57 51;restaurant;turkish;yes;48.813085;7.7872159
+node/5887290896;Le Plan B;3 Impasse des Alisiers;44800;Saint Herblain;France;"+33751515009;+33255099746";fast_food;"burger;salad";yes;47.2264656;-1.6093105
+node/5927009241;Bengy's;17 Haberstraße;69126;Heidelberg;Allemagne;;fast_food;"kebab;burger;chicken";yes;49.3648969;8.6807254
+node/5936396434;Basic Frit';10 B Rue des Poilus;62970;Courcelles-lès-Lens;France;+33 321185282;fast_food;"burger;friterie";yes;50.4181461;3.0178613
+node/5943462686;Green Mosaic;18a Broadway Shopping Centre;;;France;;restaurant;pizza;only;51.4916158;-0.2243269
+node/5955618829;Yemma;2 Rue Saint-Sauveur;;;France;;restaurant;"moroccan;sandwich";yes;48.8657682;2.3504169
+node/5956786158;Five Pizza;162 Rue Saint-Denis;;;France;;fast_food;pizza;yes;48.8658779;2.350835
+node/5981745090;Maxin Chicken;2 Rue François Villon;94230;Cachan;France;+33 7 58 21 91 03;fast_food;;yes;48.7857938;2.3313611
+node/5982151917;Bey Beef;9 Rue de Montigné;35132;Vezin-le-Coquet;France;+33290894741;restaurant;"french;steak_house;grill;barbecue;salad;pizza;fish";yes;48.105659;-1.7435017
+node/6039599376;Chair de poule;77 Rue Édouard Vaillant;95870;Bezons;France;+33 1 30 76 38 73;fast_food;"burger;chicken";yes;48.9264337;2.2139409
+node/6050978086;Ya Mann we smoke 'n' Grill;25 Taunusstraße;60329;Frankfurt am Main;France;+49 176 41505161;fast_food;caribbean;yes;50.1093381;8.6674799
+node/6050982548;Goldene Hähnchen;63 Ruhrorter Straße;47059;Duisburg;France;;fast_food;syrian;yes;51.4410659;6.7516445
+node/6107178355;Le monde de jennah;39 Avenue des Minimes;31200;Toulouse;France;+33 9 52 28 47 77;restaurant;"moroccan;burger";yes;43.6188893;1.4361657
+node/6124897586;Darna;127 Boulevard de Ménilmontant;75011;;France;;restaurant;moroccan;yes;48.8661566;2.3833895
+node/6202211223;Chez Dad;131 Avenue du Président Pompidou;92500;Rueil-Malmaison;France;+33 1 71 00 56 43;fast_food;;yes;48.8674928;2.1999545
+node/6219037840;Boucherie au Bon Goût;Avenue de la Redoute;92600;Asnières-sur-Seine;France;;fast_food;rotisserie;yes;48.9271049;2.2733833
+node/6239711538;Butte d'Or;9 Place Antoine Renard;93160;Noisy-le-Grand;France;;fast_food;pizza;yes;48.8389148;2.5734364
+node/6283184656;Queen's Food;166 Rue Charles Beauhaire;45140;Saint-Jean-de-la-Ruelle;France;+336 35 41 82 80;fast_food;;yes;47.9154481;1.867423
+node/6284566521;Punjab;6 Rue en Mémoire des Harkis;51100;Reims;France;+33 3 26 25 33 80;restaurant;indien;yes;49.2916124;4.0232101
+node/6296915703;Istanbul Kebab & Pizza;55 Breite Straße;66115;Saarbrücken;Allemagne;+49 681 401 402 34;fast_food;"chicken;friture;kebab;pasta;pizza;salad";yes;49.2399314;6.97034
+node/6316026186;L'Istanbul;66 Place Drouet d'Erlon;51100;Reims;France;+33 3 26 40 61 49;fast_food;kebab;yes;49.256151;4.0269088
+node/6321842162;Kebab Demi Lune;42 Avenue Jean Jaurès;76140;Le Petit-Quevilly;France;+33 2 35 00 45 47;fast_food;"kebab;burger;tacos";yes;49.4281375;1.0678819
+node/6359311519;Bosphore Kebab;29 Avenue Jean Jaurès;51000;;France;+33 3 26 88 92 57;fast_food;kebab;yes;49.2581959;4.0411344
+node/6374509499;Topkapi Grill;22 Massenbergstraße;44787;Bochum;Allemagne;;fast_food;kebab;only;51.4801903;7.2216884
+node/6381506340;Cézam Burger et Sandwich;2 Rue du Plessis Bouchard;95370;Montigny-lès-Cormeilles;France;+33 1 39 78 24 06;fast_food;"burger;sandwich;kebab;chicken";yes;48.9930022;2.1992548
+node/6388054873;Food House;82 Rue de la Chapelle;75018;Paris;France;"+33 9 52 87 38 83;+33 7 83 63 48 54";fast_food;"indian;chicken;tacos;burger";yes;48.8963119;2.3597499
+node/6388060052;Mac Beni;16 Place de la Chapelle;75018;Paris;France;;fast_food;"pizza;kebab;burger";yes;48.8850047;2.3599909
+node/6442508785;Buns Avenue;2 Avenue des F.T.P.F;38130;Échirolles;France;+33 9 80 99 98 31;fast_food;"burger;kebab;tacos;salad";yes;45.1485266;5.7241829
+node/6520963387;La Tablée;39 Rue Chalopin;69007;Lyon;France;+33 4 72 76 96 26;restaurant;burger;yes;45.7509202;4.8437607
+node/6535576310;Burger Eck;7 Neusser Straße;40667;Meerbusch;France;+49 2132 9989830;fast_food;burger;yes;51.2439903;6.6974519
+node/6577033200;Sürpriz - Berliner Kebab;110 Rue Oberkampf;75011;Paris;France;;fast_food;kebab;yes;48.8659664;2.3790391
+node/6579599709;Mis Tacos;68 Avenue Viviani;69200;Vénissieux;France;+33 4 72 78 67 22;fast_food;kebab;yes;45.723777;4.8723574
+node/6600661018;Kebab Istanbul;18 Rue Fourmillère;06600;Antibes;France;;fast_food;kebab;yes;43.5801531;7.1228717
+node/6627218612;Jean le Croquant - Streetfood;1348 Avenue Raymond Dugrand;34000;Montpellier;France;+33 7 56 96 93 33;fast_food;"croque-monsieur;frites;bières";yes;43.5927502;3.9050962
+node/6702876651;An An;20 Dreieck;53111;Bonn;Allemagne;;restaurant;"korean;bubble_tea";yes;50.7355211;7.0993124
+node/6718218799;Zürich Fried Chicken;41 Niederdorfstrasse;8001;;France;+41 78 670 18 32;fast_food;chicken;only;47.375049;8.543749
+node/6726231878;La Gazelle;103 Avenue de la République;;;France;+33 9 81 74 64 54;fast_food;"kebab;burger;tacos";yes;47.2838939;-2.2111877
+node/6735994106;G La Dalle;13 Avenue Aristide Briand;94230;Cachan;France;+33 9 86 53 80 15;fast_food;burger;yes;48.800537;2.3238267
+node/6763986523;Akam's;9 Rudolf-Diesel-Straße;69115;Heidelberg;Allemagne;;fast_food;arab;yes;49.397636;8.6741996
+node/6767721994;Yamal AlSham;5 The Boulevard;SW6 2UB;London;France;+44 20 3010 1100;restaurant;"mediterranean;lebanese;syrian";yes;51.4733511;-0.1819909
+node/6782041405;Zentralmensa;15 Staudingerweg;55128;Mainz;France;;restaurant;;yes;49.9918107;8.2340441
+node/6785990087;Ganesha;30 Rue de la Fauconnière;38170;Seyssinet-Pariset;France;+33 4 76 21 50 11;restaurant;indian;yes;45.1759972;5.6925492
+node/6800751462;Pott fritts;91 Kortumstraße;44787;Bochum;Allemagne;;fast_food;fried_food;yes;51.4825295;7.2170458
+node/6805370585;The Good Burger;Tolosa hiribidea;;;France;;fast_food;burger;yes;43.3082502;-2.0090066
+node/6816082613;Afghan Burger;7 Sint-Gummarusstraat;2060;Antwerpen;France;+32492784238;fast_food;"kebab;afghan;burger;chicken";yes;51.2247841;4.4195854
+node/6816173797;L'angolo orientale;2 Via Claudio Monteverdi;20811;Cesano Maderno;France;"+3903621828224;+393755134315";restaurant;"indian;pakistani";yes;45.6268019;9.1409378
+node/6833254995;Le Chawarma;20 Rue Jean-Jacques Rousseau;55000;Bar-le-Duc;France;+33 3 29 77 19 79;fast_food;turkish;yes;48.7725887;5.1589655
+node/6850851108;Canariche food;757 Cours de la Libération;33600;Pessac;France;;fast_food;kebab;yes;44.7938529;-0.6052706
+node/6855277335;Tibits;10 Bahnhofplatz;3011;Bern;France;+41 31 312 91 11;restaurant;international;yes;46.9486696;7.4403364
+node/6870095037;Le Paloma;7 Rue Grille;;;France;+33 2 41 43 88 31;restaurant;moroccan;yes;47.4744435;-0.5612837
+node/6893770636;Snooze;64 Rue Sedaine;75011;;France;+33 9 55 77 51 64;restaurant;palestinian;yes;48.8580444;2.3774134
+node/6899635644;Au p'tit tajine;4 Rue de la Treille;13100;Aix-en-Provence;France;+33 4 42 58 61 85;restaurant;"middle_eastern;mediterranean;moroccan";yes;43.5297389;5.4445344
+node/6903782005;Bchef Rennes Beaulieu/Longchamps Burger;278 Rue de Fougères;35700;Rennes;France;+33 9 67 62 53 08;fast_food;bagel;yes;48.1287046;-1.6452737
+node/6958677162;Anatolie;1 bis Avenue Jean Jaurès;93110;Rosny-sous-Bois;France;+33 1 70 24 64 76;fast_food;kebab;yes;48.8709151;2.4866079
+node/6966568723;Eat's Good;80 Rue Garibaldi;76300;Sotteville-lès-Rouen;France;+33 2 35 71 85 12;fast_food;"burger;tex-mex;tacos;sandwich;pizza;kebab";yes;49.4183708;1.0908023
+node/6969759492;Phuket Wok;19 Rue Étienne Lebeau;91200;Athis-Mons;France;+33 1 70 58 15 98;fast_food;thai;yes;48.7090071;2.3881481
+node/6983707034;La Carte d'Orient;137 Rue Pierre Corneille;76300;Sotteville-lès-Rouen;France;+33 2 35 60 84 62;restaurant;oriental;yes;49.41958;1.0951249
+node/6988172811;Pollina Pizza;168 Boulevard Pommery;51100;Reims;France;+33 326041010;fast_food;"pizza;kebab;tex-mex;burger;salad";yes;49.2508454;4.0526298
+node/6996251558;Griik Street food;30 Place du Vingt Août;4000;Liège;Belgique;;restaurant;greek;yes;50.6401973;5.5753209
+node/7005986436;Awa Grill;36/1 Am Elzdamm;79312;Emmendingen;France;+49 7641 9338498;restaurant;"grill;turkish;kurdish;kebab;pide;soup;arab;iraqi;baklava;tea";yes;48.1244016;7.8327729
+node/7011012186;Paristanbul;8 Avenue Georges Corneau;08000;Charleville-Mézières;France;+33 3 24 37 15 57;restaurant;turkish;yes;49.7691148;4.7236777
+node/7020505435;Soleil du Maghreb;92 Rue du Général Leclerc;76000;Rouen;France;;fast_food;kebab;only;49.4398785;1.0909523
+node/7024562289;Snack Elif;195 Prinses Clementinalaan;;;France;;fast_food;kebab;yes;51.0356771;3.7126205
+node/7035553962;Food Room;49 Heggerstraße;45525;Hattingen;Allemagne;+49 2324 5962625;fast_food;;yes;51.4010219;7.1869864
+node/7042172941;Sindbad;10 Via Milano;10122;Torino;France;;fast_food;"kebab;egyptian;pizza";yes;45.0740498;7.681945
+node/7044066701;Five Street Burger;5 Rue Paul Gauguin;78114;Magny-les-Hameaux;France;+33130479481;fast_food;burger;yes;48.7243188;2.084462
+node/7069885096;Shake shake;67 Boulevard Ornano;93200;Saint-Denis;France;+33 6 70 88 86 04;restaurant;"burger;sandwich";yes;48.9142937;2.344484
+node/7080557722;Pizza Star;10 Siemensstraße;53121;Bonn;Allemagne;+49 228 62040400;fast_food;pizza;yes;50.737536;7.0709554
+node/7119193762;My Kebap World;2 Alleestraße;58730;Fröndenberg/Ruhr;France;;fast_food;kebab;yes;51.4732363;7.7676285
+node/7140135712;Lezz-Et;149 Avenue Jean Lolive;93500;Pantin;France;+33 1 41 71 50 16;restaurant;steak_house;yes;48.893449;2.413119
+node/7154317954;Maxin Chicken;36 Rue Marcadet;75018;Paris;France;+33 7 60 44 5840;fast_food;chicken;yes;48.8905149;2.3518168
+node/7154655505;Mam´s Food;2 Kaiserplatz;52062;Aachen;France;+49 163 4636258;fast_food;congolese;yes;50.7743279;6.0953586
+node/7200395030;Les Épices;11 Rue Aristide Briand;44400;Rezé;France;+33 9 67 65 02 45;restaurant;turkish;yes;47.1842086;-1.5458579
+node/7252555343;Les Sables D'Or;223 Rue Sainte-Catherine;;;France;;fast_food;"kebab;tacos;naan";yes;44.833265;-0.5731991
+node/7252566356;La Fancy;117 Cours de la Marne;;;France;;fast_food;;yes;44.8292308;-0.5659421
+node/7252676484;Coq Magic;38 Cours de la Marne;;;France;;fast_food;;yes;44.8302864;-0.5697031
+node/7252679100;HFC express;54 Cours de la Marne;;;France;;fast_food;;yes;44.8301034;-0.5688912
+node/7252757298;Ô Capucin'S;60 Place des Capucins;;;France;;fast_food;;yes;44.8314479;-0.5672669
+node/7255463770;Tricolor;8 Cours de la Somme;;;France;+33 5 56 92 53 46;fast_food;;yes;44.830211;-0.5722939
+node/7280129586;Oomji;5 Rue de Candale;33000;;France;;restaurant;korean;yes;44.8321727;-0.5721999
+node/7283570054;HFC;66 Cours de Québec;;;France;;fast_food;chicken;only;44.8808332;-0.5699913
+node/7293583779;Efe's Kebap Haus;11 Rather Kreuzweg;40472;Düsseldorf;Allemagne;+4921192414696;restaurant;"pizza;burger;kebab;turkish";yes;51.2624482;6.8092576
+node/7310578197;tat;11 Friedrich-Wilhelm-Platz;52062;Aachen;Allemagne;;fast_food;kebab;yes;50.7735204;6.0866376
+node/7322177529;Le Rencard;5 Route de l'Industrie;68600;Biesheim;France;+33 3 69 79 28 15;fast_food;"kebab;turkish;pizza;burger";yes;48.0403284;7.5484348
+node/7326967396;Food Kebab;114 Rue Pierre Corneille;76300;;France;+33 2 35 62 07 67;fast_food;kebab;yes;49.4202841;1.0936153
+node/7332022897;Durrani;9 Brentanostraße;63571;Gelnhausen;France;+49 6051 7897544;restaurant;afghan;yes;50.2014851;9.190753
+node/7343692828;Carnivore Grill;14 Fermin Calbeton kalea;20600;Eibar;France;+34 943 20 88 99;fast_food;"grill;kebab;chicken;burger;indian;turkish";yes;43.1845329;-2.4718399
+node/7364826781;Les Douceurs de l'Opium;"15 route de Tarbes, D817";64420;Nousty;France;+33 5 59 33 02 06;fast_food;"asian;chinese;japanese;sushi;thai";yes;43.2708536;-0.2048247
+node/7393385002;Big Burger;57 Avenue de la Libération;;;France;+33 3 83 96 78 17;fast_food;"tacos;burger";yes;48.6923165;6.1676955
+node/7399632543;Maxim Döner-Pizzahaus;1 Alter Stadtweg;66125;Saarbrücken;France;+49 6897 9115738;restaurant;"kebab;pizza";only;49.2754528;7.0356273
+node/7403414822;MyArancini;66 Rue de la République;76000;Rouen;France;+33 9 55 29 65 89;restaurant;italian;yes;49.4403664;1.0976277
+node/7433369142;Air Wings - Chicken Specialist;178 Avenue Jean Jaurès;75019;Paris;France;;fast_food;chicken;yes;48.8877104;2.3896168
+node/7460784290;Le Baratie;39 Boulevard des Récollets;31400;Toulouse;France;+33 5 67 06 32 34;restaurant;asian;yes;43.58408;1.4437816
+node/7519579626;Taj Mahal;40 Chaussée Reine Astrid;1420;Braine-l'Alleud;France;+32 2 852 10 47;restaurant;indian;yes;50.6856995;4.379754
+node/7537642738;Les 3 Grains Pizza;9 Promenade du Belvédère;77200;Torcy;France;+33 1 60 20 41 10;fast_food;pizza;yes;48.8409081;2.6534172
+node/7549862888;Poulet House;65 Avenue du Maréchal Leclerc;77460;Souppes-sur-Loing;France;+33750028726;restaurant;"chicken;burger;ice_cream;juice;steak_house;dessert";yes;48.1858838;2.732086
+node/7569655325;cApVerb;27 Rue de Fotnloube;05600;Guillestre;France;+33 4 92 45 17 54;restaurant;french;yes;44.6573352;6.6519493
+node/7606900641;Mehmet Akif;12 Rheingoldstraße;47229;Duisburg;France;;fast_food;kebab;yes;51.3965121;6.6987542
+node/7619749792;Ahmads Gemüse Kebap;72 Untere Königsstraße;34117;;France;+49 561 85014597;fast_food;"arab;kebab;oriental;persian;turkish";yes;51.318711;9.5009826
+node/7622693093;American Sandwich;2 Rue de la Barre;69002;Lyon;France;+33 4 78 42 62 08;fast_food;"tacos;sandwich;churros;beignet";yes;45.7577456;4.8344847
+node/7646215441;Mezze Ona;52 Boulevard Victor Hugo;64500;Saint-Jean-de-Luz;France;+33 5 59 51 03 45;restaurant;lebanese;yes;43.3891585;-1.657851
+node/7658041996;Pizza GoGo;192 Wincheap;CT1 3RY;Canterbury;Royaume-Uni;+44 1227 478244;fast_food;pizza;yes;51.272073;1.0681928
+node/7685859548;Allo Tacos;105 Gladbacher Straße;41462;Neuss;Allemagne;+49 2131 7387777;fast_food;tex-mex;yes;51.2197772;6.6685362
+node/7703088880;Königsstube Imbiss;12 Neue Fahrt;;;France;+49 163 1810896;fast_food;kebab;yes;51.3144637;9.4939174
+node/7745443376;Royal;181A Langestraat;;;France;+32 50 68 41 84;fast_food;friture;yes;51.2125634;3.2392119
+node/7845532861;Buon Gusto;111 Via Felice Orrigoni;21100;Varese;France;+39 0332 202787;restaurant;"pizza;moroccan;falafel;fast_food";yes;45.8164757;8.8311732
+node/7865917311;Tarboush;14 Rue de la Cossonnerie;;;France;;restaurant;kebab;yes;48.8616509;2.3483583
+node/7884690534;Tounsi Food;4 bis Avenue Jean Jaurès;76140;Le Petit-Quevilly;France;+33 2 76 01 42 77;fast_food;"tacos;kebab";only;49.4285964;1.0697459
+node/7890991185;Döner Pizza Südviertel;26 Schwanallee;35037;Marburg;Allemagne;+49 6421 309753;fast_food;"italian_pizza;turkish";yes;50.8024367;8.7594511
+node/7896004978;FoodCourt711;1 Eichenweg;70806;Kornwestheim;France;+49 7154 8080777;restaurant;"pizza;burger;pakistani;indian";yes;48.8502332;9.1829404
+node/7997601274;Take and Go;71 Rue Francis Combe;95000;Cergy;France;+33 1 30 32 50 00;restaurant;pizza;yes;49.0452717;2.0705879
+node/8021915917;Le Relais des Champs;339 Route de Nicolas;40320;Eugénie-les-Bains;France;+33 5 58 51 18 00;restaurant;;yes;43.6996709;-0.3805454
+node/8026542696;Lahore Karahi;1 Tooting High Street;SW17 0SN;London;France;+44 20 8767 2477;restaurant;"pakistani;curry";yes;51.4295571;-0.1661713
+node/8040026286;Istanbul Restaurant;6 Hermann-Berg-Straße;72336;Balingen;France;+49 7433 3094316;restaurant;turkish;yes;48.2745437;8.8505964
+node/8041219575;Butcher Square;31 Avenue du Pont Royal;94230;;France;+33 9 50 73 73 07;restaurant;;only;48.7929695;2.3209937
+node/8078673979;Restaurant O’panama kebab;3 Rue Massillon;16000;Angoulême;France;+33 5 45 22 22 37;restaurant;kebab;yes;45.6497946;0.1562341
+node/8097273239;Eat Salad;8 Cours d'Albret;;;France;;fast_food;salad;yes;44.8387034;-0.5815237
+node/8112367704;Fior di Pizza;72 Viale dei Platani;20044;Arese;France;+390293589225;restaurant;pizza;yes;45.5557056;9.0745181
+node/8155741066;Pronto;89 Stationsstraat;8930;Menen;Belgique;+32 489 93 99 66;fast_food;pizza;yes;50.7988509;3.1155624
+node/8175124517;Arco steakhouse;119 Rue Saint-Denis;;;France;;fast_food;;yes;48.8629501;2.3495715
+node/8179934589;Mostaza;46 Avenue du Général de Gaulle;94160;Saint-Mandé;France;+33 1 77 99 75 63;fast_food;kebab;yes;48.8425195;2.4175481
+node/8185282448;Chicken Street;53 Rue Aristide Briand;77100;Meaux;France;;fast_food;chicken;only;48.9563063;2.8888291
+node/8230562258;Mestizo;392 King's Road;SW3 5UZ;London;France;+44 20 3327 6122;restaurant;mexican;yes;51.4839307;-0.17721
+node/8283677704;Azaytoona;3 Rue Simart;75018;Paris;France;+33 1 42 57 24 68;restaurant;indian;yes;48.8897519;2.3492337
+node/8284208520;Ramsgate Fried Chicken;84 Ramsgate Road;CT9 5RY;Margate;Royaume-Uni;+44 1843 446309;fast_food;chicken;yes;51.3792021;1.3837849
+node/8378316481;LAMA à Sidi Bousaid;15 Rue Ferragus;93300;Aubervilliers;France;+33 9 79 33 70 17;restaurant;"tunesian;couscous";yes;48.9141442;2.3798235
+node/8395176634;Nanri;3 Rue de Candale;33000;;France;+33 5 40 05 10 25;fast_food;indian;yes;44.832226;-0.5722011
+node/8426317862;Pizza/Kebap Ayla;35 Kingersheimer Straße;72070;Tübingen;Allemagne;+49 7071 6399754;fast_food;"kebab;pizza";only;48.5014694;8.9979481
+node/8438473044;Le Soleil;146 Avenue de Flandre;75019;Paris;France;;fast_food;kebab;yes;48.8937685;2.3811832
+node/8459311937;Pizza Kebab d’Aladin;2 Rue David D’Angers;49310;Lys-Haut-Layon;France;+33 2 41 85 39 21;restaurant;"kebab;pizza";yes;47.1463502;-0.5346893
+node/8460700507;Le bin's Burger;26 Cours Alsace-Lorraine;24100;Bergerac;France;+33 5 47 56 04 15;restaurant;"burger;kebab;tacos";yes;44.8562911;0.4871273
+node/8460732355;O' Coup de Food;13 Boulevard Montaigne;24100;Bergerac;France;+33 6 49 87 21 51;restaurant;kebab;yes;44.8555245;0.4837957
+node/8521320334;fresh and pop;15 Allée Gabriel Zirnhelt;93110;Rosny-sous-Bois;France;+33 1 58 66 87 20;restaurant;"burger;chicken";yes;48.8779872;2.4790394
+node/8521338776;RBAN;26 Rue du Général Leclerc;93110;Rosny-sous-Bois;France;+33 1 70 24 31 17;restaurant;"pizza;burger;sandwich;kebab";yes;48.8704726;2.4879707
+node/8533058885;Domino's;73 Rue de Lille;;;France;+33 3 59 61 36 80;fast_food;pizza;yes;50.783412;3.1264309
+node/8564034272;O'Cali Grill;13 Rue de Merville;56100;Lorient;France;+33744993507;restaurant;kebab;yes;47.7451474;-3.3760445
+node/8595703997;Kamer;54 Boulevard Barbès;75018;Paris;France;;fast_food;kebab;only;48.8878633;2.3498019
+node/8602557794;Sendiana;127 Hammersmith Road;W14 0QL;London;France;+44 20 7371 6553;restaurant;lebanese;yes;51.4943441;-0.2129344
+node/8623690180;Royal Mahal;33-36 Upper Tooting Road;SW17 7PD;London;France;+44 20 8265 5882;restaurant;"indian;kebab;pakistani";yes;51.4349611;-0.1614766
+node/8724621988;FOOD BROTHER;22 Ratinger Straße;40213;Düsseldorf;Allemagne;+49 211 94191307;fast_food;burger;yes;51.2295034;6.7748429
+node/8726118811;Steakhouse Buenos;15 Zwembadweg;5663PL;Geldrop;France;+31 40 2868701;restaurant;"steak_house;mexican;burger;sandwich;american;tex-mex;salad";yes;51.4084698;5.5512703
+node/8747613205;Shawarma Stop;21 Tooting High Street;SW17 0RH;London;France;;restaurant;"syrian;iraqi";yes;51.4290866;-0.1666092
+node/8769945215;Havana Poke & Sushi;129 Rue Amelot;;;France;+33 9 77 97 08 22;restaurant;asian;yes;48.8641173;2.3667437
+node/8819975080;Triolo Food;11 Rue Traversière;59650;Villeneuve-d'Ascq;France;+33 3 74 45 02 50;restaurant;kebab;yes;50.6165166;3.1415024
+node/8851329254;Kebab du village;13 Rue de l'Epervier;2053;Cernier;Suisse;+41 32 853 47 00;fast_food;"kebab;pizza";yes;47.0597557;6.9018449
+node/8874400932;Pizza Unica;49 Rue du Chemin Vert;;Paris;France;+33 1 81 69 62 63;restaurant;pizza;yes;48.8593105;2.3752108
+node/8905662989;Jean le Croquant - Halles du Lez (stand 8b);1348 Avenue Raymond Dugrand;34000;Montpellier;France;+33 7 56 94 42 42;fast_food;"croque-monsieur;sandwich;frites";yes;43.5930847;3.9057014
+node/8934332135;King Imbiss;12 Schwarzwaldstraße;78054;Villingen-Schwenningen;France;+49 7720 3044481;fast_food;"kebab;pizza";yes;48.0620183;8.5169928
+node/8942243772;Kardesler;25 Rue du Pressoir;28500;Vernouillet;France;+33237152127;restaurant;"turkish;grill";yes;48.7202151;1.3687794
+node/8959561598;Exeter Fried Chicken Fish & Chips;Cowick Street;EX4 1DG;Exeter;France;+44 1392 791538;fast_food;"fish_and_chips;fried_chicken;burger";yes;50.7175006;-3.5406573
+node/8986803415;Chez Ani;26 Rue Thiergarten;67000;Strasbourg;France;+33 3 67 15 97 58;restaurant;african;yes;48.5854789;7.7379102
+node/9017812940;Le Hangar 34;139 Rue Joe Dassin;34080;Montpellier;France;+33467528233;restaurant;"burger;sandwich;french;regional;international;asian;italian;mexican;seafood;coffee_shop";yes;43.6214102;3.8210315
+node/9044218289;Sitamrat;55 Talstraße;66424;Homburg;Allemagne;"+49 6841 9947414;+49 6841 9947415";fast_food;"kebab;burger;pizza;asian";yes;49.3200876;7.3361625
+node/9044402513;L'Atelier Artisan Crêpier;32 Cour Saint-Émilion;;;France;+33 1 44 67 01 16;restaurant;"french;crepe";yes;48.833013;2.3865744
+node/9056061248;Modo PIZZA;57 Boulevard de Strasbourg;13003;Marseille;France;+33491052504;restaurant;pizza;yes;43.308567;5.3773335
+node/9060354617;L'Hal'igot;112 Rue Damrémont;75018;Paris;France;+33 1 72 44 16 67;restaurant;french;yes;48.89423;2.3369596
+node/9103151479;L'Authentique;27 Rue du Pressoir;28500;Vernouillet;France;+33 9 50 22 67 73;restaurant;"burger;couscous;bistro";only;48.7202135;1.3689958
+node/9105472938;Rapido Pizza;2 Rue du Château;95550;Bessancourt;France;+33139609595;fast_food;pizza;yes;49.0379762;2.211863
+node/9122969725;MAHO'S MEAT;3 Andelsbachstraße;79725;Laufenburg (Baden);France;+49 7763 8016616;fast_food;kebab;yes;47.5656409;8.0663372
+node/9137460092;Jolie Baguette;5 Kämmererstraße;;;France;;fast_food;french;yes;49.6307093;8.3616824
+node/9186982410;New Moghol Cheese Naan;14 Rue Raymond Poincaré;16000;Angoulême;France;+33 9 55 20 74 87;restaurant;"indian;curry";yes;45.6486585;0.1630188
+node/9193523539;Toscana;71 Hauptstraße;77839;Lichtenau;Allemagne;+49 7227 9940022;fast_food;"kebab;pizza";yes;48.7235869;8.0028266
+node/9230929147;Veggi en Grill;32 Belfortstraat;;;France;+32 484 12 16 06;restaurant;syrian;only;51.0558379;3.7276704
+node/9247269233;Ranya;41 Fife Road;KT1 1SF;Kingston upon Thames;France;;restaurant;"middle_eastern;kurdish";yes;51.4120423;-0.3020383
+node/9278632522;Pizza Cesar;1 Keizervest;9000;Gent;France;+32 9 225 07 05;restaurant;"kebab;pizza";only;51.0419083;3.7394721
+node/9289227927;World of pide;10 In der Muslen;78054;Villingen-Schwenningen;France;+49 7720 9683091;fast_food;turkish;yes;48.0633925;8.5358453
+node/9344233716;Chrono Pizza;36 Rue Charles Stractman;90000;Belfort;France;+33 3 63 78 74 64;restaurant;"pizza;burger;sandwich";yes;47.6348229;6.8539775
+node/9376829753;Crepy Food;4 Place de la République;;;France;+33 3 44 88 39 13;restaurant;;yes;49.2379629;2.8877761
+node/9431191736;L'AS Burger OULD ABBES;1 Avenue Gustave Eiffel;44810;Héric;France;;fast_food;;yes;47.4143538;-1.6634094
+node/9439894601;Resto Milli;1 Rue Jean Jaurès;68170;Rixheim;France;+33 3 89 61 78 04;fast_food;"kebab;sandwich;pizza;turc;salad";yes;47.7655462;7.3938165
+node/9467888944;Tadim;13 Rue François Mauriac;56600;Lanester;France;;fast_food;"kebab;pizza;burger";yes;47.7655249;-3.3468994
+node/9493000143;Truck In Restaurant;15 Kruichling;73230;Kirchheim unter Teck;France;+4970219800015;restaurant;;yes;48.6439563;9.4294248
+node/9504282918;Carthage shawarma;39bis Rue Jean Jaurès;56600;Lanester;France;+33 2 97 80 79 86;fast_food;kebab;yes;47.7639141;-3.3609702
+node/9540446488;Delikato;6 Dreieichplatz;63303;Dreieich;Allemagne;;fast_food;;yes;49.9999451;8.7120481
+node/9550138455;Pizza Cosy;67 Avenue Alsace Lorraine;38000;Grenoble;France;+33 4 85 87 06 00;fast_food;pizza;yes;45.1899605;5.7159009
+node/9556543177;Bittenfelder Dönerie;116 Schillerstraße;71336;Waiblingen;France;+497146281494;fast_food;kebab;yes;48.8909228;9.3173518
+node/9565450027;Maydonoz Döner;22 Obermarkt;67547;Worms;Allemagne;;fast_food;kebab;only;49.6321731;8.3616553
+node/9575133981;Grillade d'Orient;38 Place des Pavillons;69007;Lyon;France;+33 4 78 69 84 60;restaurant;"sandwich;kebab;lebanese;salad";yes;45.7302614;4.8296307
+node/9575889617;Walili Dworp;603 Alsembergsesteenweg;1653;Dworp;France;+32 479 02 02 60;restaurant;moroccan;yes;50.7301699;4.2986909
+node/9603224174;Le Kebab;14 Rue Perrin;;;France;+33 3 84 24 78 88;restaurant;kebab;yes;46.6742413;5.5543921
+node/9603641479;grill'wok;Rue du Commandant Cousteau;33240;saint-André-de-Cubzac;France;;fast_food;"thai;chinese";yes;44.9927687;-0.4481523
+node/9651065561;Big Moh;7 Avenue du 8 Mai 1945;76610;Le Havre;France;+33 2 77 67 92 52;restaurant;burger;yes;49.5134871;0.162806
+node/9658385538;L'Escale Byzantine;2 Avenue Faidherbe;59240;Dunkerque;France;+33361177377;restaurant;turkish;yes;51.0459577;2.3891755
+node/9660734560;O'Campus;31 Rue Victor Bart;78000;Versailles;France;+33 1 78 52 74 23;fast_food;"kebab;greek";yes;48.8091848;2.1462392
+node/9662562903;Maison Didon;166 Rue Saint-Charles;;;France;+33 1 40 60 14 11;restaurant;"arab;mediterranean";yes;48.8416803;2.2810153
+node/9665581800;KAROOT;77 Phoenixstraat;9000;Gent;France;+32 490 46 02 68;restaurant;bistro;only;51.058227;3.7053466
+node/9672729617;Little Persia;7 Avenue Louis-Ruchonnet;1003;Lausanne;France;+41 21 357 38 57;restaurant;persian;yes;46.5180556;6.6268775
+node/9697841791;L'Anatolie;30 Rue Lecourbe;;;France;+33 3 84 47 20 58;fast_food;kebab;yes;46.6745224;5.5502405
+node/9705504055;Apla Souvlaki;1 Longford Road;PO21 1BS;Bognor Regis;France;;fast_food;greek;yes;50.7869089;-0.6766544
+node/9705775871;Food Point;456B Greifenbach;;;France;+41 76 793 62 11;restaurant;;yes;46.5965187;7.9074212
+node/9706878043;Gaziantep Ocakbasi;96 Holländische Straße;;;France;+49 561 28726951;restaurant;"turkish;kebab";yes;51.3292705;9.4998217
+node/9724945824;Take Out Burger;61 Königsplatz;;;France;+49 1520 8569283;fast_food;burger;yes;51.3166106;9.4987946
+node/9731280754;Chic’n Burger;4 Rue de la République;93230;Romainville;France;+33176583476;fast_food;"burger;chicken";yes;48.8835449;2.4403852
+node/9734399554;Montliban;58 Siegburger Straße;53229;Bonn;France;+49 228 28615005;restaurant;lebanese;yes;50.7422373;7.1343128
+node/9737112005;Ô Saveur;32 Boulevard Paul Vaillant-Couturier;93100;Montreuil;France;+33651857163;restaurant;"turkish;kebab";yes;48.86543;2.4438597
+node/9737941917;Cosy Tacos;57 Allée Serr;33100;Bordeaux;France;+33 5 56 40 80 97;fast_food;tacos;yes;44.8429772;-0.5584001
+node/9757595607;Best Imbiss;32 Roonstraße;;;France;+49 721 827624;fast_food;"kebab;turkish;pizza";only;49.0022616;8.3866959
+node/9770130677;Kals Burger;78 Rue Nationale;31210;Montréjeau;France;+33 5 31 61 37 58;fast_food;burger;yes;43.0856071;0.5634123
+node/9773857354;Ranch Chicken;2 Rue de Rome;94700;;France;+33 9 85 03 68 43;fast_food;kebab;yes;48.7902802;2.4344506
+node/9774917516;L'Alhambra;14 Avenue Charles de Gaulle;13140;Miramas;France;+33 4 23 65 82 15;fast_food;kebab;yes;43.5811714;5.0010637
+node/9779128164;Lamama;3 Rue Louise Weiss;31200;Toulouse;France;+33666186801;restaurant;"tea;salad;brunch;pastry;sandwich";yes;43.6406788;1.454109
+node/9779219419;La pointe pescade;203 Rue Jean Jaurès;56600;Lanester;France;+33 983422813;restaurant;;yes;47.7695662;-3.3513983
+node/9781540604;Curry house;72 Rue Beaumarchais;93100;Montreuil;France;+33 983036692;restaurant;indian;yes;48.8544343;2.4301937
+node/9788163457;I-Grill;140 Rue du Docteur Albert Schweitzer;59510;Hem;France;+33 3 74 09 86 22;fast_food;grill;yes;50.6699318;3.2006942
+node/9795774211;Ya Sham;22 Marienstraße;;;France;;fast_food;;yes;48.7730483;9.1727221
+node/9798326868;Tehran Restaurant;2 Grabenstraße;71672;Marbach am Neckar;Allemagne;+49 7144 1304875;restaurant;"kebab;arab";yes;48.9392432;9.2587919
+node/9801234228;L'Iwan;14 Place des Docteurs Charles et Christophe Mérieux;69007;Lyon;France;;restaurant;arab;yes;45.7325081;4.8260742
+node/9801304840;Dok Koon;15 Kammerstraat;;;France;+32 9 279 51 70;restaurant;thai;yes;51.0561566;3.726734
+node/9801852562;La Pomme d'Or;1 Avenue Voltaire;95250;Beauchamp;France;+33 1 30 40 17 17;fast_food;kebab;yes;49.0112885;2.2017872
+node/9811847581;Sushi Shop;60 Rue La Boétie;75008;Paris;France;;fast_food;sushi;yes;48.8734114;2.3123194
+node/9863575905;Pizzeria Sun;6 Victor-Slotosch-Straße;60388;Frankfurt am Main;France;+4961097067930;restaurant;pizza;yes;50.1447711;8.7504811
+node/9879362112;Dürne’s Pizza und Grill;13 Dürne;6842;Koblach;Autriche;+43 664 3867886;restaurant;"turkish;kebab";yes;47.3131091;9.6096813
+node/9904445735;Pasa Soul Food;36A Naunheimer Straße;35576;Wetzlar;France;+49 6441 2053883;fast_food;kebab;yes;50.5755472;8.5093685
+node/9937762117;Frituur ‘t Patatje;21 Weggevoerdenstraat;8972;Poperinge;France;+32 57 37 58 03;fast_food;"friture;fries;burger";yes;50.9131466;2.6300963
+node/9951285065;Naan’s;42 Boulevard du Président Wilson;06600;Antibes;France;+33 4 97 28 20 20;restaurant;kebab;yes;43.5771427;7.1179316
+node/9959886871;O'Delices;5 Boulevard Gambetta;;;France;;fast_food;mexican;yes;43.8847139;4.854757
+node/9967400896;German Doner Kebab;1 Park Way;PO9 1HH;Havant;France;;fast_food;kebab;yes;50.8524871;-0.9851821
+node/9988414406;City Döner;35 Kolpingstraße;58706;Menden (Sauerland);France;;fast_food;kebab;yes;51.4344315;7.7993881
+node/10041378589;Thaï Et Sushi;90 Boulevard de la Boissière;;;France;+33142876764;restaurant;sushi;yes;48.8779448;2.4577805
+node/10059452463;Little Persia;4 Rue du Bourg;1037;Etagnières;France;+41 76 242 67 85;restaurant;persian;yes;46.6014295;6.6115348
+node/10064432995;AdanA Grill;79 Hauptstraße;79730;Murg;France;;fast_food;"kebab;pizza;burger";yes;47.554184;8.0273615
+node/10077676417;Healthy Appetite;171 King Street;W6 9JT;London;France;;fast_food;"fish_and_chips;kebab;baked_potatoes;sandwich;burger";yes;51.4925422;-0.2328025
+node/10095905519;Pitaya;64 Place Drouet d'Erlon;51100;Reims;France;+33 3 74 11 49 73;fast_food;thai;yes;49.2561082;4.0269286
+node/10106174010;Talha;85 Boulevard Saint-Symphorien;;;France;"+33 3 87 38 62 38; +33 6 89 04 78 28";fast_food;sandwich;yes;49.1149237;6.1527977
+node/10110391318;Lezzet;106 Saint Mary Street;CF10 1DX;Cardiff;France;+44 29 2132 1415;restaurant;turkish;yes;51.4791675;-3.178828
+node/10111841163;Crunchy Kebab;37 Friedrich-Ebert-Straße;34117;Kassel;Allemagne;+49 561 72 988 828;fast_food;kebab;yes;51.3146762;9.4835534
+node/10131036962;O'bendo;28 Rue Saint-Nicolas;72300;Sablé-sur-Sarthe;France;+33 9 75 31 15 14;fast_food;kebab;yes;47.8382531;-0.3266798
+node/10157641036;Royal Kebab;5 Strada Statale 11 Padana Superiore;;;France;+39 346 949 1481;fast_food;kebab;yes;45.4797387;9.6928495
+node/10166997519;Fried Chicken and Tacos;89 Rue du Faubourg Bonnefoy;31500;;France;;fast_food;"tacos;burger";yes;43.619657;1.4569428
+node/10180596770;Treffpunkt Fröndenberg Grill;37 Alleestraße;58730;Fröndenberg/Ruhr;France;+49 237370763;fast_food;kebab;yes;51.4729927;7.7727803
+node/10180858874;BENS & BAHARS;122a Bräukerweg;58708;Menden (Sauerland);France;+49 23739110839;fast_food;kebab;yes;51.4373794;7.7606625
+node/10184386474;Jean le Croquant - 610;10 Rue Louis Breguet;34830;Jacou;France;+33 7 56 96 87 78;fast_food;"croque-monsieur;sandwich;frites;salad";yes;43.658692;3.9021597
+node/10203944660;Cheez'men;20 Place Jean Delvainquière;59150;Wattrelos;France;+33 1 25 78 65 48;restaurant;burger;yes;50.7008088;3.2148958
+node/10217140893;Baran Kebap;1 Robert-Koch-Straße;;;France;+49 201 45883083;fast_food;"Döner;turkish";yes;51.4377213;6.9903111
+node/10218148999;Frango assado;14 Rue Charles de Gaulle;94140;Alfortville;France;+33 1 88 28 10 49;fast_food;"chicken;burger;salad;dessert";yes;48.8144436;2.4134664
+node/10233020181;Le Chélia;6 Place de la Gare;59100;Roubaix;France;;restaurant;;yes;50.6954468;3.1644217
+node/10253435787;Turkish Doner Kebab;4 Old Dover Road;SE3 7BT;London;France;+44 20 8259 4017;restaurant;kebab;yes;51.4767876;0.0207489
+node/10269290471;Mina's Imbiss;5 Josephstraße;;;France;;fast_food;;yes;51.3210147;9.515495
+node/10269346409;Hooyo's;5 Ölmühlenweg;;;France;;fast_food;;yes;51.3106475;9.516494
+node/10289377304;Ful Kitchen;106 Harkortstraße;44225;Dortmund;France;+49 231 13731537;restaurant;"indian;nepalese";yes;51.4753029;7.4336897
+node/10289977212;Restaurant Istanbul;146 Avenue Victor Hugo;93300;Aubervilliers;France;;restaurant;turkish;yes;48.9121871;2.380075
+node/10290843642;Chicken Spot;10 Avenue de la République;;;France;+33 986244777;fast_food;chicken;yes;48.9130656;2.3826548
+node/10293057478;Augster Pizza- & Kebaphaus;4 Borngasse;56337;Eitelborn;France;+492620950303;fast_food;"pizza;kebab;turkish;salad";yes;50.3755147;7.7234927
+node/10293692933;Murgtal Kebap;2 Rothenbächlestraße;79730;Murg;France;+49 7763 9259463;fast_food;kebab;yes;47.5552848;8.0127188
+node/10316969554;Alibaba;7 Place Paul Doumer;53200;Château-Gontier;France;;fast_food;"kebab;burger";yes;47.82699;-0.7064487
+node/10542542585;Istanbul;47 Viale Luigi Borri;21100;Varese;France;+39 389 5846985;fast_food;"kebab;pizza";only;45.8087444;8.8366533
+node/10571359625;Little Curry;4 Köllikerstrasse;5036;Oberentfelden;France;+41 62 723 95 03;fast_food;indian;yes;47.3553611;8.0456981
+node/10572631359;Krousty Sabaïdi;2 Rue Françoise Héritier;;;France;;restaurant;thai;yes;45.7706853;4.8778468
+node/10580941367;so good;32 Rue Frémicourt;75015;Paris;France;;fast_food;"kebab;burger;tacos;pizza";yes;48.8475054;2.2997024
+node/10582011068;Pizza Mi / Parking de Neptune;Parking de Neptune;07700;Bourg-Saint-Andéol;France;+33 6 19 65 59 99;restaurant;pizza;yes;44.3667865;4.6465978
+node/10595179066;Royal Mahal Norbury;1538-1540 London Road;SW16 4EU;London;France;;restaurant;indian;yes;51.4132762;-0.124222
+node/10612583288;Foodbox;3 Rue de la Station;;;France;+32 82 61 45 69;fast_food;"burger;ice_cream";yes;50.2602291;4.9101908
+node/10614419746;Pitta Istanbul;39 Bevrijdersstraat;9180;Moerbeke;France;+32 9 278 05 62;fast_food;"turkish;pitta;burger";yes;51.1740675;3.9398777
+node/10633941574;City-Kebap;15 Marktplatz;78120;Furtwangen im Schwarzwald;France;+49 772 35044450;fast_food;kebab;yes;48.0514188;8.2057892
+node/10694499899;O'Guiers;79 Route de Belley;38490;Aoste;France;+33 9 81 27 69 79;fast_food;kebab;yes;45.5888748;5.6071525
+node/10711417762;FOOD BROTHER;15 Graf-von-Galen-Ring;58095;Hagen;Allemagne;+49 2331 7397644;fast_food;burger;yes;51.362431;7.4633305
+node/10780746740;Mille Délices Food & Drinks;242 Abdijstraat;2020;Antwerpen;France;+32 3 646 41 94;restaurant;;yes;51.1857977;4.38819
+node/10781247354;Smokey;16 Place des Docteurs Charles et Christophe Mérieux;69007;Lyon;France;+33 4 37 66 35 36;restaurant;"steak_house;burger";yes;45.7321308;4.8260199
+node/10784820330;Happy snack;6 Rue du Dr Veyrat;;;France;+33 4 79 84 16 18;fast_food;kebab;yes;45.5007865;6.0593304
+node/10790509404;Babel Dwichs;11 Rue Bertin Poirée;75001;Paris;France;;fast_food;"sandwich;salad;dessert";yes;48.8588465;2.3447778
+node/10807990763;Tacos Square;76 Avenue du Mas Saint-Laurent;30600;Vauvert;France;+33 4 66 35 36 91;fast_food;"burger;kebab;tacos";yes;43.7080677;4.2690508
+node/10816867923;Ibo Döner;10 Rehhütter Straße;67141;Neuhofen;Allemagne;;fast_food;"arab;kebab;pizza;turkish";yes;49.4207763;8.4260678
+node/10833693825;O'Naan & Burgers;6 Rue de l'Église;13140;Miramas;France;+33 7 65 68 15 70;restaurant;burger;yes;43.5833016;5.0010526
+node/10833988842;La maison du grill;42 Avenue du Général Leclerc;78220;Viroflay;France;+33 1 39 43 09 23;fast_food;kebab;yes;48.8044442;2.1775471
+node/10867028536;O'Tacos;1 Boulevard Charles Gautier;44800;Saint-Herblain;France;;fast_food;french_tacos;yes;47.2212891;-1.6046976
+node/10867028537;G La Dalle;1 Boulevard Charles Gautier;44800;Saint-Herblain;France;;fast_food;burger;yes;47.2213137;-1.6048318
+node/10876238296;Keopi;23 Passage Verdeau;75009;Paris;France;+33 1 47 70 86 24;restaurant;korean;yes;48.8736803;2.342322
+node/10881190913;A Table !;102 Rue Émile Zola;51100;Reims;France;+33 3 26 40 17 20;restaurant;sandwich;yes;49.2682187;4.0265906
+node/10899311938;Le Déji;Rue Henri Wallon;38400;Saint-Martin-d'Hères;France;+33 6 52 93 58 28;fast_food;"sandwich;burger";yes;45.1743659;5.7614168
+node/10922152205;marmaris;26 Avenue de Paris;95600;Eaubonne;France;+33 1 34 16 42 49;fast_food;kebab;yes;48.9924007;2.2840197
+node/10946759948;Win Burger;15 Rue du Berry;;;France;+33 9 51 82 04 95;fast_food;burger;yes;49.4348163;2.1063849
+node/10971060889;Presto Tandoori;34 Route de Mondonville;31700;Cornebarrieu;France;+33 5 61 30 06 70;fast_food;kebab;yes;43.6569152;1.3182576
+node/10977115830;Nur Malaysia Paris;145-147 Rue Ordener;75018;Paris;France;+33 9 72 82 76 80;restaurant;"malaysian;asian";yes;48.8931684;2.3391106
+node/10992880844;Maeme's Piri Piri;Victoria Road;GU11 1JE;Aldershot;France;+44 1252 403881;fast_food;chicken;yes;51.2483261;-0.7630393
+node/10998292207;Peninsula;"141,143 Greenwich South Street";SE10 8NX;London;France;+44 20 3345 7116;restaurant;"indian;malaysian";yes;51.4734179;-0.0147642
+node/11003215745;L'Angelina;61 Avenue de France;75013;;France;;restaurant;italian;only;48.8271214;2.3795964
+node/11004048174;Le goût du poulet;1 Rue du Nil;44800;Saint-Herblain;France;+33633589135;fast_food;antillaise;yes;47.241534;-1.6080294
+node/11008638899;Capo's Dönerhaus;18 Hauptstraße;73061;Ebersbach an der Fils;France;+49 152 38244297;fast_food;"kebab;burger;pizza;fast_food;turkish;italian";yes;48.7140764;9.5263995
+node/11011989587;O’Food;216 Boulevard Voltaire;75011;;France;;fast_food;pizza;yes;48.8530213;2.3877551
+node/11012046079;K-Town;174 Boulevard Voltaire;75011;;France;;restaurant;korean;yes;48.8551803;2.3841768
+node/11014029076;Pizza King;19 Station Road;GU11 1HT;Aldershot;France;+44 1252 321311;fast_food;"pizza;burger";yes;51.2478114;-0.761754
+node/11042708161;Msemen;34 Hoogstraat;2000;Antwerpen;France;+32 484 63 81 28;restaurant;"moroccan;arab";yes;51.2198693;4.3982567
+node/11061518306;Hob's - Hut of Burger;5 Wildunger Straße;70372;Stuttgart;France;;restaurant;burger;yes;48.8022765;9.2202235
+node/11079403477;Rafi Pizza & Döner;4 Kasseler Straße;35274;Kirchhain;Allemagne;;fast_food;"pizza;turkish;burger;salad";yes;50.826204;8.918229
+node/11081022472;Tataouine;27 bis Avenue Jean Jaurès;69150;Décines-Charpieu;France;+33  787439582;restaurant;tunisian;yes;45.7683996;4.9391651
+node/11084320504;Ali Baba;56 Boulevard du Général Leclerc;92110;Clichy;France;;fast_food;kebab;yes;48.9029342;2.3134197
+node/11091684514;Meraki;6 Waldstraße;74321;Bietigheim-Bissingen;France;+49 7142 52151;restaurant;greek;yes;48.9422539;9.1165188
+node/11112662577;Loulan Food;41 Kaiserstraße;;;France;+49 69 26488734;restaurant;asian;yes;50.1086978;8.6703417
+node/11115979461;Sushi Room;52 Rue Vacon;;;France;+33 4 91 33 47 43;restaurant;;yes;43.2947502;5.3766805
+node/11116080188;Pizza Laly;Avenue de la Première Armée;83300;Draguignan;France;+33 6 26 11 55 03;restaurant;pizza;yes;43.5320031;6.4722499
+node/11118943405;Dat Frittebüdche;127 Pontstraße;52062;Aachen;France;+49 241 47588438;fast_food;lebanese;only;50.7802629;6.0800023
+node/11123956905;Vinayaka Restaurant;103 Cours de l'Argonne;;;France;+33 5 56 94 53 30;restaurant;indian;yes;44.827725;-0.575542
+node/11153176750;Milano's Pizza Fried Chicken;106 Trafalgar Road;SE10 9UW;London;France;+44 20 8858 4777;fast_food;"pizza;chicken";yes;51.4840941;0.0017559
+node/11210351326;Europa Grill;8a Ludwigsplatz;64283;Darmstadt;Allemagne;+49 6151 9814111;fast_food;;yes;49.8703835;8.6546491
+node/11212855414;Chiken Tacos;16 Route de Montcenis;71200;Le Creusot;France;+33 9 51 76 58 12;fast_food;"chicken;tacos";yes;46.8040958;4.4129207
+node/11220221982;Ada Kebab;217 Route de Vienne;69008;Lyon;France;+33 4 78 01 67 90;fast_food;"kebab;tacos";yes;45.7308031;4.8537549
+node/11230668050;Tacos Time;135 Avenue Paul Santy;69008;Lyon;France;+33 4 78 74 20 09;fast_food;kebab;yes;45.7264012;4.8803973
+node/11231259639;L'Atelier Artisan Crêpier - Lyon;Rue du Docteur Bouchut (mall);;;France;;restaurant;crepe;yes;45.7600076;4.8554419
+node/11274279467;Aux mille et une saveurs;51 Avenue Jean Jaurès;69200;Vénissieux;France;;restaurant;"maghrebi;moroccan;algerian;tunisian;mediterranean";yes;45.7004531;4.8825719
+node/11281168779;Fine Square;2 Boulevard de l'Europe;31120;Portet-sur-Garonne;France;+33 5 67 22 41 30;fast_food;"pizza;burger;thai;italian;regional";yes;43.5295;1.4038071
+node/11300372683;Favourite Chicken and Ribs;409 Kingston Road;KT19 0BT;Ewell;France;;fast_food;"burger;fried_chicken";yes;51.3678864;-0.2644818
+node/11331500131;Crrave;11 Blackheath Road;SE10 8PE;London;France;+44 20 8692 1924;fast_food;"burger;chicken;wings";yes;51.4739614;-0.0201579
+node/11333190385;Habibi - Syrische Küche;22 Nieder-Ramstädter Straße;64283;Darmstadt;Allemagne;;fast_food;syrian;yes;49.8694394;8.6600136
+node/11338279572;Köfteci Tekin;456 Uitbreidingstraat;;;France;;fast_food;turkish;yes;51.2006306;4.4324094
+node/11361083858;Damaskus Restaurant (Koblenz Stadtmitte);22-24 Pfuhlgasse;56068;Koblenz;France;+4926194234544;restaurant;"chicken;kebab";yes;50.3596237;7.5945482
+node/11361758436;Crêp'eat;Avenue Jean-Léon Laporte;64600;Anglet;France;+33559938204;fast_food;;yes;43.4883171;-1.4976764
+node/11362423343;Mangal Döner;2 Hohenfelder Straße;56068;Koblenz;France;;fast_food;kebab;yes;50.3612505;7.5928622
+node/11368163815;Sid Tacos;216 Avenue du Général de Gaulle;33290;Blanquefort;France;+33 9 84 08 10 89;restaurant;greek;yes;44.9289445;-0.6355923
+node/11382067793;Taj Mahal;160 Avenue Victor Hugo;34400;Lunel;France;+33 4 67 64 22 90;fast_food;"kebab;burger";yes;43.6782379;4.1327538
+node/11387452025;Chicken Addict;101 bis Boulevard de la Boissière;93100;Montreuil;France;+33176584537;fast_food;chicken;yes;48.8782155;2.4570574
+node/11395886750;Bôl;3b Rue de la Bienfaisance;;Paris;France;;restaurant;asian;yes;48.8767114;2.3209614
+node/11399140612;Le Kozy;8 Rue du Château d'Eau;76700;Gonfreville-l'Orcher;France;+33 2 76 89 26 45;restaurant;;yes;49.5106195;0.228441
+node/11400029940;Brasserie l'Opera;4 Rue Corneille;;;France;+33 6 37 96 43 79;restaurant;syrian;yes;43.2936802;5.3753644
+node/11400030055;Osè African Cuisine;14 Rue du Rocher;;;France;;fast_food;african;yes;48.8761125;2.3227573
+node/11417071375;Le Campus;4 Rue Guynemer;93200;Saint-Denis;France;+33 1 49 51 44 67;fast_food;"burger;kebab;pizza";yes;48.945941;2.3631151
+node/11423739730;Alcazar;10 Place Marcel Pointet;93240;Stains;France;+33982568078;restaurant;french;yes;48.9518896;2.3821018
+node/11466872806;Anatolie Restaurant;10 Quai du Châtelier;93450;L'Île-Saint-Denis;France;;restaurant;turkish;yes;48.9230986;2.3318437
+node/11482652645;oh!bowls;9 Rue Borde;;;France;+33 4 65 85 43 29;restaurant;indonesian;yes;43.2784077;5.3893065
+node/11503902112;Chicken factory;70 Rue Sant-Denis;;;France;;fast_food;chicken;yes;48.8616842;2.3492313
+node/11503924570;Los Brothers;73 Rue Saint-Denis;;;France;+33 1 53 40 85 56;fast_food;"kebab;burger;sandwich";yes;48.8616376;2.3489889
+node/11521863691;Quick;90 Route du Général de Gaulle;67300;Schiltigheim;France;+33374880048;fast_food;burger;yes;48.6101899;7.7345191
+node/11524451950;Le Bourgeois;245 Route de Clisson;44230;Saint-Sébastien-sur-Loire;France;+33 7 53 91 29 55;restaurant;;yes;47.1888468;-1.502287
+node/11533937991;Chicken Street;5 Avenue du Rhône;74000;Annecy;France;+33 4 80 94 90 84;fast_food;chicken;only;45.89882;6.1178638
+node/11578480639;La Chouchou;42 Rue Amiral Pierre;21000;Dijon;France;;restaurant;;yes;47.3032251;5.0583353
+node/11587090018;emrah kebab;107 Rue du Corps de Garde;44100;Nantes;France;;fast_food;kebab;yes;47.2165389;-1.5997346
+node/11587749795;Pizza GoGo;Holmesdale Road;;Reigate;France;+44 1737 302080;fast_food;pizza;yes;51.2423492;-0.204313
+node/11598190435;Planet Food;24 Avenue du Parc;25000;Besançon;France;+33381505550;fast_food;"pizza;kebab";yes;47.2180688;5.9710155
+node/11602300069;Bay Side;1-5 Rue Jean-Jacques Rousseau;94200;Ivry-sur-Seine;France;+33 1 88 61 34 14;restaurant;"pizza;burger;salad";yes;48.8210605;2.3909085
+node/11613272021;La Kazdalerie;6 Rue Saint-Vincent de Paul;75010;Paris;France;;fast_food;moroccan;yes;48.8797512;2.3522694
+node/11646566276;Fituur Waregems Posterijtje;709 Gentseweg;8793;Sint-Eloois-Vijve;France;+32 486 25 73 98;fast_food;"friture;burger;Homemade dishes;allergenenvrij;fries";yes;50.9034752;3.4096979
+node/11659467033;Origine BK;19 Rue du Mirail;;;France;+33 9 79 14 48 70;fast_food;kebab;yes;44.834182;-0.5712714
+node/11708395669;Kowok;21 Cours Barbey;;;France;+33 7 45 38 21 89;fast_food;thai;yes;44.8270795;-0.564045
+node/11726966883;Eiffel steakhouse;15 Rue Gustave Eiffel;95190;Goussainville;France;+33 1 39 35 00 66;restaurant;steak_house;yes;49.0220671;2.4668369
+node/11763972062;French Berliner Factory;6 bis Avenue Marie Reynoard;38000;Grenoble;France;+33 4 76 69 00 30;fast_food;"kebab;burger";yes;45.1674394;5.7281985
+node/11802169629;Resto Grill;11 Avenue Jean Jaurès;51100;Reims;France;;restaurant;;yes;49.2578836;4.0401368
+node/11804249665;Abi's Luzern Kebab;13 Theaterstrasse;;;France;;restaurant;kebab;yes;47.0498138;8.307015
+node/11809058842;Lawale Simbo;181 Rue Robespierre;93170;Bagnolet;France;"+33 6 66 20 79 58; +33 9 50 66 14 00";restaurant;african;yes;48.8588932;2.4212103
+node/11816639754;My kebab;78 Avenue Jean Jaurès;51100;Reims;France;+33 3 26 02 05 48;fast_food;kebab;yes;49.2590774;4.0441738
+node/11822412076;My Kebab;15 Avenue Germain Perreard;74960;Cran-Gevrier;France;+33 4 50 62 47 02;fast_food;kebab;yes;45.9099137;6.1118822
+node/11847217171;Fries & Friends;210 Koolmijnlaan;3582;Beringen-Mijn;France;;fast_food;friture;yes;51.070467;5.2204223
+node/11862632311;Chicken Street;147 Rue de Crimée;75019;Paris;France;+33173772734;fast_food;chicken;only;48.8873286;2.3804511
+node/11867005002;Starfood;27 Hauptstraße;;;France;+49 2641 9188849;fast_food;;yes;50.5468998;7.1463002
+node/11885795089;Badshah Restaurant pakistanisch-indische Spezialitäten;8 Hauptstraße;34537;Bad Wildungen;France;+49 5621 9679043;restaurant;"indian;pakistani";yes;51.1124471;9.0773435
+node/11889626822;El Jasmin;2 Rue Lethuillier-Pinel;76100;Rouen;France;+33 9 82 48 36 17;fast_food;;only;49.4264169;1.0767478
+node/11896421388;Le Mistral;6 Avenue de l'Hôtel de Ville;93000;Bobigny;France;;fast_food;burger;only;48.905656;2.4442609
+node/11896883699;Snack Station;17 Stationsplein;3500;Hasselt;France;;fast_food;"kebab;burger;friture";yes;50.9310774;5.3284185
+node/11906943759;Oui Pizza;109 Rue Rosa Parks;91700;Fleury-Mérogis;France;+33169460648;restaurant;"pizza;burger;tacos;crêpe;sandwich";yes;48.6382082;2.3592761
+node/11906943761;Point B;92 Rue Rosa Parks;91700;Fleury-Mérogis;France;;fast_food;burger;yes;48.638505;2.3595828
+node/11907716435;L'Egyptien;48 Cours Lafayette;;;France;+33 4 94 09 34 57;fast_food;"falafel;burger";yes;43.1226413;5.935056
+node/11919588406;Minibig;48 Forum des Cardeurs;13100;Aix-en-Provence;France;+33 6 73 48 79 89;fast_food;"burger;american";yes;43.5299852;5.4458488
+node/11923600869;La Kazdalerie;7 Cours de la Somme;33000;Bordeaux;France;;fast_food;moroccan;yes;44.8300377;-0.5725216
+node/11931537724;Le Prince;9 Avenue d'Arches;08000;Charleville-Mézières;France;;fast_food;kebab;yes;49.7612693;4.7188847
+node/11933235432;Délis'86;6 Rue Nelson Mandela;86000;Poitiers;France;+33 5 49 55 31 12;fast_food;"kebab;burger;chicken";yes;46.5886157;0.3709662
+node/11938336313;Abang Toto's;557 Neusser Straße;50737;Köln;France;+49 221 54810557;restaurant;malaysian;only;50.9802101;6.9479933
+node/11949531320;Le Saint-Augustin;1 Rue Jeanne d'Arc;;;France;+33 1 64 47 12 64;restaurant;couscous;yes;48.7328976;2.2650749
+node/11952061799;Chez l'ancien;1 Avenue Roger Sémat;93200;Saint-Denis;France;;fast_food;"kebab;sandwich;baguette";yes;48.9445597;2.3567939
+node/11952082582;Kolt;1 Avenue du Colonel Fabien;93200;Saint-Denis;France;+33158699469;restaurant;bistro;yes;48.9441844;2.3559876
+node/11953701987;salt & smash;60 Christchurch Road;RG2 7AZ;Reading;France;+44 1183 271330;fast_food;"burger;american";yes;51.4428483;-0.9559188
+node/11956321118;Pizza Faa;49a Kölner Straße;;;France;+49 178 8658138;fast_food;pizza;yes;50.8149643;7.1580036
+node/11959134950;Sercys;2 Schulstraße;63538;Großkrotzenburg;France;+4915201340245;restaurant;"pizza;burger;kebab;italian";yes;50.0843235;8.9760482
+node/11964118646;Chicken Street;16 Place des Cerclades;95000;Cergy;France;+33668459351;fast_food;chicken;only;49.0374485;2.0820419
+node/11969649867;Marefat;69 Hauptstraße;70563;Stuttgart;Allemagne;+49 157 58550510;restaurant;afghan;yes;48.729834;9.1045312
+node/11974637550;Instant Kebab;1 Rue de Baldersheim;;;France;;fast_food;"burger;youfka;nugget;cordon bleu;kebab";yes;47.8174489;7.3811657
+node/11981901904;Noah – Restaurant & Lounge;3 Seeweg;69502;Hemsbach;Allemagne;+49 6201 2550942;restaurant;"burger;pizza;turkish";yes;49.5949695;8.6367774
+node/12006739298;Allo Pizza;92 Rue Gustave Laurent;51100;Reims;France;+33 3 26 97 07 28;fast_food;"pizza;burger";yes;49.2532392;4.0537246
+node/12015075297;Yokozuna Japanese Steakhouse;"Hilton London Gatwick, Horley";RH6 0LL;Gatwick;France;;restaurant;"steak_house;japanese;asian";yes;51.1566006;-0.1574843
+node/12043567901;Schawarma Meister;13 Kaiserstraße;77933;Lahr/Schwarzwald;France;+49 1521 4820365;restaurant;"syrian;shawarma";yes;48.3418792;7.8719699
+node/12049468362;Kaiser Pizza;51 Kaiserleistraße;63067;Offenbach am Main;France;+49 69 33022900;restaurant;"pizza;salad;italian";yes;50.1081422;8.732246
+node/12078551955;Berlin Döner Kebab;2 Avenue d'Aléry;74000;Annecy;France;+33 4 85 46 23 10;fast_food;kebab;yes;45.9010168;6.1209385
+node/12084967318;Alard;28 Antwerpsesteenweg;;;France;+32 465 92 32 81;restaurant;palestinian;only;51.0578335;3.7423643
+node/12096764113;MOMIZ;57 Rue de la Fraternité;47300;Villeneuve-sur-Lot;France;;fast_food;sandwich;yes;44.4071902;0.7081552
+node/12098989052;Lilo's;1 Charlottenstraße;;Villingen-Schwenningen;France;;fast_food;kebab;yes;48.0621181;8.5265704
+node/12104729779;HAZAR Kebab Haus;27 Römerstraße;56355;Nastätten;France;+49 6772 3034821;restaurant;"pizza;kebab";yes;50.1996635;7.8574093
+node/12110023101;Spice Bazaar;14 Groenplaats;2000;Antwerpen;France;+32 494667568;restaurant;indian;yes;51.2197694;4.4008768
+node/12120641104;Altstadt Falafel;Am Frankenbad;;;France;;fast_food;falafel;yes;50.7389029;7.0891611
+node/12123867343;Maki Time;114 Rue de la Béchade;;;France;+33 5 54 51 33 05;restaurant;sushi;yes;44.8234051;-0.6002433
+node/12150161888;Mr. Schawarma;28 Wilhelm-Leuschner-Straße;;;France;;fast_food;kebab;yes;49.6341713;8.3576628
+node/12150464938;Le Genny's;3 Rue de Gex;01630;Saint-Genis-Pouilly;France;+33977067551;fast_food;burger;yes;46.2433412;6.0211497
+node/12174647751;Shalimar;41 Rue de la Capelle;;;France;+33 7 65 68 48 75;restaurant;indian;yes;44.0995364;3.0810274
+node/12174849211;Snack express;53 Avenue du Neuhof;;;France;+33 6 27 24 26 20;fast_food;"friture;sandwich";yes;48.5535206;7.7664023
+node/12177920301;Le Kashmir;150 Rue du 4 Août 1789;69100;Villeurbanne;France;+33 4 37 43 06 01;restaurant;indian;yes;45.7641947;4.8908542
+node/12186737951;T.O.G Doner & Grill;413 Kingston Road;KT19 0BT;Ewell;France;+44 20 3645 7156;fast_food;kebab;yes;51.3679791;-0.2645939
+node/12211121020;Tasty Crousty;92 Boulevard des États-Unis;69008;;France;;fast_food;chicken;yes;45.7307907;4.8660421
+node/12222126292;Lotus;108 Ostwall;47798;;France;+49 2151 1514794;restaurant;indian;yes;51.3309072;6.5666183
+node/12222944876;Oishi;21 Place du Docteur Calmette;59820;Gravelines;France;+33 3 28 61 08 68;restaurant;"asian;japanese";yes;51.0031502;2.11106
+node/12223022614;Ô'Jap;3 Rue Rosa Bonheur;77000;Melun;France;+33 9 84 10 03 34;restaurant;japanese;yes;48.5260246;2.6538832
+node/12228117140;La Kazdalerie;16 Rue Villeroy;69003;Lyon;France;+33 6 41 97 28 02;fast_food;moroccan;yes;45.7570278;4.8439601
+node/12266031891;Antakya;57 In der Muslen;78054;Villingen-Schwenningen;France;+497720 3049919;fast_food;kebab;yes;48.0622508;8.5326266
+node/12277879759;Chef Falafel;61 Avenue Léopold-Robert;2300;La Chaux-de-Fonds;France;+41 79 199 09 87;restaurant;middle_eastern;yes;47.0997679;6.8254817
+node/12296564319;Mykonoss Victoria;No: 63 Wilton Road;SW1V 1DE;London;France;+44 20 7967 3225;restaurant;"greek;breakfast;lunch;dinner;mediterranean;cafe;sandwich";yes;51.4931926;-0.1409221
+node/12314169310;Scham Imbiss;8 Sandstraße;72793;Pfullingen;France;+4917663828918;fast_food;"kebab;pizza;turkish";yes;48.4582545;9.2251942
+node/12315930815;Kapsaloon;7 Rue de la Paix;08000;Charleville-Mézières;France;+33 3 24 56 38 22;fast_food;"burger;kebab;french_tacos;tacos";yes;49.7723921;4.7208322
+node/12324705128;L'Adress;Avenue de la Résistance;17000;La Rochelle;France;;restaurant;;yes;46.1722072;-1.1801419
+node/12326762021;Bon'Aan Petit;2 Place du 30 Août 1944;51100;Reims;France;+33 3 51 24 31 02;fast_food;indian;yes;49.2572269;4.0446489
+node/12338877991;Dogan Grill Restaurant Offenbach;2a Ottersheimer Straße;76877;Offenbach an der Queich;France;+4963489729555;restaurant;"turkish;döner;barbecue";yes;49.1987314;8.2057733
+node/12358170153;Woody's;89 Avenue Paul Marcellin;69120;vaulx-en-velin;France;+33 9 86 23 30 59;fast_food;"burger;pizza;dessert";yes;45.7790179;4.9307943
+node/12378235849;Crousty One;29 Rue de Paris;59500;Douai;France;;fast_food;"chicken;wings";yes;50.3673905;3.0817191
+node/12386638568;Le Maroc;7 Porte Henri IV;78320;Le Mesnil-Saint-Denis;France;+33 7 81 51 43 83;restaurant;moroccan;yes;48.7435495;1.9495516
+node/12394767974;Mosaïc;26 Route d'Ars;17670;La Couarde-sur-Mer;France;+33 5 46 51 07 83;restaurant;;yes;46.1983247;-1.4364888
+node/12402597724;Burger-Murger;4 Kirchplatz;45525;Hattingen;France;;fast_food;burger;yes;51.3979894;7.1843545
+node/12416681465;Royal Food 26;Avenue du Général de Gaulle;26200;Montélimar;France;+33 9 83 51 35 18;fast_food;"kebab;pizza;burger";yes;44.5575275;4.7475175
+node/12457195290;BS Kebab;8 Place Simon;44290;Guémené-Penfao;France;;fast_food;"kebab;burger;sandwich";yes;47.6285469;-1.8328139
+node/12468675170;City Wrap;6 Uhlandstraße;78054;Villingen-Schwenningen;France;;fast_food;wrap;yes;48.0624752;8.5353171
+node/12470824157;L'ABC Pizza;30 Avenue de Vallouise;05120;L'Argentière-la-Bessée;France;+33 6 85 65 81 79;restaurant;pizza;yes;44.7966466;6.5589767
+node/12471974015;Le Chameau;14 Rue du Pont;95000;Neuville-sur-Oise;France;+33 1 30 32 31 68;restaurant;"moroccan;mediterranean;middle_eastern";yes;49.0145279;2.0581011
+node/12475379138;Smatch & Beef;2 Place Julie Daubié;69008;Lyon;France;+33 9 60 06 26 13;fast_food;burger;yes;45.7331674;4.8825873
+node/12484136259;Bulma Cooks;3 Rue de la Bourbre;38230;;France;;restaurant;"pizza;french";yes;45.7673895;5.1941482
+node/12500514804;Antep Grill by Adem;90 Hauptstraße;51491;Overath;France;+49 2206 9077201;fast_food;"kebab;pizza;italian;pasta;turkish;salad;dessert";yes;50.9339841;7.2906604
+node/12506750311;124;160 Grand'Rue;57190;Florange;France;+33 9 51 41 82 39;restaurant;fast_food;yes;49.3262886;6.1203389
+node/12506762218;Le Sésame;182 Grand'Rue;57190;Florange;France;+33 3 82 58 09 04;restaurant;oriental;yes;49.3253166;6.1187113
+node/12506790471;Snack Karadeniz;11 Rue Nationale;57190;Florange;France;+33 3 82 58 13 39;restaurant;kebab;yes;49.3179094;6.1139837
+node/12513684097;Kin Di Tai;"5 Rue Saint-Saëns,";91240;Saint-Michel-sur-Orge;France;+33 1 69 51 26 63;restaurant;"thai;sushi";yes;48.6359902;2.3186338
+node/12520908243;Le délice;8 Place de la Libération;32000;Auch;France;+33 9 86 47 35 61;restaurant;"kebab;tacos";yes;43.646416;0.5837007
+node/12525087855;Signorino;329 Avenue Jules Ferry;13600;La Ciotat;France;+33 9 78 81 11 01;restaurant;pizza;yes;43.1834999;5.6031761
+node/12532184547;Salam en Ré;16bis Avenue du Général de Gaulle;17410;Saint-Martin-de-Ré;France;+33 9 86 68 85 53;restaurant;oriental;yes;46.198075;-1.3595862
+node/12532943047;Pizza & Kebab House;208 Deptford High Street;;London;France;;fast_food;"pizza;kebab;burger;chicken";yes;51.4810342;-0.0262345
+node/12534228452;Ô Redou;722 Route de Frans;69400;Villefranche-sur-Saône;France;;restaurant;"burger;tacos;pizza";yes;45.9848859;4.7306375
+node/12541915830;Yaya Pizz;86 Rue du Faubourg Saint-Nicolas;21200;Beaune;France;+33983968910;restaurant;"kebab;pizza;burger";yes;47.0308556;4.8420549
+node/12567439667;Champa Valence;67 Rue Madier de Montjau;;;France;+33 9 53 39 96 41;restaurant;"lao;thai";yes;44.9324673;4.894745
+node/12574449033;OFF THE HOOK - Fish and Chips;11-14 Madeira Drive;BN2 1PS;Brighton;France;;fast_food;fish_and_chips;yes;50.8191417;-0.1319555
+node/12576855095;Kashmir;21 Rue de la Couronne;;;France;+33 4 86 31 40 83;fast_food;"kebab;indian;pakistani";yes;43.5278932;5.4456941
+node/12593417031;Pitaya;70 Rue de la Bongarde;92230;Gennevilliers;France;;fast_food;thai;yes;48.9299784;2.3199472
+node/12593515213;Les Portes d'Orient;8 Avenue Eugène Thome;30200;Bagnols-sur-Cèze;France;+33 6 03 08 68 12;fast_food;oriental;yes;44.1615362;4.6259049
+node/12596524431;Campus Kebab;84 Rue Henri Depagneux;69400;Villefranche-sur-Saône;France;+33474600739;fast_food;kebab;yes;45.9769403;4.7170853
+node/12615511491;Le petit creux 30;6 Rue de la République;30200;Bagnols-sur-Cèze;France;+33 7 49 79 79 22;restaurant;"dessert;pizza;salad;steak_house";yes;44.1625158;4.6196309
+node/12616652927;Pita Pan;10 Mainzer Straße;64521;Groß-Gerau;Allemagne;+49 176 41964376;fast_food;"burger;fries";yes;49.9212378;8.4806608
+node/12618902722;Topkapi Kebab;88 Rue de la Benauge;;;France;+33 5 56 40 32 31;fast_food;kebab;yes;44.8405365;-0.5543781
+node/12620187321;Ana's;37 Hauptstraße;88048;Friedrichshafen;France;+497541609070;restaurant;indian;yes;47.6916607;9.4877918
+node/12633520273;GreenZen Poké;unit 2 Canada Water Station;SE16 7ED;London;France;;fast_food;japanese;yes;51.4977383;-0.0494997
+node/12633775599;Chicken Street;39 Place d'Armes;59500;Douai;France;;fast_food;chicken;only;50.368025;3.08238
+node/12640632678;Le Swallow;1 Route de Rouen;78270;Notre-Dame-de-la-Mer;France;+33981156986;fast_food;;yes;49.0326491;1.5603584
+node/12696210494;L'étoile de Saint-Exupéry;2 Avenue Géo André;78200;Mantes-la-Jolie;France;+33 7 83 59 04 42;fast_food;kebab;yes;48.9965574;1.6912964
+node/12737294581;Food Brother;Kesselsgracht;52146;Würselen;France;+49 160 98480099;fast_food;burger;yes;50.8265238;6.1303135
+node/12739553306;Faso-dibi;23 Avenue Jean Moulin;93100;Montreuil;France;;restaurant;african;yes;48.859808;2.4491622
+node/12744245801;SOPUNG;44 Weinbergstraße;64285;Darmstadt;Allemagne;+49 6151 9738022;restaurant;korean;only;49.8557863;8.6469078
+node/12747680671;Piou! Piou!;229 Rue Saint-Denis;;;France;;fast_food;burger;yes;48.8672136;2.3513765
+node/12747725004;Piou! Piou!;3 Rue Saint-Lazare;;;France;;fast_food;burger;yes;48.8767715;2.3384133
+node/12749753608;Nach!;12 Mail des Cerclades;95000;Cergy;France;+33953820118;fast_food;"chicken;wings";yes;49.0368398;2.0801983
+node/12749753609;Tasty Crousty;63 Rue Francis Combe;95000;Cergy;France;+33695175675;fast_food;;yes;49.0448142;2.0711801
+node/12785627086;Maestro‘s;86 Fahrstraße;64832;Babenhausen;Allemagne;+49 6073 7239123;fast_food;"pizza;burger;fried_chicken;pasta";yes;49.9651927;8.9500522
+node/12788057612;Casa Rosa;212 Boulevard Macdonald;75019;Paris;France;+33 1 40 16 55 39;restaurant;italian;yes;48.8989201;2.372437
+node/12809553449;Duran's Kebap Haus;7 Untere Hauptstraße;;;France;+49 7825 869778;fast_food;kebab;yes;48.294633;7.8244356
+node/12820739807;Turquoise Kebab;12 Rue Jean Ligonnet;;;France;+33 4 37 20 04 21;fast_food;"kebab;turkish";yes;45.5918926;4.7705312
+node/12827985543;Universoy;109 Boulevard Descartes;;;France;+33 1 30 68 90 33;fast_food;;yes;48.7697919;2.0414973
+node/12833518993;Starfood;169 Avenue du Président Wilson;93210;La Plaine Saint Denis;France;+33 1 48 21 52 45;fast_food;kebab;yes;48.9108922;2.3576183
+node/12866349241;Le Cappadoce;28 Avenue du Stade;73400;Ugine;France;+33 7 44 71 21 57;restaurant;"tacos;burger";yes;45.7497108;6.4131201
+node/12883873890;Best Grill;16 Marktstraat;9400;Ninove;France;+3254502900;fast_food;"kebab;turkish;friture";yes;50.8350814;4.0235719
+node/12903229322;Favourable;58a Bellegrove Road;DA16 3PY;Welling;France;;fast_food;"chicken;kebab;burger;pizza";yes;51.4632108;0.1038025
+node/12909336003;Les Bantous;14 Allée Bernard Palissy;95200;Sarcelles;France;+33644911841;restaurant;barbecue;yes;48.9772053;2.3845282
+node/12961094979;Fletcher Davis;28 Malteserstraße;52062;Aachen;France;;fast_food;;yes;50.7811518;6.0782222
+node/12964197956;Trantranzai;23 Rue du Faubourg Saint-Denis;;;France;;restaurant;chinese;yes;48.8705641;2.3529332
+node/12965976417;Kebaba;47 Place Drouet d'Erlon;51100;Reims;France;;fast_food;kebab;yes;49.2554247;4.0266882
+node/12992119597;Uncle Bumpy - French Soul Food;39 Rue Adrien Lesesne;93400;Saint-Ouen-sur-Seine;France;+33 9 75 34 24 13;fast_food;"wings;american";yes;48.9030718;2.3485774
+node/12999936951;Le Pacha;57 Avenue de la Division Leclerc;;;France;+33 1 43 60 71 04;fast_food;kebab;yes;48.9340697;2.4247142
+node/13003624755;Keladam's Kebab;63 Reutlinger Straße;72555;Metzingen;France;;fast_food;kebab;yes;48.5354797;9.2813336
+node/13007227641;Food Adict;33 Avenue du Jura;;;France;+33 4 50 42 51 95;fast_food;burger;yes;46.2579834;6.1131128
+node/13019501502;Tasty Crousty;28 Avenue de Saint-Ouen;75018;Paris;France;;fast_food;chicken;yes;48.8889398;2.3262653
+node/13033815998;Eden Food;11 Rue d'Erstein;67300;Schiltigheim;France;+33 7 49 13 28 82;fast_food;"burger;chicken";yes;48.6105648;7.738428
+node/13039978043;Rosti Poulet;123 Route de Clermont;63800;Cournon d'Auvergne;France;+33 4 43 11 86 16;fast_food;chicken;yes;45.744545;3.1774785
+node/13039981230;IV Saisons Pizz;123 Route de Clermont;63800;Cournon d'Auvergne;France;+33 4 73 88 42 43;restaurant;pizza;yes;45.7446153;3.1774005
+node/13100948732;Ottoman Grill;129 Boulevard du Général de Gaulle;91210;Draveil;France;+33981928465;restaurant;"barbecue;turkish;kebab";yes;48.6862128;2.408152
+node/13100974201;Aux délices du Maroc;268 Boulevard Henri Barbusse;91210;Draveil;France;+33 1 69 48 79 48;restaurant;moroccan;yes;48.6905784;2.4115469
+node/13116999229;Chicken Street;138 Avenue Jean Jaurès;26200;Montélimar;France;+33 6 85 35 86 42;fast_food;chicken;only;44.5425113;4.7463864
+node/13124662087;Traiteur Keur Bijoux;5 Rue Malaréac;26200;Montélimar;France;+33 6 68 50 71 09;restaurant;sénégalaise;yes;44.5565386;4.7507694
+node/13125611748;Naan Food;122 Route de Châteauneuf;26200;Montélimar;France;+33 4 69 26 14 43;fast_food;;yes;44.5338327;4.737424
+node/13177152047;Chicken Spot;2 Rue Jean Corringer;;;France;;fast_food;chicken;yes;48.7060444;2.4234694
+node/13177413679;Yvanne saveur;13 Place Marx Dormoy;91270;Vigneux-sur-Seine;France;+33952359486;restaurant;african;yes;48.7089245;2.4328884
+node/13180613717;Habibi Grill;9 Insterburger Straße;60487;Frankfurt am Main;France;+49 174 9552271;fast_food;;yes;50.1268687;8.6265226
+node/13184111320;Boca Dios;214 Boulevard Henri Barbusse;;;France;+33952065089;fast_food;"burger;pizza";yes;48.6853611;2.408616
+node/13184712279;Pamukkale Döner & Pizza;94 Fischerstraße;47055;Duisburg;France;+49 203 98574321;fast_food;kebab;yes;51.4020957;6.7598883
+node/13195454794;Istanbul;156 Avenue Gabriel Péri;69120;Vaulx-en-Velin;France;+33 9 51 31 04 56;restaurant;"turkish;kebab";yes;45.7721601;4.9109608
+node/13195454797;Le Fumoir;156 Avenue Gabriel Péri;69120;Vaulx-en-Velin;France;+33 6 85 21 61 11;fast_food;chicken;yes;45.7721922;4.9111071
+node/13195481954;Durak;73 Rue Paul Teste;69120;Vaulx-en-Velin;France;+33 4 78 80 71 12;restaurant;kebab;yes;45.7733446;4.91361
+node/13207650613;L'Ethique;306 Route de Schirmeck;67200;Lingolsheim;France;+33 9 87 32 70 52;restaurant;steak_house;yes;48.5616226;7.6947974
+node/13243870979;Amani Restaurant;19 Boulevard Lénine;93000;Bobigny;France;+33182022479;restaurant;"pizza;kebab;burger;tacos;wings";yes;48.9067181;2.4434455
+node/13252418214;Quick;Allée Ulysse;34000;Montpellier;France;+33 4 22 24 00 22;fast_food;burger;yes;43.6032636;3.9176332
+node/13266829290;Le Naama;23 Cours de la Marne;;;France;+33 7 51 49 82 61;fast_food;african;only;44.8303188;-0.5708041
+node/13277761496;Five Star Burger;36 Eschborner Landstraße;60489;Frankfurt am Main;France;;restaurant;"burger;pizza";yes;50.1275143;8.6045097
+node/13281151894;Le Terre Neuve;363 Boulevard Jean-Jacques Bosc;;;France;+33 9 81 86 07 42;fast_food;kebab;yes;44.8144412;-0.553764
+node/13283539756;La Main de Fatma;5 Place du 54e Régiment d'Infanterie;60200;Compiègne;France;+33 3 75 46 27 22;restaurant;arab;yes;49.4204382;2.8221028
+node/13288175624;Or Kebab;27 Rue Maréchal Leclerc;;;France;+33 3 83 75 94 11;restaurant;kebab;yes;48.5554894;6.4049931
+node/13289688009;La Palmeraie;52 Boulevard Henri Barbusse;78800;Houilles;France;+33 1 39 15 55 80;restaurant;marocaine;yes;48.9277932;2.1908356
+node/13313643688;Délice d’Asie;48 Rue Chanzy;24000;Périgueux;France;+33 5 53 03 98 72;restaurant;"indian;burger;kebab;fries";yes;45.1846379;0.7108395
+node/13322554212;AlsaFi;1 Hertzstraße;69126;Heidelberg;France;;restaurant;"arab;shawarma";yes;49.3665208;8.6852423
+node/13323101702;Ramen Samurai;17 Avenue Monterey;2163;Luxembourg;France;+35226108866;restaurant;ramen;yes;49.610731;6.1275654
+node/13356251245;Kebabhaus Mels;15 Kirchstrasse;8887;Mels;France;0815530515;restaurant;"pizza;kebab;fries";yes;47.0473502;9.420828
+way/30056733;Restaurant am Pfaffenwald;58 Rieter Straße;71735;Eberdingen;Allemagne;+49 7042 3701039;restaurant;"italian;turkish;mediterranean";yes;48.8898885;8.9939516
+way/35542730;Bollywood Pizza Service;38 Hindenburgstraße;73728;Esslingen am Neckar;Allemagne;;restaurant;pizza;yes;48.7380838;9.3175108
+way/42734585;König Kebap;56 Hauptstraße;77839;Lichtenau;France;+49 7227 991136;fast_food;kebab;only;48.726359;8.0048573
+way/43384181;Ratstube Aladin;4 Rathausplatz;70563;Stuttgart;Allemagne;+49 711 99746888;fast_food;"kebab;pizza";yes;48.7317022;9.1098217
+way/55274839;Kaplan Döner;32 Eisenbahnstraße;72072;Tübingen;Allemagne;+49 7071 9461333;fast_food;kebab;yes;48.514667;9.0697563
+way/55781261;Bât 598 - Restaurant CESFO Paris-Saclay;Rue André Rivière;;;France;;restaurant;;yes;48.7070712;2.178358
+way/57746037;Super Pizza;18 West Street;;Sittingbourne;France;;fast_food;pizza;yes;51.3407746;0.7326951
+way/58169771;Aida Kebab;59 West Street;ME10 1AN;Sittingbourne;Royaume-Uni;;fast_food;;yes;51.3408941;0.7294737
+way/63282091;Quick;38 Boulevard Jules Janin;42000;Saint-Étienne;France;;fast_food;burger;only;45.4485614;4.3931703
+way/63903892;Point K Chez Abé;Zac Auge de Pierre;35760;Saint-Grégoire;France;+33 2 99 60 39 42;fast_food;"burger;kebab";yes;48.1339801;-1.691826
+way/64402185;O'Terminus;24 Avenue de la République;94800;Villejuif;France;;restaurant;"kebab;burger";yes;48.7886167;2.3645892
+way/65170099;Quick;Rue Gambetta;59390;Lys-lez-Lannoy;France;+33 3 20 82 80 81;fast_food;burger;only;50.6824487;3.2150993
+way/65320352;La Boîte à Pizza;83 Boulevard Charles de Gaulle;76140;Le Petit-Quevilly;France;+33 2 35 03 15 15;fast_food;pizza;yes;49.419532;1.0612367
+way/65326434;Crunchy Food;10 Boulevard du 11 Novembre;76140;Le Petit-Quevilly;France;+33 2 35 15 18 87;fast_food;"burger;tacos;tex-mex";only;49.4218042;1.0671571
+way/67419785;L'africaine;2 ter Rue Claude Blondeau;;;France;+33243250106;restaurant;african;yes;48.0070424;0.1986353
+way/68545765;halal food;66C Chemin de Beauplan;;bergerac;France;+33 5 47 56 04 15;restaurant;"american;burger;chicken";yes;44.8666379;0.4729325
+way/70782613;Ooh Fast;175 Avenue d'Argenteuil;92600;Asnières-sur-Seine;France;+33 1 41 21 01 60;fast_food;"burger;pizza";yes;48.918353;2.2810345
+way/74687870;Boum Burger;220 Route de Saint-Simon;;;France;;fast_food;burger;yes;43.5803888;1.3953741
+way/74711394;Don't Touch Tacos;174 Route de Bayonne;31300;Toulouse;France;+33 5 61 42 05 49;fast_food;sandwich;yes;43.6089002;1.3797401
+way/75327898;Délice d’Asie;48 Rue Chanzy;24000;Périgueux;France;+33 5 53 03 98 72;restaurant;"indian;kebab;burger;fries";yes;45.184634;0.7108461
+way/80435845;el restaurante;11 Résidence Pierre Martin;33420;rauzan;France;+33 7 71 37 34 08;restaurant;"burger;chicken;american";yes;44.7737025;-0.1291158
+way/80468363;Mis P&P;68 Avenue Viviani;69008;Lyon;France;+33 4 78 01 66 22;restaurant;"pasta;pizza;salad;turkish";yes;45.7237526;4.8727178
+way/85617088;Burger King;230 Bornheimer Straße;53119;Bonn;Allemagne;;fast_food;burger;yes;50.7417171;7.0751109
+way/88124868;66 Kebab House;27 Avenue du Recteur Pineau;86000;;France;+33 5 7979 9383;fast_food;turkish;yes;46.5719586;0.3712182
+way/88250069;Shiva;99 Rue de Courlancy;51100;Reims;France;+33 9 73 58 65 62;restaurant;indian;yes;49.2448042;4.0191837
+way/89101441;Pizz' Burger;5 Rue de Guyenne et de Gascogne;82170;Grisolles;France;+33567052551;fast_food;;yes;43.8268236;1.2967372
+way/99484440;La Petite Turquie 2;201 Rue Charles de Gaulle;57290;Serémange-Erzange;France;+33 3 82 52 99 75;restaurant;turkish;yes;49.3217375;6.082831
+way/99892554;Restaurant Iskender;17 Rue Léon Tolstoï;26000;Valence;France;+33 4 75 42 69 39;restaurant;"kebab;pizza;turkish";yes;44.9338911;4.9189167
+way/100589844;Le Numéro 10;478 Rue d'Esquerchin;59500;Douai;France;;fast_food;burger;yes;50.3726255;3.069789
+way/100593362;Le Must;Rue de la République;38140;Rives;France;;restaurant;"burger;pizza";yes;45.3490485;5.5001335
+way/100593868;Frenchie;Place Xavier Brochier;38140;Rives;France;;restaurant;"burger;american;kebab";yes;45.3490165;5.5044975
+way/100896685;IFood;168 Rue des Wetz;59500;Douai;France;;fast_food;burger;yes;50.373739;3.080765
+way/103399942;Goodies Food Factory;93 Richard-Wagner-Straße;67655;Kaiserslautern;France;+4963131164343;restaurant;"burger;pizza";yes;49.4375642;7.7682532
+way/107353716;Memo's;11 Rue des Vergers;68490;Ottmarsheim;France;+33389262468;fast_food;"kebab;burger;fries";yes;47.7867035;7.508926
+way/109862435;Don Medici;29 Hochstraße;41352;Korschenbroich;Allemagne;+49 2161 670596;fast_food;"pizza;pasta;burger";yes;51.1929226;6.5600955
+way/112015871;Restaurant Turkuaz;11 Route de Volgelsheim;68600;Algolsheim;France;+33953500643;restaurant;"kebab;pizza";yes;48.0107843;7.5555533
+way/112809376;La Grillade du Dôme;48 Avenue de Saint-Just;13013;Marseille;France;+33 6 29 46 92 23;fast_food;sandwich;yes;43.317532;5.4053915
+way/119354108;Big M;9011 Rue Aristide Boucicaut;;;France;;restaurant;burger;yes;49.1636224;-0.2999302
+way/125414070;La paillote a crepes;69 avenue de la biste;34670;Baillargues;France;+33 4 99 24 17 13;restaurant;french;yes;43.656933;3.999629
+way/127680763;La Döneria;4 Liesbet-Dill-Straße;66125;Saarbrücken;France;+49 6897 7906773;fast_food;"pizza;kebab";yes;49.2670832;7.0451302
+way/131351130;Grenz Bistro;3 Seestraße;6912;Hörbranz;Autriche;+43 676 6141903;fast_food;kebab;yes;47.5370805;9.737084
+way/138511483;Kebap Art;32 Hauptstraße;76287;Rheinstetten;Allemagne;+49 721 57034040;fast_food;"burger;pizza;turkish;kebab;sandwich";only;48.9747435;8.3139701
+way/144304597;Yayla Kebab;14 Rue de la République;22950;Trégueux;France;+33 2 96 71 35 80;restaurant;kebab;yes;48.490707;-2.738054
+way/145619353;Aniks Tasty Kitchen;10 Seinestraße;65479;Raunheim;France;+49 61429224813;fast_food;"kebab;pizza";yes;50.0330297;8.4768919
+way/145766157;Palma 44;2 Rue Saint-Cyr;44410;Herbignac;France;+33 2 53 84 08 91;restaurant;kebab;yes;47.449332;-2.3177035
+way/147949803;KFC;1 Hanauer Landstraße;60314;Frankfurt am Main;France;+49 69 91394623;fast_food;chicken;yes;50.1137586;8.6952239
+way/151553361;efes;309 North End Road;W14 9NU;London;France;+44 20 7846 0565;restaurant;"kebab;turkish;middle_eastern";yes;51.4857335;-0.2024453
+way/152370473;Bugaz Süd;19 Hamborner Altmarkt;47166;Duisburg;France;;restaurant;turkish;yes;51.4908711;6.771763
+way/152370527;FOOD BROTHER;12 Hamborner Altmarkt;47166;Duisburg;Allemagne;;fast_food;burger;yes;51.4904687;6.7733234
+way/171237751;Weinstadt Imbiss;27/1 Bahnhofstraße;71384;Weinstadt;Allemagne;+49 7151 252034;fast_food;kebab;yes;48.81286;9.3700373
+way/188472750;Akdeniz Grillhaus;8 Friedrich-Ebert-Straße;68167;Mannheim;Allemagne;;fast_food;"falafel;kebab;turkish";yes;49.4960253;8.4870741
+way/189552505;Pita Délice;94 Rue de Hesbaye;4000;Liège;Belgique;;fast_food;kebab;yes;50.6483581;5.5558711
+way/198678787;German Doner Kebab;27 George Street;CR0 1LB;Croydon;France;;fast_food;kebab;yes;51.3742147;-0.0979763
+way/202547448;Mevlana;34 Gitschiner Straße;47053;Duisburg;Allemagne;;restaurant;turkish;yes;51.4196002;6.7570831
+way/205507861;La fabrique à burger;12 Rue Royale;92210;Saint-Cloud;France;+33 1 47 71 23 29;fast_food;burger;yes;48.8421423;2.2204762
+way/208389090;Le Seize Kebab;16 Rue de la Mairie;56440;Languidic;France;+33 297217849;restaurant;"kebab;turkish";yes;47.834207;-3.1608445
+way/212872855;"Pizza, Döner + More";7 Hachestraße;45127;Essen;Allemagne;;fast_food;turkish;yes;51.4516746;7.0121791
+way/215481015;Burgerland;2a Bäuminghausstraße;45326;Essen;Allemagne;+49 201 43365163;fast_food;burger;yes;51.4824796;7.0091571
+way/223349344;Dixy Chicken;30 Westover Road;BH1 2BZ;Bournemouth;France;;fast_food;chicken;yes;50.7188522;-1.8750204
+way/224896203;Big M;Les Rives de l'Orne;14000;Caen;France;;fast_food;burger;yes;49.1777705;-0.3515991
+way/229555078;HBBBistro;13-15 Kurt-Schumacher-Platz;44787;Bochum;Allemagne;;fast_food;kebab;yes;51.478975;7.2228129
+way/254865538;Tantuni Otuzalti;4 Brückenstraße;73734;Esslingen am Neckar;France;;fast_food;turkish;yes;48.735705;9.3013996
+way/256983334;Babylon;4 Bergheimer Straße;69115;Heidelberg;Allemagne;;fast_food;kebab;yes;49.4098138;8.6924134
+way/258029692;Yakamoz Grill;59 Rheinstraße;47799;Krefeld;Allemagne;+49 2151 3269552;fast_food;"turkish;kebab;pizza";yes;51.3341176;6.5671412
+way/258416420;Döner & Pizza am Moritzplatz;148 Hülser Straße;47803;Krefeld;Allemagne;+49 2151 6559559;fast_food;kebab;yes;51.3438207;6.5507209
+way/260793924;Karas Grill Pizzaria;42 Ysenburgstraße;34125;Kassel;France;056187081330;fast_food;"arab;friture;pizza;turkish;kebab";yes;51.3227073;9.5121009
+way/274785110;Al Moudyaf;30 Schüttendelle;42857;Remscheid;France;;restaurant;;yes;51.1812161;7.1730885
+way/278931260;Restaurant Mangold;83 Landsberger Straße;45219;Essen;Allemagne;+49 2054 8682164;restaurant;"persian;german";yes;51.3613759;6.9275015
+way/291355307;Salman Pizza Kebap Haus;4 Ortenaustraße;76532;Baden-Baden;Allemagne;;fast_food;"kebab;pizza";yes;48.7814294;8.1982926
+way/293729206;Dubai Shawarma;106-108 High Street;ME7 1AX;Gillingham;Royaume-Uni;+44 1634 559886;fast_food;"middle_eastern;turkish;lebanese;arab;grill;kebab";yes;51.3874276;0.5460771
+way/294987550;Favola della pizza;7 Grande Rue;77130;Ville Saint-Jacques;France;;restaurant;pizza;yes;48.3449148;2.9027931
+way/314957917;Grillrestaurant Payitaht;86 Stationsstraat;3582;Beringen;Belgique;+32 468 20 22 32;restaurant;"grill;barbecue";yes;51.0732503;5.2259144
+way/354202743;Desi Karahi;138-140 Stapleton Road;BS5 0PU;Bristol;Royaume-Uni;;fast_food;;yes;51.4622491;-2.5723199
+way/358347697;Miss Millie's;95 Above Bar Street;SO14 7FG;Southampton;France;+44 23 8168 1097;fast_food;chicken;yes;50.9060058;-1.4047256
+way/363200832;Johnny the ripper;Rue de Lyon 33;1203;Genève;France;;restaurant;burger;yes;46.209177;6.1361891
+way/363996361;NYEAT;14 Leopold Road;SW19 7BD;London;France;+44 20 8945 3969;restaurant;"american;steak_house;lobster;seafood;barbecue";yes;51.4273418;-0.200637
+way/418142740;Azer's Kebabhaus;13 Hauptstraße;63762;Großostheim;Allemagne;+49 60265049908;fast_food;"kebab;pizza";yes;49.8932638;9.0409646
+way/467126276;Maidstone Road Fish Bar;210 Maidstone Road;ME1 3LP;Rochester;Royaume-Uni;;fast_food;fish_and_chips;yes;51.368387;0.4993452
+way/472248212;Pablo's Pizza;189 Friesdorfer Straße;53175;Bonn;Allemagne;+49 228 35069300;fast_food;pizza;yes;50.6917242;7.1376502
+way/485424596;Anadolu;458 Zwijnaardsesteenweg;;;France;+32 9 311 86 72;fast_food;"kebab;friture";only;51.0268846;3.7217985
+way/488691618;Greimerather Forst;53 Hauptstraße;54314;Greimerath;France;+49 6587 257;restaurant;"regional;burger;pizza;german";yes;49.5628036;6.6824068
+way/512904616;Kohcora;2 Cours des Érables;;;France;;restaurant;asian;yes;45.1573349;5.7333384
+way/553237983;Eray Döner-Pizzeria;347 Kölnstraße;53117;Bonn;France;;fast_food;kebab;yes;50.7478594;7.0813668
+way/578643031;Istanbul Kebab House;11 Pevensey Road;BN21 3HH;Eastbourne;France;+44 1323 411122;fast_food;kebab;yes;50.7686134;0.2891808
+way/583284066;König Kebap;5 Wilhelmstraße;78120;Furtwangen im Schwarzwald;Allemagne;+49 7723 8095580;fast_food;"kebab;pizza;burger";yes;48.0503307;8.2054786
+way/584354032;Pepe Manzo;Rue de la Liberté;;;France;+33 3 44 71 59 80;restaurant;;yes;49.2430456;2.4700979
+way/596109392;Hot Stuff;28 Christchurch Road;SW19 2NX;London;Royaume-Uni;+44 20 8544 0883;fast_food;"chicken;fish_and_chips;pizza";yes;51.4176257;-0.1777103
+way/640422846;Sumac;34 Church Street;TW1 3NR;Twickenham;Royaume-Uni;+44 20 8892 6366;restaurant;persian;yes;51.4464758;-0.3276094
+way/646600772;Oxford Grill;30 Oxford Street;BS3 4RJ;Bristol;France;+44 117 980 1950;fast_food;kebab;yes;51.4422638;-2.5785502
+way/694136547;Chicken City;388 Richmond Road;TW1 2DY;Twickenham;France;;fast_food;chicken;yes;51.455602;-0.3098125
+way/708212647;Istanbul Barbecue;15 Broad Street;TW11 8QZ;Teddington;France;;fast_food;kebab;yes;51.4262719;-0.339079
+way/753587177;Subway;84 High Street;TW13 4BH;Feltham;France;+44 20 8890 7931;fast_food;sandwich;yes;51.4462295;-0.4102571
+way/779428342;Prince of Pasta;12 Rue de la Banque;;;France;+32 466 41 84 06;restaurant;pasta;yes;50.6093035;5.5127698
+way/808097193;Larri's Food;10 Rue Charles de Gaulle;28500;Cherisy;France;+33 2 37635473;fast_food;"burger;pizza;sandwich;kebab;tacos";yes;48.7469786;1.4205814
+way/846835515;Ceru;7-9 Bute Street;SW7 3EY;London;France;+44 20 3195 3001;restaurant;"lebanese;mediterranean";yes;51.493437;-0.1763088
+way/854781834;Desi Khana;84 Tooting High Street;;;France;;fast_food;;yes;51.4270258;-0.1693765
+way/868798043;Pommesfreunde;Adolf-Kolping-Straße;55116;Mainz;Allemagne;;fast_food;fries;yes;50.0010163;8.2679664
+way/906720876;Tarana;44-50 High Street;RH7 6AA;Lingfield;France;+44 1342 832222;restaurant;"indian;bangladeshi;dessert;fish";yes;51.1742702;-0.0168288
+way/914237237;Le Kiosque à Pizzas;Boulevard Jean Moulin;63118;Cébazat;France;+33 9 72 64 88 42;fast_food;pizza;yes;45.833439;3.1055721
+way/914807180;Ali's Kebab;102 Hythe Road;;Ashford;France;;fast_food;"pizza;kebab";yes;51.1472732;0.8835176
+way/922164111;Akdeniz Kebab;12 Stahlstraße;65428;Rüsselsheim am Main;Allemagne;+49 6142 82343;fast_food;kebab;yes;49.9762327;8.4337288
+way/929220857;Burger's;Rue de l'Industrie;74100;Étrembières;France;+33 9 50 73 80 04;restaurant;burger;yes;46.1796609;6.2339505
+way/938601725;Spice Village Restaurant;121 Upper Tooting Road;SW17 7TJ;London;France;;restaurant;indian;yes;51.4327352;-0.163448
+way/945842408;Island Grill;16 Broad Street;;Barry;France;;restaurant;"burger;kebab";yes;51.3994927;-3.2830663
+way/946039958;Westgate Fish Bar;5 St. Dunstan's Street;CT2 8AF;Canterbury;Royaume-Uni;;fast_food;fish_and_chips;yes;51.2818521;1.0754153
+way/966045306;Stop 4 Wings;76 College Road;BR1 3PE;Bromley;France;+44 20 8460 7777;fast_food;chicken;yes;51.4115778;0.0146479
+way/970502970;Bromley Chicken;163 Masons Hill;BR2 9HW;Bromley;France;+44 20 3601 4911;fast_food;chicken;yes;51.3957484;0.025739
+way/988960405;"Horus Hotel, Bar, Restaurant et Karaokés";1583 Route de Cannes;83600;Fréjus;France;+33 4 22 54 75 25;restaurant;"burger;regional;seafood;french";yes;43.4641121;6.7601883
+way/992322466;IUT Lyon 1 - Le Studio - Pôle de vie;1 Rue de la Technologie;;;France;;fast_food;"burger;coffee_shop;sandwich";yes;45.786416;4.8814458
+way/1011408814;Chicken Shop;79-81 Putney High Street;SW15 1SR;London;France;;fast_food;chicken;yes;51.4635751;-0.2153822
+way/1052981449;Al Amira;2 Rietstraat;8400;Oostende;France;+32495662087;restaurant;"moroccan;lebanese;arab";yes;51.2188095;2.9105338
+way/1066251236;GRILL-LAB;138 High Street;SE20 7EU;London;France;;fast_food;"chicken;burger;lamb;shake";yes;51.4143198;-0.0522222
+way/1106858925;Bahnhofs Döner & Pizza;86 Speyerer Straße;67105;Schifferstadt;France;+49 6235 9590478;fast_food;"kebab;pizza";only;49.3746546;8.3770289
+way/1117917578;Laosan;Boulevard Gallieni;92390;Villeneuve-la-Garenne;France;;fast_food;thai;yes;48.9251654;2.328947
+way/1138711182;Burger Addict;128 Avenue du Maréchal Foch;94000;Créteil;France;+33 9 75 94 31 71;fast_food;burger;yes;48.7857935;2.4367728
+way/1146056471;O'Tacos;135 Rue Étienne Dolet;94140;;France;+33 6 46 30 16 02;fast_food;french_tacos;yes;48.787618;2.4258521
+way/1154194485;KingDoner;770 Rue de Puech Villa;34090;Montpellier;France;+33 6 30 19 81 62;restaurant;kebab;yes;43.6399815;3.8290268
+way/1161609020;Istanbul Grill;394 Avenue de la République;;;France;+33 4 94 41 53 00;restaurant;kebab;yes;43.1194962;5.933352
+way/1162425952;Pizzaland;Place de l'Hôtel de Ville;31260;Salies-du-Salat;France;+33 5 81 44 04 91;fast_food;pizza;yes;43.104345;0.9600268
+way/1164648295;G La Dalle;Avenue du 8 Mai 1945;13140;Miramas;France;+33 7 38 24 68 98;fast_food;burger;yes;43.5992813;5.0067093
+way/1172972003;Burger Grill and co;61 Rue Danielle Casanova;93200;Saint-Denis;France;+33 1 42 43 91 87;restaurant;"burger;pizza;sandwich;kebab;pasta;dessert";yes;48.9266612;2.3670737
+way/1239239949;World Wok;94 Boulevard Gallieni;92390;Villeneuve-la-Garenne;France;+33140863959;restaurant;"chinese;asian;sushi";yes;48.9271172;2.3304755
+way/1239240516;Sushi Hanaka;22-92 Boulevard Gallieni;92390;Villeneuve-la-Garenne;France;+33147920992;restaurant;"japanese;sushi";yes;48.926835;2.3310274
+way/1239242220;Half Time;Boulevard Gallieni;92390;Villeneuve-la-Garenne;France;+33975215405;restaurant;"burger;french_tacos";yes;48.9269777;2.3301871
+way/1308794276;McDonald's;3 Faudistraße;35260;Stadtallendorf;Allemagne;+49 89 78594413;fast_food;burger;yes;50.8335917;9.0391088
+way/1332393416;Dallas Chicken & Pizza;46 Canterbury Street;ME7 5TX;Gillingham;France;+44 1634 559994;fast_food;"chicken;pizza;wrap;burger;wings;nuggets;peri_peri;dessert;soft_drinks;chips;onion_rings;beans;kebab;fries";yes;51.3865508;0.5446245
+way/1364847297;Dixy Chicken;188 Old Road West;DA11 0LY;Gravesend;France;+44 1474 390157;fast_food;chicken;yes;51.4356387;0.3565791
+way/1421722392;Le BLS - Pizzeria Artisanale - Breuil Le Sec;83 Place de Verdun;60840;Breuil-le-Sec;France;+33 9 72 97 84 91;restaurant;"pizza;sandwich;salad;italian;regional;diner;hot_dog;dessert";yes;49.3729204;2.4508732
+way/1422354264;Pizza Délices;Rue du Pressoir;28500;Vernouillet;France;+33 2 37 64 12 15;fast_food;pizza;yes;48.7180907;1.3696806
+way/1422354265;Mr Wok;2 Rue du Pressoir;28500;Vernouillet;France;+33 2 46 83 53 53;restaurant;thai;yes;48.7180735;1.3695696

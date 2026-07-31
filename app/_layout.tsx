@@ -1,61 +1,95 @@
-import React, { useEffect, useState } from "react";
-import { View, ActivityIndicator, StyleSheet, Text } from "react-native";
-import { Slot, useRouter, usePathname } from "expo-router";
-import { auth } from "../firebaseConfig";
-import { onAuthStateChanged, User } from "firebase/auth";
+// app/_layout.tsx
+import React, { useEffect } from "react";
+import { Slot } from "expo-router";
+import { I18nManager, View, StyleSheet } from "react-native";
+import Constants from "expo-constants"; // pour savoir si on est dans Expo Go [web:1075]
+
+// ⚠️ On NE fait plus d'import direct de react-native-google-mobile-ads ici
+// import mobileAds, { MaxAdContentRating } from "react-native-google-mobile-ads";
+
+import "./i18n/i18n";
+import { useUserPresence } from "@/hooks/presence";
+import { AdsProvider } from "../context/AdsContext";
+import { AppBannerAd } from "../components/AppBannerAd";
+
+I18nManager.allowRTL(false);
+I18nManager.forceRTL(false);
 
 export default function RootLayout() {
-  const [user, setUser] = useState<User | null | undefined>(undefined);
-  const [error, setError] = useState<string | null>(null);
-  const router = useRouter();
-  const pathname = usePathname();
+  useUserPresence();
 
   useEffect(() => {
-    console.log("RootLayout mounted");
-    const unsubscribe = onAuthStateChanged(
-      auth,
-      (currentUser) => {
-        console.log("Firebase auth state changed:", currentUser);
-        setUser(currentUser);
-        if (!currentUser && pathname !== "/login") {
-          console.log("User not signed in, navigating to /login");
-          router.replace("/login");
-        }
-      },
-      (err) => {
-        console.error("Error in onAuthStateChanged:", err);
-        setError(err.message || "Unknown error");
-      }
-    );
+    const isExpoGo = Constants.appOwnership === "expo";
 
-    return () => {
-      console.log("RootLayout unmounted");
-      unsubscribe();
-    };
-  }, [router, pathname]); // dépendances correctes
+    if (isExpoGo) {
+      console.log(
+        "[Ads] Expo Go détecté, AdMob (react-native-google-mobile-ads) n'est pas initialisé dans ce contexte."
+      );
+      return;
+    }
 
-  if (error) {
-    return (
-      <View style={styles.errorContainer}>
-        <Text style={styles.errorText}>Error: {error}</Text>
+    // On est dans un dev build / prod : on peut charger dynamiquement le module ads
+    try {
+      // require dynamique pour éviter le crash au bundling dans Expo Go [web:1075]
+      const adsModule = require("react-native-google-mobile-ads");
+      const mobileAds = adsModule.default;
+      const MaxAdContentRating = adsModule.MaxAdContentRating;
+
+      mobileAds()
+        .setRequestConfiguration({
+          maxAdContentRating: MaxAdContentRating.PG,
+          tagForChildDirectedTreatment: false,
+          tagForUnderAgeOfConsent: false,
+        })
+        .then(() => {
+          mobileAds()
+            .initialize()
+            .then(() => {
+              console.log("[Ads] AdMob initialisé avec configuration (dev build / prod).");
+            })
+            .catch((err: unknown) => {
+              console.log("[Ads] Erreur lors de l'initialisation AdMob:", err);
+            });
+        })
+        .catch((err: unknown) => {
+          console.log("[Ads] Erreur lors de la configuration AdMob:", err);
+        });
+    } catch (err) {
+      console.log(
+        "[Ads] Erreur lors du chargement dynamique de react-native-google-mobile-ads:",
+        err
+      );
+    }
+  }, []);
+
+  return (
+    <AdsProvider
+      initialAdsEnabled={true}   // pubs activées
+      initialTestMode={__DEV__}  // dev = test ads, prod = vraies ads
+    >
+      <View style={styles.container}>
+        <View style={styles.content}>
+          <Slot />
+        </View>
+        <View style={styles.bannerContainer}>
+          <AppBannerAd />
+        </View>
       </View>
-    );
-  }
-
-  if (user === undefined) {
-    return (
-      <View style={styles.loadingContainer}>
-        <ActivityIndicator size="large" color="#FFD700" />
-        <Text>Chargement de l'état d'authentification...</Text>
-      </View>
-    );
-  }
-
-  return <Slot />;
+    </AdsProvider>
+  );
 }
 
 const styles = StyleSheet.create({
-  loadingContainer: { flex: 1, justifyContent: "center", alignItems: "center" },
-  errorContainer: { flex: 1, justifyContent: "center", alignItems: "center", padding: 20 },
-  errorText: { color: "red", fontWeight: "bold", fontSize: 16 },
+  container: {
+    flex: 1,
+    backgroundColor: "rgb(222,241,237)",
+  },
+  content: {
+    flex: 1,
+  },
+  bannerContainer: {
+    alignItems: "center",
+    justifyContent: "center",
+    paddingBottom: 4,
+  },
 });

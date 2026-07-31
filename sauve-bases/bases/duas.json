@@ -1,0 +1,2538 @@
+[
+  {
+    "id": "0EBKvbOEaVlYrSosdBnR",
+    "context": "going_to_mosque",
+    "order": 2,
+    "text": {
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَعَمَلًا مُتَقَبَّلًا وَقَلْبًا خَاشِعًا.",
+      "fr": "Ô Allah, je Te demande une science utile, une œuvre acceptée et un cœur humble."
+    },
+    "transliteration": {
+      "fr": "Allahumma innî as’aluka ‘ilman nâfi‘an, wa ‘amalan mutaqabbalan, wa qalban khâshi‘an."
+    },
+    "reference": "Formule pieuse inspirée des invocations prophétiques",
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "ramadan"
+  },
+  {
+    "id": "0NJvWkKf1rZLnPqAkrzO",
+    "title": "Doua à dire quand on visite un malade",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Ce n’est pas un mal, que cela soit pour toi une purification si Allah le veut."
+    },
+    "transliteration": {
+      "fr": "Lâ ba sa, tahoûroun in shâ a l-lâhou."
+    },
+    "reference": "Source: Rapporté par al-Boukhari (#3616, 10/118).",
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "0cLgSGKZ4QKtpN8z2oAd",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 24,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ اِنّي اَسْأَلُكَ فيهِ ما يُرْضيكَ، وَاَعُوذُ بِكَ مِمّا يُؤْذيكَ، وَاَسْأَلُكَ التَّوْفيقَ فيهِ لاَِنْ اُطيعَكَ وَلا اَعْصيْكَ، يا جَوادَ السّائِلينَ.",
+      "fr": "O Allah, je ne Te demande, en ce mois, que ce qui Te contenterait ; je me protège auprès de Toi contre ce qui Te déplaîrait et je Te demande de m'y faire réussir à T'obéir et à ne pas Te désobéir, o Toi qui es si Généreux envers tous les solliciteurs."
+    },
+    "transliteration": {
+      "fr": "Allâhmma innî as'aluka fîhi mâ yurdhîka, wa a'ûthu bika mimma yu'thîka, wa as'aluka-t-tawfîqa fîhi li-'an utî'aka wa lâ a'çîka, yâ Jawâd-as-sâ'lîn-a."
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 24",
+    "active": true
+  },
+  {
+    "id": "18m2Y3bvpmRwENSWzgOw",
+    "context": "leaving_mosque",
+    "order": 2,
+    "text": {
+      "ar": "بِسْمِ اللهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ.",
+      "fr": "Au nom d’Allah, que la prière et la paix soient sur le Messager d’Allah. Ô Allah, je Te demande Ta faveur."
+    },
+    "transliteration": {
+      "fr": "Bismillâh, waṣ‑ṣalâtu wa‑s‑salâmu ‘alâ Rasûlillâh, Allahumma innî as’aluka min faḍlik."
+    },
+    "reference": "Rapports sur l’étiquette de sortie de la mosquée",
+    "active": true
+  },
+  {
+    "id": "1hhbALeJJ7IERSF7yUMF",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 29,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ غَشِّني فيهِ بِالرَّحْمَةِ، وَارْزُقْني فيهِ التَّوْفيقَ وَالْعِصْمَةَ، وَطَهِّرْ قَلْبي مِنْ غَياهِبِ التُّهْمَةِ، يا رَحيماً بِعِبادِهِ الْمُؤْمِنينَ.",
+      "fr": "O Allah, couvre-moi, en ce mois, de Ta Miséricorde, pourvois-moi, en ce mois, de succès (dans mes actes d'obéissance) et d'astinence, purifie mon coeur des ténèbres de la suspicion, o To, Celui Qui est si clément envers Ses serviteurs pieux."
+    },
+    "transliteration": {
+      "fr": "Allâhumma ghach-chinî fîhi bi-r-rahmati, wa-r-zuqnî fîhi-t-tawfîqa wa-l-'içmati, wa tahhir qalbî min gayâhib-t-tuhmati, yâ Rahîman bi-'ibâdihi-l-mu'minîn-a."
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 29",
+    "active": true
+  },
+  {
+    "id": "2EhxFKkkyito3071y1vF",
+    "context": "before_eating",
+    "order": 2,
+    "text": {
+      "ar": "بِسْمِ اللهِ، اللَّهُمَّ بَارِكْ لَنَا فِيهِ، وَارْزُقْنَا خَيْرًا مِنْهُ.",
+      "fr": "Au nom d’Allah. Ô Allah, bénis‑nous dans ce que Tu nous as accordé et accorde‑nous mieux que cela."
+    },
+    "transliteration": {
+      "fr": "Bismillâh, Allâhumma bârik lanâ fîhi, warzuqnâ khayran minhu."
+    },
+    "reference": "Invocation rapportée dans les livres de fiqh",
+    "active": true
+  },
+  {
+    "id": "3999vFBL2WpEKN9xRIsR",
+    "context": "entering_mosque",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ.",
+      "fr": "Ô Allah, ouvre pour moi les portes de Ta miséricorde."
+    },
+    "transliteration": {
+      "fr": "Allahumma iftaḥ lî abwâba raḥmatik."
+    },
+    "reference": "Sahih Muslim 713 – invocation en entrant dans la mosquée",
+    "active": true
+  },
+  {
+    "id": "39tBWE2wk1WNbHmRxY0C",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 27,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ ارْزُقْني فيهِ فَضْلَ لَيْلَةِ الْقَدْرِ، وَصَيِّرْ اُمُوري فيهِ مِنَ الْعُسْرِ اِلَى الْيُسْرِ، وَاقْبَلْ مَعاذيري، وَحُطَّ عَنّيِ الذَّنْبَ وَالْوِزْرَ، يا رَؤوفاً بِعِبادِهِ الصّالِحينَ.",
+      "fr": "O Allah, accorde-moi, en ce mois, la Grâce de la Nuit du Destin ; transformes-y mes difficultés en facilité et aisance ; acceptes-y mes excuses, enraies-y mon péché et ma faute, oToi, Celui Qui est tout Compatissant envers Ses bons serviteurs."
+    },
+    "transliteration": {
+      "fr": "Allâhumma-r-zuqnî fîhi fadhla laylati-l-qadri, wa çayyir fîhi umûrî min al-'usri ilâ-l-yusri, wa-qbal ma'âthîrî, wa hutta 'annî-th-thanba wa-l-wizra, yâ Ra'ûfan bi-'ibâdihi-ç-çâlihîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 27",
+    "active": true
+  },
+  {
+    "id": "4I6jCqPNnOeJHzLG8rAO",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 7,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ اَعِنّي فِيهِ عَلى صِيامِهِ وَقِيامِهِ، وَجَنِّبْني فيهِ مِنْ هَفَواتِهِ وَآثامِهِ، وَارْزُقْني فيهِ ذِكْرَكَ بِدَوامِهِ، بِتَوْفيقِكَ يا هادِيَ الْمُضِلّينَ.",
+      "fr": "O Allah, aide-moi, en ce mois, à en observer le jeûne et à en accomplir les actes de piété. Evite-moi, durant ce mois, les erreurs et les péchés. Pourvois-moi, en ce mois, de la faveur de T'invoquer et de Te remercier continuellement, par Ton concours, o Guide des égarés."
+    },
+    "transliteration": {
+      "fr": "Allâhumma a'innî fîhi 'alâ çiyâmihi wa qiyâmihi, wa jannibnî fîhi min hafawâtihi wa âthâmihi, wa-rzuqnî fîhi thikrika wa chukraka bi-dawâmihi, bi-Tawfîqika, yâ Hâdiy-al-mudhillîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 7",
+    "active": true
+  },
+  {
+    "id": "4vQSKOZ2l1msT08kfZMB",
+    "context": "going_to_mosque",
+    "order": 2,
+    "text": {
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَعَمَلًا مُتَقَبَّلًا وَقَلْبًا خَاشِعًا.",
+      "fr": "Ô Allah, je Te demande une science utile, une œuvre acceptée et un cœur humble."
+    },
+    "transliteration": {
+      "fr": "Allahumma innî as’aluka ‘ilman nâfi‘an, wa ‘amalan mutaqabbalan, wa qalban khâshi‘an."
+    },
+    "reference": "Formule pieuse inspirée des invocations prophétiques",
+    "active": true
+  },
+  {
+    "id": "4yzWkSFcIp4zLTcGbfkG",
+    "context": "entering_mosque",
+    "order": 2,
+    "text": {
+      "ar": "بِسْمِ اللهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ.",
+      "fr": "Au nom d’Allah, que la prière et la paix soient sur le Messager d’Allah. Ô Allah, ouvre pour moi les portes de Ta miséricorde."
+    },
+    "transliteration": {
+      "fr": "Bismillâh, waṣ‑ṣalâtu wa‑s‑salâmu ‘alâ Rasûlillâh, Allahumma iftaḥ lî abwâba raḥmatik."
+    },
+    "reference": "Rapports sur l’étiquette d’entrée dans la mosquée",
+    "active": true
+  },
+  {
+    "id": "5Aee8CoQXLBjDLTetNPj",
+    "title": "Doua du mois de Rajab",
+    "context": "programmes_autres",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Par la grâce du nom d'Allàh,\nle Tout Miséricordieux,\nle Très Miséricordieux.\n\nO (Toi) Celui en Qui je place mon espoir pour chaque bien, et dont la Colère m’épargne chaque fois que je fais un mal!\n\nO Celui qui donne beaucoup en contre partie du peu!\n\nO Celui Qui donne à celui qui Le sollicite et Qui donne également et à celui qui ne Le sollicite pas, et à celui qui ne Le connaît pas, par Tendresse et par Miséricorde, donne-moi donc, suite à ma demande que je formule à Ton Intention, tout le bien de ce monde et de l’autre monde, écarte de moi, suite à ma demande que je formule à Ton Intention, tout le mal de ce monde et de l’autre monde.\n\nCar ce que Tu donnes n’est jamais incomplet!\n\nEt augmente ma part dans Ta Grâce, O Généreux!\n\nPuis, le Sixième Imam (as) prenait son menton avec sa main gauche et bougeait l'index de l'autre main (pointé vers la Kàbà) de droite à gauche, et il continuait avec ce doua:\n\nÔ le sublime et le distingué,\nÔ Le Bienfaisant et le Magnanime,\nÔ le Miséricordieux et le Tout-Puissant,\nPréserve les cheveux gris de ma barbe du feu (de l'Enfer)."
+    },
+    "transliteration": {
+      "fr": "BISMILLAHIR RAHMANIR RAHEEM\n\nYA MANE ARDJOUHOU LIKOULLI KHAYRINE,WA-AMANOU SSAKHATAHOU I'NDA KOULLI SHARRIN\n\nYA MANE YOU'TIL KAÇIRA BIL QALIL\n\nYA MANE YOU'TI MANE SSA-ALAHOU, YA MANE YOU'TI MA(NE)LAME YASS-ALOUHOU WA MA(NE)LAME YA'RIF-HOU TAHANNOU-NAME MINEHOU WA RAHMATANE, A'TINI BIMASS-ALATI IYYAKA DJAMY-A' KHAYRIDDOUNYA WA DJAMY-A' KHAYRIL AKHIRATI WASSRIF A'NNI BIMASS-ALATI IYYAKA DJAMI-A' SHARRI-DDOUNYA WA SHARRIL-AKHIRATI\n\nFA-INNAHOU GHAYROU MANEQOUSSINE MA-A'TAYTA\n\nWA ZIDNI MINE FAZLIKA YA KARIME.\n\nPuis, le Sixième Imam (as) prenait son menton avec sa main gauche et bougeait l'index de l'autre main (pointé vers la Kàbà) de droite à gauche, et il continuait avec ce doua:\n\nYA ZALDJALALI WAL IKRAME,\nYA ZA-NNA'MAA-I WAL DJOUDI,\nYA ZAL MANNI WATTAWLI,\nHARRIME SHAYBATI A'LANNARI."
+    },
+    "reference": null,
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "programmes_autres",
+    "share": true
+  },
+  {
+    "id": "6TA0Ssj4u0nWI9oPMjBu",
+    "title": "Douaa sabah (Invocation du matin)",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Nous voilà au matin et la Royauté appartient à Allah, le Seigneur de l’Univers. Ô Allah ! Je Te demande le bien de ce jour : ce qu’il contient comme conquêtes, victoires, lumière, bénédiction et guidée. Je cherche refuge auprès de Toi contre le mal qu’il contient et le mal qui vient après lui."
+    },
+    "transliteration": {
+      "fr": "Asbahnâ wa asbaha-l-mulku li-llâhi Rabbi-l-‘âlamîn. Allâhumma innî asaluka khayra hâdha-l-yawmi : fat-hahu, wa nasrahu, wa nûrahu, wa barakatahu, wa hudâh. Wa a’ûdhu bika min sharri mâ fîhi wa sharri mâ ba’dah."
+    },
+    "reference": "le-coran.com",
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "6kNRMY0lshdYVHvFQMlE",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 18,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ نَبِّهْني فيهِ لِبَرَكاتِ اَسْحارِهِ، وَنَوِّرْ فيهِ قَلْبي بِضياءِ اَنْوارِهِ، وَخُذْ بِكُلِّ اَعْضائي اِلَى اتِّباعِ آثارِهِ، بِنُورِكَ يا مُنَوِّرَ قُلُوبِ الْعارِفينَ.",
+      "fr": "O Allah, attire mon attention, en ce mois, sur les bénédictions de ses repas de l'avant-aube (suhûr); illumine mon cœur, en ce mois, par les lumières de sa clarté et fais que tous mes membres suivent ses effets, par Ta Lumière, o Illuminateur des coeurs des connaisseurs."
+    },
+    "transliteration": {
+      "fr": "Allâhumma nabbihnî fîhi li-barâkâti as-hârihi, wa nawwir fîhi qalbî bi-dhiyâ'i anwârihi, wa khuth bi-kulli a'dhâ'î, ilâ-t-tibâ'i âthârihi , bi-Nûrika yâ Munawwira qulûb-il-'ârifîn-a."
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 18",
+    "active": true
+  },
+  {
+    "id": "7KKwUF9I3OIiityJjgTX",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 15,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ ارْزُقْني فيهِ طاعَةَ الْخاشِعينَ، وَاشْرَحْ فيهِ صَدْري بِاِنابَةِالُْمخْبِتينَ، بِاَمانِكَ يا اَمانَ الْخائِفينَ.",
+      "fr": "O Allah, accorde-moi, en ce mois, la sincérité des adorateurs pieux; élargis ma poitrine, en ce mois, au repentir sincère, par Ta Sécurité o Sécurité de ceux qui ont peur."
+    },
+    "transliteration": {
+      "fr": "Allâhum-ma-r-zuqnî fîhi tâ'at-al-khâchi'îna, wa-chrah fîhi çadrî bi-inâbat-il-mukh-bitîna, bi-Amânika yâ Amân-al-khâ'ifîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 15",
+    "active": true
+  },
+  {
+    "id": "7LldYHFbTwvspJi3H4wB",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": "«اللَّهُم َّ إِن ِّ أَسْأَلُك َ بَِن ِّ أَشْهَد ُ أَنَّك 5 ُ\nَّ أَنْت َ األَحَد لَِ إِلَه َ إ ل َُّ لَْ أَنْت َ ا\nالصَّمَدُ، الَّذِي ل َْ يَلِد ْ وَل َْ يُولَد ْ وَل\nيَكُن ْ لَهُ كُفُوًا أَحَدٌ»",
+      "fr": "« Ô Allah, je Te demande au nom de mon attestation que Tu es Allah en dehors duquel il n’y a pas de divinité, l’Unique\nCelui qui subsiste par lui-même, Celui qui n’a pas engendré ni n’a été engendré et nul n’est égal à Lui. »"
+    },
+    "transliteration": {
+      "fr": "allāhumma innī as`aluka bi-annī achhadu annaka anta llāhu lā ilāha illā anta l-aḥadu ṣ-ṣamad, alladhī lam\nyalid wa lam yūlad wa lam yakun lahu kufuwan aḥad"
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true,
+    "title": "Formules d’éloge 1"
+  },
+  {
+    "id": "8YcoVwETmYCyYUyVrwEF",
+    "title": "Hadit Qudsi sur l’aumône",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "`Adiyy ibn Hatim (رضي الله عنه) rapporte ceci :\n\nPendant que j’étais auprès de l’Envoyé d’Allah ﷺ, deux hommes se présentèrent devant lui. L’un d’eux se plaignait de la pauvreté, tandis que l’autre se plaignait du brigandage et de l’insécurité. Le Messager d’Allah ﷺ dit : Pour ce qui est du brigandage, il ne sera pas long avant qu’une caravane puisse sortir de La Mecque sans avoir besoin de protection. Pour ce qui est de la pauvreté. L’Heure n’arrivera pas avant que l’un de vous prenne son aumône avec lui et ne trouve personne qui veuille l’accepter.\n\nEnsuite, l’un de vous se présentera devant son Seigneur sans qu’il y ait un voile ou un interprète pour traduire ses propos. Allah lui dira : Ne t’ai Je pas apporté la richesse ? Et il dira : Certes oui ! Puis Allah lui dira : Ne t’ai Je pas envoyé de messager ? Et il dira : Certes oui ! Et il regardera à sa droite et il ne verra rien d’autre que l’Enfer, puis il regardera à sa gauche et il ne verra rien d’autre que l’Enfer.\n\nAussi, que chacun de vous se protège contre le feu, ne serait-ce qu’en donnant la moitié d’une datte, et s’il n’en trouve pas, qu’il offre des paroles agréables. [Al-Boukhari]"
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "8bl3VkTJdPN0ru27Uiwo",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 5,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ اجْعَلْني فيهِ مِنْ الْمُسْتَغْفِرينَ، وَاجْعَلْني فيهِ مِنْ عِبادِكَ الصّالِحينَ اْلقانِتينَ، وَاجْعَلني فيهِ مِنْ اَوْلِيائِكَ الْمُقَرَّبينَ، بِرَأْفَتِكَ يا اَرْحَمَ الرّاحِمينَ .",
+      "fr": "O Allah, place-moi durant ce mois parmi ceux qui se repentent, fais de moi, durant ce mois, un de Tes bons serviteurs assidus et fais de moi, durant ce mois, un de Tes adorateurs dévots, par Ta Compassion, O le Plus Miséricordieux des miséricordieux."
+    },
+    "transliteration": {
+      "fr": "Bismillâh-ir-Rahmân-ir-Rahîm. Allâhumma-j'alnî fîhi min-al-mustaghfirîn, wa-j'alnî fîhi min 'ibâdika-ç-çâlihîn-al-qânitîna, wa-j'alnî fîhi min awliyâ'ik-al-muttaqîna, bi-Ra'fatika yâ Arham-ar-râhimîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 5",
+    "active": true
+  },
+  {
+    "id": "8rr3EYW8427n3nCaAow6",
+    "title": "Invocations et formules d’éloge destinées à Allah -Le Très-Haut",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "« Ô Allah, je Te demande au nom de mon attestation que Tu es Allah en dehors duquel il n’y a pas de divinité, l’Unique\nCelui qui subsiste par lui-même, Celui qui n’a pas engendré ni n’a été engendré et nul n’est égal à Lui. »"
+    },
+    "transliteration": {
+      "fr": "allāhumma innī as`aluka bi-annī achhadu annaka anta llāhu lā ilāha\nillā anta l-aḥadu ṣ-ṣamad, alladhī lam yalid wa lam yūlad wa lam yakun lahu kufuwan aḥad"
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "9ETQIi06IAzhPb8A74kk",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 9,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ اجْعَلْ لي فيهِ نَصيباً مِنْ رَحْمَتِكَ الْواسِعَةِ، وَاهْدِني فيهِ لِبَراهينِكَ السّاطِعَةِ، وَخُذْ بِناصِيَتي اِلى مَرْضاتِكَ الْجامِعَةِ، بِمَحَبَّتِكَ يا اَمَلَ الْمُشْتاقينَ.",
+      "fr": "O Allah, Réserve-moi, en ce mois, une part de Ta Grande Miséricorde. Guide-moi, en ce mois, vers Tes preuves éclatantes et conduis-moi, en ce mois, vers Ta pleine Satisfaction, par Ton amour, o Espoir des désireux."
+    },
+    "transliteration": {
+      "fr": "Allâhumma-j'al lî fîhi naçîban min Rahmatik-al-wâsi'ati, wa-hdinî fîhi li-Barâhînak-as-sâti'ati,, wa khuth bi-nâçiyatî ilâ mardhâtika-l-jâmi'ati, bi-mahabbatika yâ amal-al-muchtâqîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 9",
+    "active": true
+  },
+  {
+    "id": "9xUr75hv0hI774BsfFwm",
+    "title": "Dua en allant à la mosquée",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَفِي سَمْعِي نُورًا، وَفِي بَصَرِي نُورًا، وَمِنْ فَوْقِي نُورًا، وَمِنْ تَحْتِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ شِمَالِي نُورًا، وَمِنْ أَمَامِي نُورًا، وَمِنْ خَلْفِي نُورًا، وَاجْعَلْ لِي نُورًا.",
+      "fr": "Ô Allah, mets une lumière dans mon cœur, sur ma langue, dans mon ouïe, dans ma vue, au‑dessus de moi, au‑dessous de moi, à ma droite, à ma gauche, devant moi et derrière moi, et fais de moi une lumière."
+    },
+    "transliteration": {
+      "fr": "Allahumma-j‘al fî qalbî nûran, wa fî lisânî nûran, wa fî sam‘î nûran, wa fî basarî nûran, wa min fawqî nûran, wa min taḥtî nûran, wa ‘an yamînî nûran, wa ‘an shimâlî nûran, wa min amâmî nûran, wa min khalfî nûran, waj‘al lî nûran."
+    },
+    "reference": "Hadith",
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "Acqh5LyfILLAsTXnTktV",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 1,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ اجْعَلْ صِيامي فيهِ صِيامَ الصّائِمينَ، وَقِيامي فيهِ قيامَ الْقائِمينَ، وَنَبِّهْني فيهِ عَنْ نَوْمَةِ الْغافِلينَ، وَهَبْ لي جُرْمي فيهِ يا اِلـهَ الْعالَمينَ، وَاعْفُ عَنّي يا عافِياً عَنْ الُْمجْرِمينَ.",
+      "fr": "O Allah, fais que mon jeûne soit, en ce mois, accepté comme le jeûne de ceux dont le jeûne est acceptable pour Toi, que mes actes d'adoration soient acceptés comme les actes accomplis par les bons adorateurs. Réveille-moi, en ce mois, du sommeil des oublieux, pardonnes-moi, en ce mois, mes péchés, o Seigneur de l'univers et amnistie-moi, o Pardonneur des malfaiteurs."
+    },
+    "transliteration": {
+      "fr": "Allâhumma-j'al çiyâmî fîhi çiyâma-ç-çâ'imîna, wa qiyâmî fîhi qiyâm-al-qâ'imîna, wa nabbihnî fîhi 'an nawmat-il-ghâfilîna, wa hab lî jurmî fîhi yâ ilâh-al-'âlamîna, wa-'fu 'annî yâ 'âfiyan 'an-il-mujrimîna."
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 1",
+    "active": true
+  },
+  {
+    "id": "BVPr0hHxa7XBf8L4dHuh",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 12,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ زَيِّنّي فيهِ بِالسِّتْرِ وَالْعَفافِ، وَاسْتُرْني فيهِ بِلِباسِ الْقُنُوعِ وَالْكَفافِ، وَاحْمِلْني فيهِ عَلَى الْعَدْلِ وَالاِْنْصافِ، وَآمِنّي فيهِ مِنْ كُلِّ ما اَخافُ، بِعِصْمَتِكَ يا عِصْمَةَ الْخائِفينَ.",
+      "fr": "O Allah, orne-moi, en ce mois, de la discrétion et de la chasteté; enveloppe-moi, en ce mois, de l'habit de la satisfaction et de la suffisance; fais-moi porter, en ce mois, à la justice et à l'équité; rassure-moi en ce mois de tout ce dont j'ai peur, par Ta protection, o Refuge de ceux qui ont peur."
+    },
+    "transliteration": {
+      "fr": "Allâhumma zayyinnî fîhi bi-s-sitri wa-l-'afâfi, wa-sturnî fîhi bi-libâs-il-qunû'i wa-l-kafâfi, wa-hmilnî fîhi 'alâ-l-'adli wa-l-inçâfi, wa âminnî fîhi min kulli mâ akhâfu, bi-'içmatika yâ 'içmat-al-khâ'ifîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 12",
+    "active": true
+  },
+  {
+    "id": "Cszha8jEJ8Fa1dxxAOtc",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 30,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ اجْعَلْ صِيامي فيهِ بِالشُّكْرِ وَالْقَبُولِ عَلى ما تَرْضاهُ وَيَرْضاهُ الرَّسُولُ، مُحْكَمَةً فُرُوعُهُ بِالاُْصُولِ، بِحَقِّ سَيِّدِنا مُحَمَّدٍ وَآلِهِ الطّاهِرينَ، وَالْحَمْدُ للهِ رَبِّ الْعالَمينَ.",
+      "fr": "O Allah, fais que mon jeûne soit l'expression de mes remerciements et de mon acceptation de tout ce qui te contente et contente le Prophète, aussi bien concernant les Fondements de la Religion que ses Branches, par l'amour de notre Maître Mohammad et de sa Famille pure, et louanges à Allah, Seigneur des mondes."
+    },
+    "transliteration": {
+      "fr": "Allâhumma-j'al çiyâmî fîhi bi-ch-chukri wa-l-qabûli, 'alâ mâ tardhâhu wa yardhâhu-r-rasûlu muhkamatan furû'uhu bi-l-uçûli, bi-haqqi sayyidinâ Muhammadin wa âlihi-t-tâhirîna, wa-l-hamdu lillâhi Rabbi-l-'âlamîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 30",
+    "active": true
+  },
+  {
+    "id": "CzULLxnVcnyqcFvWUh6w",
+    "title": "Pratiques courantes du mois de Shahbane",
+    "context": "programmes",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "*Pratiques courantes du mois de Sha'ban* \n\nأَسْتَغْفِرُ اللّٰهَ وَ أَسْأَلُهُ التَّوْبَةَ. \n1.Chaque jour, il devrait dire 70 fois : «Implorez le pardon de Dieu et demandez-lui pardon.»\n\n أَسْتَغْفِرُ اللّٰهَ الَّذِی لَاإِلٰهَ إِلّا هُوَ الرَّحْمٰنُ الرَّحِیمُ الْحَیُّ الْقَیُّوْمُ وَأَتُوبُ إِلَیْهِ. \n2.Il convient de réciter 70 fois par jour la prière: «Implorez le pardon d’Allah, l’Unique, le Miséricordieux, le Vivant, le Vivant, et repentez-vous auprès de Lui.»\n\n3.Faites l’aumône durant ce mois.\n\n لَاإِلٰهَ إِلّا اللّٰهُ، وَلانَعْبُدُ إِلّا إِیَّاهُ مُخْلِصِینَ لَهُ الدِّینَ وَلَوْ کَرِهَ الْمُشْرِکُونَ. \n4.Durant tout ce mois, il devrait répéter mille fois : «Il n'y a de dieu qu'Allah et il n'y a de culte que Lui. Il n'y a de divinité qu'Allah et nous n'adorons que Lui, tout en Lui vouant un culte pur, même si cela déplaît aux polythéistes.»\n\n5.Chaque jeudi de ce mois, il doit accomplir deux rak'ahs. Dans chaque rak'ah, après la sourate Al-Fahd, il doit réciter la sourate Tawhid cent fois. Après le salam de la prière, il doit invoquer Allah cent fois afin qu'Il lui accorde tout ce dont il a besoin, tant sur le plan religieux que matériel.\n\n6.Il doit multiplier les invocations (salawat) durant ce mois.\n\n7. (Shabaniyah Salawat) : Chaque jour de Shaban, à l’heure du midi religieux (Zawaal) et au milieu de la nuit, récitez les Salawat transmises par Hazrat Zayn al-Abidin (que la paix soit sur lui). \n\n8.(Shabaniyah Munajat) : Récitez les Munajat de Hazrat Amir al-Mu’minin (que la paix soit sur lui) et les Imams qui lui ont succédé, telles qu’elles ont été récitées durant le mois de Shaban."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": "Envoyé par H.Z",
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "programmes",
+    "share": true
+  },
+  {
+    "id": "DjOfdwBuqeYtYJbBy5FW",
+    "title": "Dua en entrant dans une ville",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Ô Seigneur ! Seigneur des sept cieux et de ce qu'ils couvrent, Seigneur des sept terres et de ce qu'elles portent, Seigneur des démons et de ceux qu'ils égarent, Seigneur des vents et de ce qu'ils éparpillent. Je Te demande le bien de cette ville, le bien de ses habitants et le bien de ce qui s'y trouve. Et je me place sous Ta protection contre le mal de cette ville, le mal de ses habitants et le mal qui s'y trouve."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "DmuckXX5oQwjTZMSJWPm",
+    "context": "going_to_mosque",
+    "order": 2,
+    "text": {
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَعَمَلًا مُتَقَبَّلًا وَقَلْبًا خَاشِعًا.",
+      "fr": "Ô Allah, je Te demande une science utile, une œuvre acceptée et un cœur humble."
+    },
+    "transliteration": {
+      "fr": "Allahumma innî as’aluka ‘ilman nâfi‘an, wa ‘amalan mutaqabbalan, wa qalban khâshi‘an."
+    },
+    "reference": "Formule pieuse inspirée des invocations prophétiques",
+    "active": true
+  },
+  {
+    "id": "DvIFf65LuaVtyFbaXbGB",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 2,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ قَرِّبْني فيهِ اِلى مَرْضاتِكَ، وَجَنِّبْني فيهِ مِنْ سَخَطِكَ وَنَقِماتِكَ، وَوَفِّقْني فيهِ لِقِراءَةِ آيـاتِكَ بِرَحْمَتِكَ يا اَرْحَمَ الرّاحِمينَ.",
+      "fr": "O Allah, rapproches-moi, durant ce mois, de Ta satisfaction et éloigne-moi de Ta colère et de Ta Vengeance. Amène-moi à réciter Tes Versets (le Coran) par Ta Miséricorde, O le plus Miséricordieux des miséricordieux."
+    },
+    "transliteration": {
+      "fr": "Allâhumma qarribnî fîhi ilâ Mardhâtika, wa jannibnî fîhi min sakhatika wa naqimâtika, wa waffiqnî fîhi li-qirâ'ti âyâtika , bi-Rahmatika yâ Arham-ar-râhimîn-a."
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 2",
+    "active": true
+  },
+  {
+    "id": "EDqcCJYgFoOFNeSnzL3N",
+    "context": "entering_mosque",
+    "order": 2,
+    "text": {
+      "ar": "بِسْمِ اللهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ.",
+      "fr": "Au nom d’Allah, que la prière et la paix soient sur le Messager d’Allah. Ô Allah, ouvre pour moi les portes de Ta miséricorde."
+    },
+    "transliteration": {
+      "fr": "Bismillâh, waṣ‑ṣalâtu wa‑s‑salâmu ‘alâ Rasûlillâh, Allahumma iftaḥ lî abwâba raḥmatik."
+    },
+    "reference": "Rapports sur l’étiquette d’entrée dans la mosquée",
+    "active": true
+  },
+  {
+    "id": "F6W1Na4UlsJskQhQp1Wk",
+    "context": "leaving_mosque",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ.",
+      "fr": "Ô Allah, je Te demande Ta faveur."
+    },
+    "transliteration": {
+      "fr": "Allahumma innî as’aluka min faḍlik."
+    },
+    "reference": "Sahih Muslim 713 – invocation en quittant la mosquée",
+    "active": true
+  },
+  {
+    "id": "FjKI5bBq0VsEwxhlWVeI",
+    "context": "after_eating",
+    "order": 1,
+    "text": {
+      "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا، وَرَزَقَنِيهِ، مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ.",
+      "fr": "Louange à Allah qui m’a nourri de ce mets et me l’a accordé, sans force ni puissance de ma part."
+    },
+    "transliteration": {
+      "fr": "Al‑ḥamdu lillâhi alladhî aṭ‘amanî hâdhâ, wa razaqanîhi, min ghayri ḥawlin minnî wa lâ quwwah."
+    },
+    "reference": "Hadith – invocation après avoir mangé",
+    "active": true
+  },
+  {
+    "id": "FyZzea8Tis4aQaZPEBRz",
+    "title": "Hadit Qudsi : l’intention",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Ibn Abbas (رضي الله عنه) rapporte que le Messager d’Allah ﷺ, parmi les paroles qu’il relatait de son Seigneur (glorifié et exalté) a dit:\n\nAllah a inscrit les bonnes actions et les mauvaises puis les expliqua. Celui donc qui a l’intention de faire une bonne action sans l’accomplir, Allah l’inscrira en sa faveur comme une bonne action, complète. Et s’il a l’intention de la faire puis l'accompli, Allah inscrit en sa faveur dix bonnes actions et jusqu’à sept cent fois le double.\n\nQuant à celui qui a l’intention de commettre une mauvaise action mais ne la commet pas, Allah inscrit en sa faveur une bonne action, complète. Et s’il a l’intention de la commettre et l’accomplit, Allah  inscrit contre lui, une seule mauvaise action."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "H8RWI28smQ1XdtaDbdoL",
+    "context": "going_to_mosque",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَفِي سَمْعِي نُورًا، وَفِي بَصَرِي نُورًا، وَمِنْ فَوْقِي نُورًا، وَمِنْ تَحْتِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ شِمَالِي نُورًا، وَمِنْ أَمَامِي نُورًا، وَمِنْ خَلْفِي نُورًا، وَاجْعَلْ لِي نُورًا.",
+      "fr": "Ô Allah, mets une lumière dans mon cœur, sur ma langue, dans mon ouïe, dans ma vue, au‑dessus de moi, au‑dessous de moi, à ma droite, à ma gauche, devant moi et derrière moi, et fais de moi une lumière."
+    },
+    "transliteration": {
+      "fr": "Allahumma-j‘al fî qalbî nûran, wa fî lisânî nûran, wa fî sam‘î nûran, wa fî basarî nûran, wa min fawqî nûran, wa min taḥtî nûran, wa ‘an yamînî nûran, wa ‘an shimâlî nûran, wa min amâmî nûran, wa min khalfî nûran, waj‘al lî nûran."
+    },
+    "reference": "Hadith authentique – invocation en allant à la mosquée",
+    "active": true
+  },
+  {
+    "id": "HHh6sn3IA25jk0az3LhM",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 3,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ ارْزُقْني فيهِ الذِّهْنَ وَالتَّنْبيهَ، وَباعِدْني فيهِ مِنَ السَّفاهَةِ وَالَّتمْويهِ، وَاجْعَلْ لي نَصيباً مِنْ كُلِّ خَيْر تُنْزِلُ فيهِ، بِجُودِكَ يا اَجْوَدَ الاَْجْوَدينَ.",
+      "fr": "O Allah, pourvois-moi, en ce mois, de la sagesse et de la conscience. Eloigne-moi, en ce mois, de l'ignorance et de la prétention. Accorde-moi, en ce mois, une part de toutes les bénédictions que Tu pourvois ! O le plus Généreux des généreux."
+    },
+    "transliteration": {
+      "fr": "Allâhumma-rziqnî fîhi-th-thihna wa-t-tanbîha, wa bâ'idnî fîhi min-as-safâhati wa-t-tamwîhi, wa-j'al lî naçîban min kulli khayrin tunziluhu fîhi, bi-Jûdika yâ Ajwad-al-ajwadîn."
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 3",
+    "active": true
+  },
+  {
+    "id": "HObKfkOD4URzSb1xK0PC",
+    "title": "Du jeûneur à celui qui lui fait rompre",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Que les jeûneurs mangent chez vous, que les gens vertueux prennent de votre nourriture et que les Anges prient pour vous."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "HyDVpQxjlg3WaUdW1ODO",
+    "title": "Invocation de condoléances",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": "إِنَّ للهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمَّى\n\nفَلْتَصْبِرْ وَلْتَحْتَسِبْ",
+      "fr": "À Allah appartient ce qu’Il a repris et à Lui appartient ce dont Il a fait don. Et toute chose, auprès de Lui, un terme bien déterminé."
+    },
+    "transliteration": {
+      "fr": "Inna li-l-lâhi mâ akhadha wa li-l-lâhi mâ a’tâ, wa koullou shay in ‘indahou bi-ajalin mousammân. Fa-l-tasbir wa-l-tahtasib."
+    },
+    "reference": null,
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "IcE39U5DMiPBzof1I98Q",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "« Ô Allah à Toi sont toutes les louanges, et c’est vers Toi que revient tout »."
+    },
+    "transliteration": {
+      "fr": "allāhumma laka l-ḥamdu kulluh, wa ilayka yarjiʾu l-amru kulluh"
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true,
+    "title": "Formules d’éloge 2"
+  },
+  {
+    "id": "IptBXTSk3y0WGyFHcUEt",
+    "title": "Douas quand le malade sait qu'il va mourir",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": "لَا إلَهَ إلَّا اللهُ وَاللهُ أَكْبَرُ، لَا إلَهَ إلَّا اللهُ وحْدَهُ، لَا إلَهَ إلَّا اللهُ وَحْدَهُ لَا شَرِيْكَ لهُ، لَا إلَهَ إلَّا اللهُ لَهُ المُلْكُ ولَهُ الحَمْدُ، لَا إلَهَ إلَّا اللهُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+      "fr": "« Il n’y a pas de divinité à part Allah et Allah est le Plus Grand, il n’y a pas de divinité à part Allah Seul, Il n’y a pas de divinité à part Allah Seul, sans associé, il n’y a pas de divinité à part Allah, à Lui la royauté, à Lui la louange, il n’y a pas de divinité à part Allah et il n’y a de force ni de puissance qu’en Allah. »"
+    },
+    "transliteration": {
+      "fr": "Lâ ilâha illâ l-lâhou wa l-lâhou akbar. Lâ ilâha illâ l-lâhou wahdahou. Lâ ilâha illâ l-lâhou wahdahou lâ sharîka lahou. Lâ ilâha illâ l-lâhou, lahou-l-moulkou wa lahou-l-hamdou. Lâ ilâha illâ l-lâhou, wa lâ hawla wa lâ qouwwata illâ billâhi."
+    },
+    "reference": "Source: Rapporté par at-Tirmidhi (#3430) et Ibn Majah (#3794). Al-Albani l’a authentifié. Voir aussi Sahih at-Tirmidhi (3/152) et Sahih Ibn Majah (2/317).",
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "J6gJZbeKioX8dJrgjfHQ",
+    "context": "entering_mosque",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ.",
+      "fr": "Ô Allah, ouvre pour moi les portes de Ta miséricorde."
+    },
+    "transliteration": {
+      "fr": "Allahumma iftaḥ lî abwâba raḥmatik."
+    },
+    "reference": "Sahih Muslim 713 – invocation en entrant dans la mosquée",
+    "active": true
+  },
+  {
+    "id": "Mck2M8ybg2UjJGvZHDm6",
+    "context": "entering_mosque",
+    "order": 2,
+    "text": {
+      "ar": "بِسْمِ اللهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ.",
+      "fr": "Au nom d’Allah, que la prière et la paix soient sur le Messager d’Allah. Ô Allah, ouvre pour moi les portes de Ta miséricorde."
+    },
+    "transliteration": {
+      "fr": "Bismillâh, waṣ‑ṣalâtu wa‑s‑salâmu ‘alâ Rasûlillâh, Allahumma iftaḥ lî abwâba raḥmatik."
+    },
+    "reference": "Rapports sur l’étiquette d’entrée dans la mosquée",
+    "active": true
+  },
+  {
+    "id": "MsaZEAaN8RVT5XsKWhLy",
+    "title": "Douaa de demande de la pluie (doua al istisqa)",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Ô Seigneur ! Accorde-nous tout de suite, sans retard, une pluie bénéfique, utile, fertile, pleine de profits et sans aucun dommage."
+    },
+    "transliteration": {
+      "fr": "Allâhumma sqinâ ghaytan mughîthan, marî’an, murîcan, nâfican ghayra dârrin, câjilan ghayra âjilin."
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "N780Hzxgtb3V7r8jFlTO",
+    "context": "after_eating",
+    "order": 2,
+    "text": {
+      "ar": "الْحَمْدُ لِلَّهِ كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ.",
+      "fr": "Louange à Allah, abondante, pure et bénie."
+    },
+    "transliteration": {
+      "fr": "Al‑ḥamdu lillâhi kathîran ṭayyiban mubârakan fîh."
+    },
+    "reference": "Formule de louange rapportée dans les hadiths",
+    "active": true
+  },
+  {
+    "id": "NK8k6QnRy1pUIFfkaSYv",
+    "context": "entering_mosque",
+    "order": 2,
+    "text": {
+      "ar": "بِسْمِ اللهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ.",
+      "fr": "Au nom d’Allah, que la prière et la paix soient sur le Messager d’Allah. Ô Allah, ouvre pour moi les portes de Ta miséricorde."
+    },
+    "transliteration": {
+      "fr": "Bismillâh, waṣ‑ṣalâtu wa‑s‑salâmu ‘alâ Rasûlillâh, Allahumma iftaḥ lî abwâba raḥmatik."
+    },
+    "reference": "Hadith – étiquette d’entrée dans la mosquée",
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "ramadan"
+  },
+  {
+    "id": "O72MrEcN1DJqGHYgit5k",
+    "context": "grand_dua",
+    "school": "shia",
+    "order": 1,
+    "title": {
+      "ar": "دُعاء كُمَيْل",
+      "fr": "Du'â' Kumayl"
+    },
+    "description": {
+      "ar": "وهو الدّعاء الجليل الذي علمه الإمام أمير المؤمنين...",
+      "fr": "C'est l'invocation auguste que l'Imam Ali a apprise à Kumayl ibn Ziyâd..."
+    },
+    "text": {
+      "ar": "بِسْمِ اللهِ الرَّحمْنِ الرَّحيم...",
+      "fr": "Au Nom de Dieu, Le Clément, Le Miséricordieux..."
+    },
+    "reference": {
+      "fr": "La lecture de ce Du'â' a lieu surtout..."
+    },
+    "active": true
+  },
+  {
+    "id": "OCwiDwH16wRJfvPOrrTf",
+    "context": "programmes",
+    "order": 1,
+    "text": {
+      "ar": "يا عَلِيُّ يا عَظيمُ، يا غَفُورُ يا رَحيمُ، اَنْتَ الرَّبُّ الْعَظيمُ الَّذي لَيْسَ كَمِثْلِهِ شَيءٌ وَهُوَ السَّميعُ الْبَصيرُ، وَهذا شَهْرٌ عَظَّمْتَهُ وَكَرَّمْتَهْ، وَشَرَّفْتَهُ وَفَضَّلْتَهُ عَلَى الشُّهُورِ، وَهُوَ الشَّهْرُ الَّذي فَرَضْتَ صِيامَهُ عَلَيَّ، وَهُوَ شَهْرُ رَمَضانَ، الَّذي اَنْزَلْتَ فيهِ الْقُرْآنَ، هُدىً لِلنّاسِ وَبَيِّنات مِنَ الْهُدى وَالْفُرْقانَ، وَجَعَلْتَ فيهِ لَيْلَةَ الْقَدْرِ، وَجَعَلْتَها خَيْراً مِنْ اَلْفِ شَهْر، فَيا ذَا الْمَنِّ وَلا يُمَنُّ عَلَيْكَ، مُنَّ عَلَيَّ بِفَكاكِ رَقَبَتي مِنَ النّارِ فيمَنْ تَمُنَّ عَلَيْهِ، وَاَدْخِلْنِي الْجَنَّةَ بِرَحْمَتِكَ يا اَرْحَمَ الرّاحِمينَ.",
+      "fr": "O le Très-Haut, O le Grand, O le Pardonneur, O le Miséricordieux, Tu es le Maître le plus Grand, Celui à Qui rien ne peut ressembler, et Qui est Tout-Entendant, Tout-Voyant. Ce mois est le mois que Tu a honoré, exalté, glorifié, et placé au-dessus des autres mois. C’est le mois dans lequel Tu as prescrit le jeûne pour moi. C’est le mois de Ramadhan, dans lequel Tu as fait descendre le Coran, comme guide pour les gens, et les signes clairs de guidance et de ligne de démarcation (Furqan: distinction entre le bien et le mal), et Tu as placé la Nuit du Destin que Tu as rendue meilleure que mille mois. O Toi Qui combles de faveurs (les autres) sans que personne ne puisse T’en combler, place-moi parmi ceux auxquels Tu as accordé Tes faveurs en les sauvant de l’Enfer. Admets-moi au Paradis par Ta Miséricorde, o plus Miséricordieux des miséricordieux."
+    },
+    "transliteration": {
+      "fr": "Yâ ‘Aliyyu yâ ‘Adhîm-u, yâ Ghafûru yâ Rahîm-u, Anta-r-Rabb-ul-‘Adhîmu, Al-lathî laysa kamith-lihi chay’-un wa-Huwa-s-Samî‘-ul-Baçîr-u. Wa hâthâ chahrun Charraftahu wa ‘adh-dhamtahu wa karramtahu wa fadh-dhaltahu ‘alâ-ch-chuhûri, wa-huwa-ch-chahr-ul-lathî faradh-ta çiyâmahu ‘alayya, wa-huwa chahru Ramadhân al-lathî anzalta fihî-l-Qur’âna Hudan li-n-nâsi wa bayyinâtin min-al-hudâ wa-l-furqân, wa ja‘alta fîhi Laylat-al-Qadri, wa ja‘altahâ khayran min alfi chahr-in. Fa-yâ Tha-l-Manni wa lâ yumannu ‘alayka, munna ‘alayya bi-fikâki raqabati min-an-nâr, fîman tamunnu ‘alayhi, wa adkhilnî-l-jannata, bi-Rahmatika yâ Arham-ar-Râhimîn"
+    },
+    "reference": null,
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "programmes",
+    "share": true,
+    "title": "Duas apres la rupture du Jeûne"
+  },
+  {
+    "id": "PCBeLWdx454bi21zdYPA",
+    "title": "Invocation à dire pour le malade",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": "عن عبدالله ابن عباس رضي الله عنهما قال رسول الله صلى الله عليه وسلم : من عاد مريضا لم يحضر أجله فقال عنده سبع مرات\n\nأسأل الله العظيم رب العرش العظيم أن يشفيك\n\nإلا عافاه الله من ذلك المرض",
+      "fr": "Celui qui visite un malade dont le terme de vie n’est pas arrivé et dit auprès de lui 7 fois :\n\n“Je demande à Allah l’Immense, le Seigneur de l’immense trône, de te guérir“\nalors Allah le guérit de cette maladie."
+    },
+    "transliteration": {
+      "fr": "As Aloulah Al Adhim Rabbal Archil Adhim An Yachfiyak"
+    },
+    "reference": "Source: Rapporté par Abou Daoud dans ses Sounan n°3106 et authentifié par Cheikh Albani dans sa correction de Sounan Abi Daoud.",
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "PHdbbPOLdDxJQ7G4fvFV",
+    "title": "Dua en entrant au marché",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Il n'y a d'autre divinité qu'Allah Unique, sans associé. A Lui la royauté, à Lui la louange, Il donne la vie et donne la mort. Il est vivant et ne mourra jamais. Le bien est dans Sa main et Il est capable de toute chose."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "PbECUyOaUGdSrEq8EDTY",
+    "context": "leaving_mosque",
+    "order": 2,
+    "text": {
+      "ar": "بِسْمِ اللهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ.",
+      "fr": "Au nom d’Allah, que la prière et la paix soient sur le Messager d’Allah. Ô Allah, je Te demande Ta faveur."
+    },
+    "transliteration": {
+      "fr": "Bismillâh, waṣ‑ṣalâtu wa‑s‑salâmu ‘alâ Rasûlillâh, Allahumma innî as’aluka min faḍlik."
+    },
+    "reference": "Rapports sur l’étiquette de sortie de la mosquée",
+    "active": true
+  },
+  {
+    "id": "PqZmzLp8jWSloUaSidkU",
+    "title": "Invocations coraniques",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Seigneur, donne-nous, en nos épouses et nos descendants, la joie des yeux, et fais de nous un guide\npour les pieux."
+    },
+    "transliteration": {
+      "fr": "rabbanā hab lanā min azwājinā wa dhurriyyātinā qurrata aʾyunin wa jʾalnā li-l-muttaqīna imāmā"
+    },
+    "reference": null,
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "Q2U6PhT12AO4OOsVBvWi",
+    "title": "Douaa de l’opprimé",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "“…Et crains l’invocation de l’opprimé, car il n’y a pas de voile entre elle et Allâh.”"
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "QCAJ7pIKLwFTPeGRIaiT",
+    "context": "going_to_mosque",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَفِي سَمْعِي نُورًا، وَفِي بَصَرِي نُورًا، وَمِنْ فَوْقِي نُورًا، وَمِنْ تَحْتِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ شِمَالِي نُورًا، وَمِنْ أَمَامِي نُورًا، وَمِنْ خَلْفِي نُورًا، وَاجْعَلْ لِي نُورًا.",
+      "fr": "Ô Allah, mets une lumière dans mon cœur, sur ma langue, dans mon ouïe, dans ma vue, au‑dessus de moi, au‑dessous de moi, à ma droite, à ma gauche, devant moi et derrière moi, et fais de moi une lumière."
+    },
+    "transliteration": {
+      "fr": "Allahumma-j‘al fî qalbî nûran, wa fî lisânî nûran, wa fî sam‘î nûran, wa fî basarî nûran, wa min fawqî nûran, wa min taḥtî nûran, wa ‘an yamînî nûran, wa ‘an shimâlî nûran, wa min amâmî nûran, wa min khalfî nûran, waj‘al lî nûran."
+    },
+    "reference": "Hadith authentique – invocation en allant à la mosquée",
+    "active": true
+  },
+  {
+    "id": "QDRBfzIMff7mz2x7xheL",
+    "title": "L’invocation que le Prophète ﷺ nous a transmise",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": "اللهُمَّ إِنِّي أَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ عَاجِلِهِ وَآجِلِهِ\nمَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ\nوَأَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ\nعَاجِلِهِ وَآجِلِهِ مَا عَلِمْتُ مِنْهُ\nوَمَا لَمْ أَعْلَمْ\nاللهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ عَبْدُكَ وَنَبِيُّكَ مُحَمَّدٌ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ\nوَأَعُوذُ بِكَ مِنْ شَرِّ مَا عَاذَ مِنْهُ عَبْدُكَ وَنَبِيُّكَ\nاللهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ\nوَأَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ\nوَأَسْأَلُكَ أَنْ تَجْعَلَ كُلَّ قَضَاءٍ تَقْضِيهِ لِي خَيْرًا",
+      "fr": "– Ô ALLAH, je T’implore de m’accorder tout bien, immédiat ou futur, ce que j’en connais et ce que je n’en connais pas.\n– Je me réfugie auprès de Toi contre tout mal, immédiat ou futur, ce que j’en connais et ce que je n’en connais pas.\n– Ô ALLAH, je Te demande le meilleur de ce que Ton serviteur et prophète T’a demandé.\n– Et je me réfugie auprès de Toi contre le pire de ce dont Ton serviteur et prophète a cherché refuge auprès de Toi.\n– Ô ALLAH, je T’implore de m’accorder le paradis, ainsi que les paroles et les actes qui y mènent.\n– Et je T’implore de me préserver de l’enfer, ainsi que des paroles et des actes qui y conduisent.\n– Ô ALLAH, je T’implore que tout décret que Tu as arrêté à mon sujet soit en ma faveur."
+    },
+    "transliteration": {
+      "fr": "Allāhumma innī as’aluka mina-l-khayri kullihi, ‘ājilihi wa-ājilihi, mā ‘alimtu minhu wa mā lam a‘lam, wa-a‘ūdhu bika mina-sh-sharri kullihi, ‘ājilihi wa-ājilihi, mā ‘alimtu minhu wa mā lam a‘lam.\nAllāhumma innī as’aluka min khayri mā sa’alaka ‘abduka wa-nabiyyuka Muḥammadun ṣallallāhu ‘alayhi wa-sallam, wa-a‘ūdhu bika min sharri mā ‘ādha minhu ‘abduka wa-nabiyyuk.\nAllāhumma innī as’aluka-l-jannata wa mā qarraba ilayhā min qawlin aw ‘amalin, wa-a‘ūdhu bika mina-n-nāri wa mā qarraba ilayhā min qawlin aw ‘amalin.\nWa-as’aluka an taj‘ala kulla qaḍā’in taqḍīhi lī khayrā."
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "QprkoEjOgjRJs8edQ15V",
+    "context": "ramadan_common",
+    "school": "shia",
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 4,
+    "text": {
+      "ar": "اَللّـهُمَّ اَدْخِلْ عَلى اَهْلِ الْقُبُورِ السُّرُورَ اَللّـهُمَّ اَغْنِ كُلَّ فَقير، اَللّـهُمَّ اَشْبِعْ كُلَّ جائِع، اَللّـهُمَّ اكْسُ كُلَّ عُرْيان، اَللّـهُمَّ اقْضِ دَيْنَ كُلِّ مَدين، اَللّـهُمَّ فَرِّجْ عَنْ كُلِّ مَكْرُوب، اَللّـهُمَّ رُدَّ كُلَّ غَريب، اَللّـهُمَّ فُكَّ كُلَّ اَسير، اَللّـهُمَّ اَصْلِحْ كُلَّ فاسِد مِنْ اُمُورِ الْمُسْلِمينَ، اَللّـهُمَّ اشْفِ كُلَّ مَريض، اللّهُمَّ سُدَّ فَقْرَنا بِغِناكَ، اَللّـهُمَّ غَيِّر سُوءَ حالِنا بِحُسْنِ حالِكَ، اَللّـهُمَّ اقْضِ عَنَّا الدَّيْنَ وَاَغْنِنا مِنَ الْفَقْرِ، اِنَّكَ عَلى كُلِّ شَيء قَديرٌ.",
+      "fr": "O Allah, fais entrer la joie chez ceux qui reposent dans les tombes ; O Allah, enrichis tous les pauvres ; O Allah, rassasie tous les affamés ; O Allah, habille tous ceux qui sont dévêtus ; O Allah, règle la dette de tous les débiteurs; O Allah, soulage la souffrance de tous ceux qui sont dans la détresse ; O Allah, aide tous les gens dépaysés à retourner chez eux ; O Allah, libère tous les prisonniers ; O Allah, réforme tout ce qui est pervers dans les affaires des Musulmans ; O Allah, guéris tous les malades ; O Allah, colmate notre pauvreté avec Ta Richesse; O Allah, change notre difficile situation par l'Excellence de Ton Etat. O Allah, aide-nous à payer nos dettes et libère-nous de la pauvreté. Certes, Tu as pouvoir sur toutes choses."
+    },
+    "transliteration": {
+      "fr": "Allâhumma adkhil 'alâ ahl-il-qubûr-as-surûra, Allâhumma aghni kulla faqîr-in, Allâhumma achbi' kulla jâ'i'in, Allâhumma-ksu kulla 'aryân-in, Allâhumma-qdhi dayna kulli madîn-in, Allâhumma farrij 'an kulli makrûb-in, Allâhumma rudda kulla gharîb-in, Allâhumma fukka kulla asîr-in, Allâhumma açlih kulla fâsidin min umûr-il-muslimîn-a, Allâhumma-chfi kulla marîdh-in, Allâhumma sudda faqrinâ bi-ghinâk-a, Allâhumma ghayyir sû'a hâlinâ bi-husni Hâlika, Allâhumma-qdhi 'anna-d-dayna, wa aghninâ min-al-faqri, Innaka 'alâ kulli chay'in qadîr-un"
+    },
+    "reference": "Invocation commune à tous les jours du mois, n°2",
+    "active": true
+  },
+  {
+    "id": "QwHNi05rZnRxiiDMO8bS",
+    "context": "entering_mosque",
+    "order": 2,
+    "text": {
+      "ar": "بِسْمِ اللهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ.",
+      "fr": "Au nom d’Allah, que la prière et la paix soient sur le Messager d’Allah. Ô Allah, ouvre pour moi les portes de Ta miséricorde."
+    },
+    "transliteration": {
+      "fr": "Bismillâh, waṣ‑ṣalâtu wa‑s‑salâmu ‘alâ Rasûlillâh, Allahumma iftaḥ lî abwâba raḥmatik."
+    },
+    "reference": "Rapports sur l’étiquette d’entrée dans la mosquée",
+    "active": true
+  },
+  {
+    "id": "REMLlJIQn9YcG7MHdrfG",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 22,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ افْتَحْ لي فيهِ اَبْوابَ فَضْلِكَ، وَاَنْزِلْ عَلَيَّ فيهِ بَرَكاتِكَ، وَوَفِّقْني فيهِ لِمُوجِباتِ مَرْضاتِكَ، وَاَسْكِنّي فيهِ بُحْبُوحاتِ جَنّاتِكَ، يا مُجيبَ دَعْوَةِ الْمُضْطَرّينَ.",
+      "fr": "O Allah, ouvre-moi, en ce mois, les portes de ta Grâce ; fais-y descedre sur moi Tes bénédictions ; fais-m'y (fais-y-moi) mériter les motifs de Ta satisfaction et admets-m'y (admts-y-moi) aux centres de Tes paradis, o Toi Qui réponds aux supplications des nécessiteux."
+    },
+    "transliteration": {
+      "fr": "Allâhumma-f-tah lî fîhi abwâbi fadhlika wa anzil 'alayya fîhi barakâtika, wa waffiqnî fîhi li-mûjibâti mardhâtika, wa askinnî fîhi buhbûhâti jannâtika, yâ mujîba da'wat-il-mudh-tarrîn-a."
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 22",
+    "active": true
+  },
+  {
+    "id": "SEJCH7GgrOSCgZ2AQ9gV",
+    "title": "Invocations coraniques",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Ô mon Seigneur ! Fais que j’accomplisse assidûment la Ṣalāt ainsiqu’une partie de ma descendance ;\nexauce ma prière, ô notre Seigneur!"
+    },
+    "transliteration": {
+      "fr": "rabbi jʾalnī muqīma ṣ-ṣalāti wa min dhurriyyatī rabbanā wa taqabbal duʾā`"
+    },
+    "reference": null,
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "SIP4X6KcCH4VpOwaVaEo",
+    "context": "daily_shia",
+    "school": "shia",
+    "order": 1,
+    "title": {
+      "ar": "دعاء الاستيقاظ",
+      "fr": "Invocation pour le réveil"
+    },
+    "text": {
+      "ar": "اَللّهُمَّ لاتُؤْمِنّي مَكْرَكَ...",
+      "fr": "Allâhumma lâ tu'amninî makraka..."
+    },
+    "reference": {
+      "fr": "Selon l'Imam al-Sâdiq (p)..."
+    },
+    "active": true
+  },
+  {
+    "id": "SPZ7o4ib3yxHatLjkU5w",
+    "title": "Prière pour le Prophète (pslf)",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Ô Seigneur ! Ne me châtie pour ce qu'ils disent, pardonne-moi pour ce qu'ils ne savent pas [et rends-moi meilleur que ce qu'ils pensent de moi]."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "Swiod1LbDl2lemChiKXo",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 21,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ اجْعَلْ لي فيهِ اِلى مَرْضاتِكَ دَليلاً، وَلا تَجْعَلْ لِلشَّيْطانِ فيهِ عَلَيَّ سَبيلاً، وَاجْعَلِ الْجَنَّةَ لي مَنْزِلاً وَمَقيلاً، يا قاضِيَ حَوائِجِ الطّالِبينَ.",
+      "fr": "O Allah, Fais que ce mois soit un guide pour moi vers Ta satisfaction; ne laisse pas le diable trouver le chemin vers moi durant ce mois et fais que le Paradis soit pour moi une demeure et un lieu de repos, o Toi Qui qui subviens aux besoins des necessiteux."
+    },
+    "transliteration": {
+      "fr": "Allâhumma-j'al lî fîhi ilâ mardhâtika dalîlan, wa lâ taj'al li-ch-chaytâni fîhi 'alayya sabîlan, wa-j'al-il-jannata lî manzilan wa maqîlan yâ qâdhiya hawâ'ij-it-tâlibîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 21",
+    "active": true
+  },
+  {
+    "id": "T186XRDl2JJ9OOMwpxL3",
+    "title": "En cas de soucis",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Ô Seigneur! Je suis Ton serviteur, fils de Ton serviteur et de Ta servante, mon toupet est dans Ta main. Ton jugement s'accomplit sur moi, Ton décret sur moi est juste. Par les noms qui T'appartiennent avec lesquels Tu T'es nommé, ou que Tu as révélés dans Ton Livre ou que Tu as enseignés à l'une de Tes créatures, ou bien que Tu as gardé secret dans Ta science de l'inconnu, je Te demande de rendre le Coran le printemps de mon cœur, la lumière de ma poitrine, la dissipation de ma tristesse et la fin de mes soucis."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "TYqnVUmBV7neaJcxskAg",
+    "title": "Douaa après la prière",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "La demande de pardon trois fois suivie d’une liste de douaas à réciter dont celles-ci :\n\n« Ô Seigneur ! Tu es la Paix et la paix vient de Toi. Béni sois-Tu, ô Digne de glorification et de magnificence. Il n’y a pas d’autre divinité [digne d’adoration] qu’Allah, Unique, sans associé. A Lui la royauté, à Lui la louange et Il est Capable de toute chose. Ô Seigneur ! Nul ne peut retenir ce que Tu as donné et nul ne peut donner ce que Tu as retenu. Le fortuné ne trouve dans sa fortune aucune protection efficace contre Toi. Il n’y a de puissance ni de force qu’en Allah. Nulle divinité [digne d’adoration] sauf Allah et nous n’adorons que Lui, la grâce et la générosité sont à Lui. C’est à Lui que vont les belles formules de louange. Nulle divinité [digne d’adoration] sauf Allah. Nous Lui vouons un culte exclusif en dépit de la haine des mécréants.»"
+    },
+    "transliteration": {
+      "fr": "“ Allâhumma Antas-Salâm wa Minkas-Salâm Tabârakta Yâ Dhâl-Jalâl wal-Ikrâm. Lâ Ilâha Ill-Allâh Wahdahu lâ Sharîka Lah. Lahul-Mulk wa Lahul-Hamd wa Huwa calâ Kulli Shay’in Qadîr. Allâhumma lâ Mânira limâ Artayt wa lâ Murtiya limâ Manart wa lâ yanfarou dhâl-Jaddi Minkal-Jadd. Lâ Huwla wa lâ Quwwata illâ billâh. Lâ Ilâha ill-Allâh wa lâ Narbudu illâ Iyyâh. Lahu Nirmatu wa Lahul-Fadhlu wa lahu-Thanâ’ul-Hassan. Lâ Ilâha ill-Allâhu Mukhlisîna lahu-Dîn wa law Karihal-Kâfirûn ”"
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "Tb7ph3wOGkmjAGvz8LvA",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 17,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ اهْدِني فيهِ لِصالِحِ الاَْعْمالِ، وَاقْضِ لي فيهِ الْحَوائِجَ وَالاْمالَ، يا مَنْ لا يَحْتاجُ اِلَى التَّفْسيرِ وَالسُّؤالِ، يا عالِماً بِما في صُدُورِ الْعالَمينَ، صَلِّ عَلى مُحَمَّد وَآلِهِ الطّاهِرينَ.",
+      "fr": "O Allah, Guide-moi, en ce mois, vers les bonnes actions. Satisfais, en ce mois, mes besoins et et y réalise mes espoirs. O Toi Qui n'as pas besoin d'explication ni de rappel ! O Toi, Celui Qui connaît ce qui se passe dans les cœurs des êtres ! Prie sur Mohammad et sur sa Famille pure."
+    },
+    "transliteration": {
+      "fr": "Allâhumma-hdinî fîhi li-çâlih-il-a'mâli, wa-qdhi lî fîhi-l-hawâ'ija wa-l-âmâli, yâ man lâ yahtâju ilâ-t-tafsîri wa-s-su'âli, yâ 'âliman bimâ fî çudûdr -il-'âlamîna, çalli 'alâ Muhammadinwa âlihi-t-tâhirîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 17",
+    "active": true
+  },
+  {
+    "id": "U8A6iHLJe3fVDsP2ZoXh",
+    "context": "leaving_mosque",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ.",
+      "fr": "Ô Allah, je Te demande Ta faveur."
+    },
+    "transliteration": {
+      "fr": "Allahumma innî as’aluka min faḍlik."
+    },
+    "reference": "Hadith – invocation en quittant la mosquée",
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses"
+  },
+  {
+    "id": "VvsgUTfYNOPxpqPYY3Be",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 16,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ وَفِّقْني فيهِ لِمُوافَقَةِ الاَْبْرارِ، وَجَنِّبْني فيهِ مُرافَقَةَ الاَْشْرارِ، وَآوِني فيهِ بِرَحْمَتِكَ اِلى دارِ الْقَـرارِ، بِاِلهِيَّتِكَ يا اِلـهَ الْعالَمينَ.",
+      "fr": "O Allah, guide-moi, en ce mois, vers l'attitude des justes; éloigne-moi, en ce mois, de la compagnie des méchants; admets-moi par Ta Miséricorde dans Ta Permanente Demeure, par Ta Divinité, o Seigneur des mondes."
+    },
+    "transliteration": {
+      "fr": "Allâhumma waffiqnî fîhi li-muwâfaqat-il-abrâri, wa jannibnî fîhi murâfaqat-il-achrâri, wa âwinî finî bi-Rahmatika ilâ dâr-il-qarâri, bi-Ilâhiyyatika yâ Ilâh-al-'âlamîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 16",
+    "active": true
+  },
+  {
+    "id": "WAIpTsIoKHbkAVqH7zJ6",
+    "title": "Quand tu reçois des éloges",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Ô Seigneur ! Ne me châtie pour ce qu'ils disent, pardonne-moi pour ce qu'ils ne savent pas [et rends-moi meilleur que ce qu'ils pensent de moi]."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "WdNg94vJ5gW574c7p9ND",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 23,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ اغْسِلْني فيهِ مِنَ الذُّنُوبِ، وَطَهِّرْني فيهِ مِنَ الْعُيُوبِ، وَامْتَحِنْ قَلْبي فيهِ بِتَقْوَى الْقُلُوبِ، يا مُقيلَ عَثَراتِ الْمُذْنِبينَ.",
+      "fr": "O Allah, lave-moi, en ce mois, de tous mes péchés; purifies-y-moi de tous défauts; éprouves-y mon cœur par la piété des cœurs, o Toi Qui effaces les trébuchements des pécheurs."
+    },
+    "transliteration": {
+      "fr": "Allâhumma-gh-silnî fîhi min-ath-thunûbi, wa tahhirnî fîhi min-al-'uyûbi, wa-m-tahin qalbî fîhi bi-taqwâ-l-qulûbi, yâ muqîla 'atharât-il-muthnibîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 23",
+    "active": true
+  },
+  {
+    "id": "Xqkq5WDS4ISYY2rz0QM0",
+    "title": "Invocations du Saint Coran",
+    "context": "programmes_autres",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Que la paix, la miséricorde et les bénédictions de Dieu soient sur vous.\n\nÔ Allah, fais de ceci une aumône continue pour moi, pour vous et pour nos parents.\n\nAu nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux.\n\n1- Seigneur, accepte nos prières, car Tu es Celui qui entend tout, Celui qui sait tout, et accepte notre repentir, car Tu es Celui qui accepte le repentir, le Très Miséricordieux. \n\n2- Seigneur, accorde-nous le bien ici-bas et le bien dans l'au-delà et préserve-nous du châtiment du Feu. \n\n3- Seigneur, répands sur nous la patience, affermis nos pas et accorde-nous la victoire sur les mécréants. \n\n4- Seigneur, ne nous tiens pas rigueur de nos oublis et de nos erreurs. Seigneur, ne nous impose pas un fardeau semblable à celui que Tu as imposé à ceux qui nous ont précédés. \n\n5- Seigneur, ne nous charge pas d'une épreuve insurmontable. Pardonne-nous, absous-nous et fais-nous miséricorde. Tu es notre Maître, accorde-nous la victoire sur les mécréants. \n\n6- Seigneur, ne permets pas que nos cœurs s'égarent après que Tu nous aies guidés et accorde-nous Ta miséricorde. Tu es, en vérité, le Dispensateur. \n\n7- Seigneur, Tu rassembleras assurément les hommes en un Jour dont il n'y a aucun doute. Allah ne manque jamais à Sa promesse. \n\n8- Seigneur, nous avons cru, pardonne-nous nos péchés et préserve-nous du châtiment du Feu. \n\n9- Seigneur, accorde-moi une descendance. Ô Allah, Tu es Celui qui entend les supplications. \n\n10- Seigneur, nous avons cru en ce que Tu as révélé et avons suivi le Messager. Inscris-nous donc parmi les témoins. \n\n11- Seigneur, pardonne-nous nos péchés et nos transgressions, affermis nos pas et accorde-nous la victoire sur les mécréants. \n\n12- Seigneur, Tu n'as pas créé cela en vain. Gloire à Toi ! Préserve-nous du châtiment du Feu. \n\n13- Seigneur, quiconque Tu fais entrer en Feu, Tu l'humilies, et les injustes n'auront aucun protecteur. \n\n14- Seigneur, nous avons entendu un prédicateur appeler à la foi, disant : « Croyez en votre Seigneur », et nous avons cru. Seigneur, pardonne-nous nos péchés, efface nos méfaits et fais-nous mourir avec les vertueux. \n\n15. Seigneur, accorde-nous ce que Tu nous as promis par l'intermédiaire de Tes messagers et ne nous couvre pas de honte au Jour de la Résurrection. Tu ne manques jamais à Ta promesse. \n\n16. Seigneur, délivre-nous de cette cité dont les habitants sont des oppresseurs et désigne-nous par Toi un protecteur, et éloigne de nous les oppresseurs. Nous cherchons refuge auprès de Toi. \n\n17. Seigneur, nous avons commis une injustice envers nous-mêmes. Si Tu ne nous pardonnes pas et ne nous fais pas miséricorde, nous serons assurément parmi les perdants. \n\n18. Seigneur, juge avec équité entre nous et notre peuple, car Tu es le meilleur des juges. \n\n19. Seigneur, accorde-nous la patience et fais que nous mourions en musulmans. Tu es notre Protecteur, alors pardonne-nous et fais-nous miséricorde, car Tu es le meilleur des pardonneurs. \n\n20- Seigneur, ne fais pas de nous une épreuve pour les injustes et préserve-nous, par Ta miséricorde, des mécréants. \n\n21- Seigneur, je cherche refuge auprès de Toi. Je Te demande ce dont je n'ai aucune connaissance. Si Tu ne me pardonnes pas et ne me fais pas miséricorde, je serai assurément du nombre des perdants. \n\n22- Seigneur, Tu es mon Protecteur ici-bas et dans l'au-delà. Fais que je meure en musulman et réunis-moi aux vertueux. \n\n23- Seigneur, Tu connais ce que nous cachons et ce que nous révélons, et rien n'est caché à Dieu, ni sur terre ni au ciel. \n\n24- Seigneur, fais de moi et de ma descendance des personnes assidues dans la prière. Seigneur, exauce ma prière. Seigneur, pardonne-moi, ainsi qu'à mes parents et aux croyants, le Jour de la Résurrection. Le Compte \n\n25- Seigneur ! Fais-moi entrer par une porte saine et sortir par une porte saine, et accorde-moi de Toi une autorité qui me soutienne. \n\n26- Seigneur ! Accorde-nous Ta miséricorde et guide-nous dans nos épreuves. Seigneur ! Mes os sont affaiblis et ma tête blanchit avec l'âge, et pourtant, jamais je n'ai été déçu dans ma supplication. \n\n27- Seigneur ! Apaise ma poitrine et facilite ma tâche, et dénoue le nœud de ma langue afin qu'on comprenne mes paroles. Seigneur ! Accrois ma science ! \n\n28- Il n'y a de divinité que Toi, Gloire à Toi ! J'étais parmi les injustes. \n\n29- Seigneur ! Ne m'abandonne pas, car Tu es le meilleur des héritiers. \n\n30- L'adversité m'a atteint, et Tu es le Plus Miséricordieux des miséricordieux. \n\n31- Seigneur, accorde-moi un lieu béni, car Tu es le meilleur de ceux qui offrent des lieux d'atterrissage. \n\n32- Seigneur, je cherche refuge auprès de Toi contre les murmures des démons, et je cherche refuge auprès de Toi, Seigneur, afin qu'ils ne s'approchent pas de moi. \n\n33- Seigneur, nous avons cru, pardonne-nous et fais-nous miséricorde, car Tu es le Plus Miséricordieux des miséricordieux. \n\n34- Seigneur, éloigne de nous le châtiment de l'Enfer, car son châtiment est toujours présent ; c'est certes une demeure et un lieu de repos infernaux. \n\n35- Seigneur, accorde-nous, par nos épouses et notre descendance, la joie de vivre et fais de nous des guides pour les vertueux. \n\n36- Seigneur, accorde-moi la sagesse, réunis-moi aux vertueux et fais de moi une figure de vérité parmi les générations futures.\n\nEt fais de moi l'héritier du Jardin de la Délices et ne me couvre pas de honte le Jour de la Résurrection, Jour où ni les biens ni les enfants ne seront d'aucune utilité, sauf pour celui qui se présente à Dieu avec un cœur pur. \n\n37- Seigneur, préserve-moi et ma famille de leurs actes. \n\n38- Seigneur, fais-moi apprécier Ta grâce dont Tu m'as comblé, ainsi que mes parents, et permets-moi d'accomplir le bien que Tu agrées. Et par Ta miséricorde, admets-moi parmi Tes serviteurs vertueux. \n\n39- Seigneur, j'ai certes commis une injustice envers moi-même, pardonne-moi. Seigneur, accorde-moi la victoire sur les corrompus. \n\n40- Seigneur, Tu embrasses toute chose de Ta miséricorde et de Ta science, pardonne donc à ceux qui se sont repentis et ont suivi Ton chemin, et préserve-les du châtiment de l'Enfer. \n\n41- Seigneur, et admets-les au Jardin d'Éden. Et ceux de leurs pères, leurs épouses et leurs enfants qui ont été pieux, Tu es Puissant, Sage. Préserve-les du mal. Et celui que Tu préserveras du mal ce Jour-là, Tu lui auras certes accordé Ta miséricorde. Voilà le succès suprême. \n\n42- Seigneur ! Éloigne de nous le châtiment ; nous sommes croyants. \n\n43- Seigneur ! Permets-moi d'être reconnaissant pour le bienfait que Tu m'as accordé, ainsi qu'à mes parents, et d'accomplir le bien que Tu agrées. Fais de ma descendance une famille vertueuse. Je me repens auprès de Toi et je suis du nombre des croyants. \n\n44- Seigneur ! Pardonne-nous, ainsi qu'à nos frères qui nous ont précédés dans la foi, et ne mets pas dans nos cœurs de ressentiment envers ceux qui ont cru. \n\n45- Seigneur ! Tu es certes Bienveillant, le Très Miséricordieux. Seigneur, c'est en Toi que nous avons placé notre confiance, c'est vers Toi que nous nous sommes tournés, repentants, et c'est vers Toi que se fera notre retour. Seigneur, ne fais pas de nous une épreuve pour les mécréants et pardonne-nous. Tu es, en vérité, Puissant, Sage. \n\n46- Seigneur, parachève pour nous notre lumière et pardonne-nous. Tu es, en vérité, Omnipotent. Seigneur, construis-moi une demeure au Paradis et préserve-moi des injustes. \n\n47- Seigneur, ne laisse sur terre aucun mécréant. Si Tu les laisses, ils égareront Tes serviteurs et n'engendreront que des enfants pervers et ingrats. \n\n48- Seigneur, pardonne-moi, ainsi qu'à mes parents, à quiconque entre dans ma maison en croyant, et à tous les croyants et croyantes. Et n'accroît pas le nombre des injustes, si ce n'est pour les détruire. \n\nDieu Tout-Puissant a dit vrai.\n\n Grâce à vous, vous serez, si Dieu le veut, émerveillés le Jour de la Résurrection par une montagne de bonnes actions… et dans ce monde, par une avalanche de vœux exaucés… si Dieu le veut."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": "Envoyé par H.Z le 5/02/2026",
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "programmes_autres",
+    "share": true
+  },
+  {
+    "id": "YFrJG2LwVDdR6lwUdphH",
+    "title": "Ramadan : En voyant la nouvelle lune",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Allah est le Plus Grand ! Ô Seigneur ! Apporte-nous avec cette nouvelle lune la sécurité et la foi, le salut et l'Islam ainsi qu el a réussite dans tout ce que Tu aimes et que Tu agrées. Notre Seigneur et ton Seigneur est Allah."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "YFvhbHDqGlvN3qMBgFSg",
+    "title": "Après avoir fermé les yeux du mort",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Ô Seigneur ! Pardonne à untel [le nommer], élève son rang parmi les bien-guidés, procure-lui un successeur dans sa descendance, pardonne-nous et pardonne-lui, ô Seigneur et Maitre des mondes ! Elargis-lui sa tombe et remplis-la de lumière."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "YHqTxIGqsF9Ut6d2bKGR",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 11,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ حَبِّبْ اِلَيَّ فيهِ الاِْحْسانَ، وَكَرِّهْ اِلَيَّ فيهِ الْفُسُوقَ وَالْعِصْيانَ، وَحَرِّمْ عَلَيَّ فيهِ السَّخَطَ وَالنّيرانَ بِعَوْنِكَ يا غِياثَ الْمُسْتَغيثينَ.",
+      "fr": "O Allah, fais-moi aimer, en ce mois, les bonnes actions, fais-moi détester, en ce mois, la transgression et la désobéissance. Epargne-moi, en ce mois, Ton courroux et les Feux, par Ton pouvoir, o Secours de ceux qui crient au secours."
+    },
+    "transliteration": {
+      "fr": "Allâhumma habbib ilayya fîhi-l-ihsâna, wa karrih ilayya fîhi-l-fusûqa wa-l-'içiyâna, wa harrim 'alayya fîhi-l-sakhta wa-n-nîrana, bi-'awnika, yâ Ghiyâth-al-mustaghîthîna"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 11",
+    "active": true
+  },
+  {
+    "id": "YWu5276sG4pumPZrRCqS",
+    "context": "going_to_mosque",
+    "order": 2,
+    "text": {
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَعَمَلًا مُتَقَبَّلًا وَقَلْبًا خَاشِعًا.",
+      "fr": "Ô Allah, je Te demande une science utile, une œuvre acceptée et un cœur humble."
+    },
+    "transliteration": {
+      "fr": "Allahumma innî as’aluka ‘ilman nâfi‘an, wa ‘amalan mutaqabbalan, wa qalban khâshi‘an."
+    },
+    "reference": "Formule pieuse inspirée des invocations prophétiques",
+    "active": true
+  },
+  {
+    "id": "Yyu24eudR7x13apZtJcw",
+    "title": "Du‘â’ pour s’acquitter des dettes",
+    "context": "programmes_autres",
+    "order": 1,
+    "text": {
+      "ar": "اَللّهُمَّ ارْدُدْ اِلى جَميعِ خَلْقِكَ مَظالِمَهُمُ الَّتي قِبَلي صَغيرَها وَ كَبيرَها في يُسْر مِنْكَ وَ عافِيَة وَ مالَمْ تَبْلُغْهُ قُوَّتي وَ لَمْ تَسَعْهُ ذاتُ يَدي وَ لَمْ يَقْوَ عَلَيْهِ بَدَني وَ يَقيني وَ نَفْسي فَاَدِّهِ عَنّي مِنْ جَزيلِ ما عِنْدَكَ مِنْ فَضْلِكَ ثُمَّ لاتُخَلِّفْ عَلَي مِنْهُ شَيْئاً تَقْضيهِ مِنْ حَسَناتي يا اَرْحَمَ الرّاحمِينَ اَشْهَدُ اَنْ لا اِلهَ اِلاَّ اللهُ وَحْدَهُ لا شَريكَ لَهُ وَ اَشْهَدُ اَنَّ مُحَمَّداً عَبْدُهُ وَ رَسُولُهُ وَ اَنَّ الدّينَ كَما شَرَعَ وَ اَنَّ الاِْسْلامَ كَما وَصَفَ وَ اَنَّ الْكِتابَ كَما اَنْزَلَ وَ اَنَّ الْقَوْلَ كَما حَدَّثَ وَ اَنَّ اللهَ هُوَ الْحَقُّ الْمُبينُ ذَكَرَ اللهُ مُحَمَّداً وَ اَهْلَ بَيْتِهِ بِخَيْر وَ حَيّا مُحَمَّداً وَ اَهْلَ بَيْتِهِ بِالسَّلامِ.",
+      "fr": "O Allah ! Fais que les droits (dettes), majeurs ou mineurs, que tous Tes serviteurs ont sur moi soient acquittés, par Ta Grâce, sans difficulté et en toute sécurité. Et si la portée de ma force, la largesse de ma main, la capacité de mon corps, de ma certitude et de mon âme ne  me permettaient pas d’acquitter une partie de ces droits, acquitte-la alors à ma place (en la prélevant) sur la profusion de Ta Bienveillance, et n’en laisse rien qui puisse être prélevé sur mes actes de bienfaisance, O le Plus Miséricordieux des miséricordieux! J’atteste que Muhammad est le Serviteur et le Messager d’Allah, que la Religion est telle qu’elle a été décrétée, que l’Islam est tel qu’il a été décrit, que le Livre est tel qu’il a été révélé, que la Parole est telle qu’elle a été dite, qu’Allah est la Vérité évidente. Allah a mentionné en bien Muhammad et les Gens de sa Famille, et Il a salué par le Salâm Muhammad et les Gens de sa Famille."
+    },
+    "transliteration": {
+      "fr": "“Allâhumma ardud ilâ jamï‘i khalqika madhâlimahum-ul-latî qibalî çaghîrihâ wa kabîrihâ fî  yusrin minka wa ‘âfiyah, wa mâ lam tabluhg-hu quwwatî wa lam tasa‘hu thâtu yadî wa taqwa ‘alayhi badanî wa yaqînî wa nafsî fa’addihi ‘annî min jazîli mâ ‘indaka min fadhlika, thumma lâ tukhallifu ‘alayya minhu chay’an tuq-dhîhi min hasanâtî, Yâ Arham-ar-râhimîn-a. Ach-hadu anna Muhammadan ‘abduhu wa Rasûluhu, wa inna-d-dîna kamâ chara‘a wa inna-l-Islâma kamâ waçafa wa inna-l-Kitâba kamâ anzala wa anna-l-qawla kamâ hadatha wa inna-llâha Huwa-l-Haqq-ul-Mubîn-u. Thaka-llâhu Muhammadan wa Ahli Baytihi bi-khayrin wa hayyâ Muhammadan wa Ahli Baytihi bi-s-salâmi ”"
+    },
+    "reference": "L’Imam Mûsâ al-Kâdhim (p) recommanda l’invocation pour s’acquitter des dettes",
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "programmes_autres",
+    "share": true
+  },
+  {
+    "id": "Z4moDBrKwygQ7rUTPnsO",
+    "title": "Doua lors de la visite d’un cimetière",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": "السَّلامُ عَلَـيْكُمْ أَهْلَ الدِّيارِ مِنَ المؤْمِنيـنَ وَالْمُسْلِمين، وَإِنّا إِنْ شاءَ اللهُ بِكُـمْ لاحِقـون،نَسْـاَلُ اللهَ لنـا وَلَكُـمْ العـافِيَة",
+      "fr": "Que la paix soit sur vous, ô croyants et musulmans qui occupez ces tombes ! Nous vous rejoindrons certes, si Allah le veut.\n[Qu’Allah fasse miséricorde à ceux d’entre nous qu’Il a rappelés à Lui ainsi qu’à ceux qui les suivront.] Puisse-t-Il nous accorder, ainsi qu’à vous, le salut."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": "Source: Rapporté par Muslim 975 – Ibn Maja 1547.",
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "aNAJxcRW5rvYTFcZ3cip",
+    "title": "Au moment de la rupture du jeûne",
+    "context": "Quelques programmes",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ لَكَ صُمْتُ، وَعَلى رِزْقِكَ اَفْطَرْتُ، وَعَلَيْكَ تَوَكَّلْتُ",
+      "fr": "O mon Dieu! C’est pour Toi que j’ai accompli le jeûne, c’est avec le moyen de subsistance que Tu m’as accordé que j’ai rompu le jeûne, et c’est sur Toi que je compte."
+    },
+    "transliteration": {
+      "fr": "Allâhumma laka çumtu wa ‘alâ Rizqika aftartu wa ‘alayka tawakkaltu"
+    },
+    "reference": null,
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "Quelques programmes",
+    "share": true
+  },
+  {
+    "id": "after_prayer_1",
+    "context": "after_prayer",
+    "order": 1,
+    "active": true,
+    "text": {
+      "ar": "أَسْتَغْفِرُ اللهَ (ثَلاثًا). اللَّهُمَّ أَنْتَ السَّلاَمُ، وَمِنْكَ السَّلاَمُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالإِكْرَامِ.",
+      "fr": "Je demande pardon à Allah (trois fois). Ô Allah ! Tu es la Paix et la paix vient de Toi. Béni sois-Tu, ô Digne de glorification et de munificence."
+    },
+    "transliteration": {
+      "fr": "Astaghfiru l‑lâha (3 fois). Allâhumma anta s‑salâmu wa minka s‑salâmu, tabârakta yâ dhâ l‑jalâli wa l‑ikrâm."
+    },
+    "reference": "Invocation à dire après la prière (1)",
+    "source_book": "Invocations après la prière"
+  },
+  {
+    "id": "after_prayer_2",
+    "context": "after_prayer",
+    "order": 2,
+    "active": true,
+    "text": {
+      "ar": "لا إِلَهَ إِلَّا اللهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. اللَّهُمَّ لا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ.",
+      "fr": "Il n’y a d’autre divinité qu’Allah, Unique, sans associé. A Lui la royauté, à Lui la louange et Il est capable de toute chose. Ô Allah ! Nul ne peut retenir ce que Tu as donné et nul ne peut donner ce que Tu as retenu. Le fortuné ne trouve dans sa fortune aucune protection efficace contre Toi."
+    },
+    "transliteration": {
+      "fr": "Lâ ilâha illâ l‑lâhu, waḥdahu lâ sharîka lahu, lahu l‑mulku wa lahu l‑ḥamdu wa huwa ʿalâ kulli shay’in qadîr. Allâhumma lâ mâniʿa limâ aʿtayta wa lâ muʿṭiya limâ manaʿta wa lâ yanfaʿu dhâ l‑jaddi minka l‑jaddu."
+    },
+    "reference": "Invocation à dire après la prière (2)",
+    "source_book": "Invocations après la prière"
+  },
+  {
+    "id": "after_prayer_3",
+    "context": "after_prayer",
+    "order": 3,
+    "active": true,
+    "text": {
+      "ar": "لا إِلَهَ إِلَّا اللهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ. لَا إِلَهَ إِلَّا اللَّهُ، وَلَا نَعْبُدُ إِلَّا إِيَّاهُ، لَهُ النِّعْمَةُ وَلَهُ الْفَضْلُ وَلَهُ الثَّنَاءُ الْحَسَنُ. لَا إِلَهَ إِلَّا اللَّهُ مُخْلِصِينَ لَهُ الدِّينَ وَلَوْ كَرِهَ الْكَافِرُونَ.",
+      "fr": "Il n’y a d’autre divinité qu’Allah Unique, sans associé. A Lui la royauté, à Lui la louange et Il est capable de toute chose. Il n’y a de puissance ni de force qu’en Allah. Nulle divinité sauf Allah et nous n’adorons que Lui, la grâce et la générosité sont à Lui. C’est à Lui que vont les belles formules de louange. Nulle divinité sauf Allah. Nous Lui vouons un culte exclusif en dépit de la haine des incrédules."
+    },
+    "transliteration": {
+      "fr": "Lâ ilâha illâ l‑lâhu, waḥdahu lâ sharîka lahu, lahu l‑mulku wa lahu l‑ḥamdu wa huwa ʿalâ kulli shay’in qadîrun. Lâ ḥawla wa lâ quwwata illâ bi‑l‑lâhi. Lâ ilâha illâ l‑lâhu, wa lâ naʿbudu illâ iyyâhu, lahu n‑niʿmatu wa lahu‑l‑faḍlu wa lahu th‑thanâ’u‑l‑ḥasan. Lâ ilâha illâ l‑lâhu, mukhliṣîna lahu d‑dîna wa law kariha‑l‑kâfirûn."
+    },
+    "reference": "Invocation à dire après la prière (3)",
+    "source_book": "Invocations après la prière"
+  },
+  {
+    "id": "after_prayer_4",
+    "context": "after_prayer",
+    "order": 4,
+    "active": true,
+    "text": {
+      "ar": "سُبْحَانَ اللهِ، وَالْحَمْدُ لِلَّهِ، وَاللهُ أَكْبَرُ (ثلاثًا وثلاثين). لا إِلَهَ إِلَّا اللهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+      "fr": "Gloire à Allah, la louange est à Allah et Allah est le Plus Grand (trente-trois fois). Il n’y a d’autre divinité qu’Allah l’Unique, sans associé. A Lui la royauté, à Lui la louange et Il est capable de toute chose."
+    },
+    "transliteration": {
+      "fr": "Subḥâna l‑lâhi, wa l‑ḥamdu li‑l‑lâhi, wa l‑lâhu akbar (33 fois). Lâ ilâha illâ l‑lâhu, waḥdahu lâ sharîka lahu, lahu l‑mulku wa lahu l‑ḥamdu wa huwa ʿalâ kulli shay’in qadîr."
+    },
+    "reference": "Invocation à dire après la prière (4)",
+    "source_book": "Invocations après la prière"
+  },
+  {
+    "id": "after_prayer_5",
+    "context": "after_prayer",
+    "order": 5,
+    "active": true,
+    "text": {
+      "ar": "سورة الإخلاص، وسورة الفلق، وسورة الناس تُقرأ ثلاث مرات بعد كل صلاة.",
+      "fr": "Réciter Sourate Al-Ikhlâs, Al-Falaq et An-Nâss, trois fois chacune, après chaque prière obligatoire."
+    },
+    "transliteration": {
+      "fr": "Qul huwa l‑lâhu aḥad, Qul aʿûdhu bi‑rabbi l‑falaq, Qul aʿûdhu bi‑rabbi n‑nâs (3 fois chacune)."
+    },
+    "reference": "Invocation à dire après la prière (5)",
+    "source_book": "Invocations après la prière"
+  },
+  {
+    "id": "after_prayer_6",
+    "context": "after_prayer",
+    "order": 6,
+    "active": true,
+    "text": {
+      "ar": "اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ... (آية الكرسي).",
+      "fr": "Le Verset du Trône (Âyat al-Kursî) à réciter après chaque prière : « Allah ! Nulle divinité autre que Lui, le Vivant qui veille éternellement à la bonne marche de toute chose… »."
+    },
+    "transliteration": {
+      "fr": "Allâhu lâ ilâha illâ huwa l‑ḥayyu l‑qayyûm… (Âyat al‑Kursî complète)."
+    },
+    "reference": "Invocation à dire après la prière (6)",
+    "source_book": "Invocations après la prière"
+  },
+  {
+    "id": "after_prayer_7",
+    "context": "after_prayer",
+    "order": 7,
+    "active": true,
+    "text": {
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا.",
+      "fr": "Ô Allah ! Je Te demande un savoir utile, une bonne subsistance et des œuvres agréées."
+    },
+    "transliteration": {
+      "fr": "Allâhumma innî as’aluka ʿilman nâfiʿan, wa rizqan ṭayyiban, wa ʿamalan mutaqabbalan."
+    },
+    "reference": "Invocation après la prière du Fajr (7)",
+    "source_book": "Invocations après la prière"
+  },
+  {
+    "id": "bHF6sdx11g5R4GGuKrUn",
+    "context": "before_eating",
+    "order": 1,
+    "text": {
+      "ar": "بِسْمِ اللهِ",
+      "fr": "Au nom d’Allah."
+    },
+    "transliteration": {
+      "fr": "Bismillâh."
+    },
+    "reference": "Hadith – invocation avant de manger",
+    "active": true
+  },
+  {
+    "id": "before_sleep_1",
+    "context": "before_sleep",
+    "order": 1,
+    "active": true,
+    "text": {
+      "ar": "قِرَاءَةُ آيَةِ الكُرْسِيِّ: {اللهُ لاَ إِلَهَ إِلاَّ هُوَ الحَيُّ القَيُّومُ لاَ تَأْخُذُهُ سِنَةٌ وَ لاَ نَوْمٌ لَهُ مَا فِي السَّمَاوَاتِ وَ مَا فِي الأَرْضِ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلاَّ بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَ مَا خَلْفَهُمْ وَ لاَ يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلاَّ بِمَا شَاءَ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَ الأَرْضَ وَ لاَ يَئُودُهُ حِفْظُهُمَا وَ هُوَ العَلَيُّ العَظِيمُ}. سُورَةُ البَقَرَةِ آيَةٌ ٢٥٥",
+      "fr": "Réciter Âyatu-l-Kursî : « Allah ! Point de divinité à part Lui, le Vivant, Celui qui n’a besoin de rien et dont toute chose dépend… » (Sourate Al-Baqarah, verset 255)."
+    },
+    "transliteration": {
+      "fr": "Qirâ’atu Âyat al-Kursî (Coran 2:255)."
+    },
+    "reference": "Invocation avant de dormir (1)",
+    "source_book": "Invocations avant de dormir"
+  },
+  {
+    "id": "before_sleep_10",
+    "context": "before_sleep",
+    "order": 10,
+    "active": true,
+    "text": {
+      "ar": "لاَ إِلَهَ إِلاَّ اللهُ وَحْدَهُ لاَشَرِيكَ لَهُ، لَهُ المُلْكُ وَ لَهُ الحَمْدُ، وَ هُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، وَ لاَ حَوْلَ وَ لاَ قُوَّةَ إِلاَّ بِاللهِ. سُبْحَانَ اللهِ، وَ الحَمْدُ للهِ، وَ لاَ إِلَهَ إِلاَّ اللهُ، وَ اللهُ أَكْبَرُ",
+      "fr": "« Il n’y a aucune divinité en dehors d’Allah, Seul sans associé. À Lui la royauté et la louange, et Il est capable de toute chose. Il n’y a de force ni de puissance qu’en Allah. Gloire à Allah, louange à Allah, il n’y a aucune divinité en dehors d’Allah et Allah est le Plus Grand. »"
+    },
+    "transliteration": {
+      "fr": "Lâ ilâha illa-llâhu waḥdahu lâ sharîka lah, lahu-l-mulku wa lahu-l-ḥamdu wa huwa ʿalâ kulli shay’in qadîr, wa lâ ḥawla wa lâ quwwata illâ bi-llâh. Subḥâna-llâh, wa-l-ḥamdu li-llâh, wa lâ ilâha illa-llâh, wa-llâhu akbar."
+    },
+    "reference": "Invocation avant de dormir (10)",
+    "source_book": "Invocations avant de dormir"
+  },
+  {
+    "id": "before_sleep_11",
+    "context": "before_sleep",
+    "order": 11,
+    "active": true,
+    "text": {
+      "ar": "الحَمْدُ للهِ الَّذِي كَفَانِي وَ آوَانِي، الحَمْدُ للهِ الَّذِي أَطْعَمَنِي وَ سَقَانِي، الحَمْدُ للهِ الَّذِي مَنَّ عَلَيَّ وَ أَفْضَلَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ بِعِزَّتِكَ أَنْ تُنَجِّيَنِي مِنَ النَّارِ",
+      "fr": "« Louange à Allah, qui a suffi à tous mes besoins et m’a abrité. Louange à Allah, qui m’a nourri et abreuvé. Louange à Allah, qui m’a comblé de Ses bienfaits et m’a honoré. Ô Allah ! Je Te demande, par Ta puissance, de me sauver du feu. »"
+    },
+    "transliteration": {
+      "fr": "Al-ḥamdu li-llâhi-lladhî kafânî wa âwânî, al-ḥamdu li-llâhi-lladhî aṭʿamanî wa saqânî, al-ḥamdu li-llâhi-lladhî manna ʿalayya wa afḍal. Allâhumma innî as’aluka bi-ʿizzatika an tunajjiyanî mina-n-nâr."
+    },
+    "reference": "Invocation avant de dormir (11)",
+    "source_book": "Invocations avant de dormir"
+  },
+  {
+    "id": "before_sleep_12",
+    "context": "before_sleep",
+    "order": 12,
+    "active": true,
+    "text": {
+      "ar": "بِسْمِ اللهِ وَضَعْتُ جَنْبِي، اللَّهُمَّ اغْفِرْ لِي ذَنْبِي، وَ اخْسَأْ شَيْطَانِي، وَ فُكَّ رِهَانِي، وَ ثَقِّلْ مِيزَانِي، وَ اجْعَلْنِي فِي النَّدِيِّ الأَعْلَى",
+      "fr": "« Au nom d’Allah je me couche. Ô Allah ! Pardonne-moi mes péchés, humilie le démon, libère-moi de mes liens, alourdis ma balance et place-moi au royaume élevé. »"
+    },
+    "transliteration": {
+      "fr": "Bi-smi-llâhi waḍaʿtu janbî. Allâhumma-ghfir lî dhanbî, wa akhsa’ shayṭânî, wa fukka rihânî, wa thaqqil mîzânî, wa-jʿalnî fi-n-nadiyyi-l-aʿlâ."
+    },
+    "reference": "Invocation avant de dormir (12)",
+    "source_book": "Invocations avant de dormir"
+  },
+  {
+    "id": "before_sleep_13",
+    "context": "before_sleep",
+    "order": 13,
+    "active": true,
+    "text": {
+      "ar": "قِرَاءَةُ قُلْ هُوَ اللهُ أَحَدٌ، وَ قُلْ أَعُوذُ بِرَبِّ الفَلَقِ، وَ قُلْ أَعُوذُ بِرَبِّ النَّاسِ ثَلاَثَ مَرَّاتٍ مَعَ النَّفْثِ فِي الكَفَّيْنِ وَ مَسْحِ الجَسَدِ",
+      "fr": "Tous les soirs en allant se coucher, joindre ses mains, y crachoter légèrement et y réciter les trois dernières sourates du Coran (Al-Ikhlâs, Al-Falaq et An-Nâs), puis passer les mains sur tout le corps, en commençant par la tête, puis le visage et le devant du corps, et répéter cela trois fois."
+    },
+    "transliteration": {
+      "fr": "Qirâ’atu Qul huwa-llâhu aḥad, wa Qul aʿûdhu bi-Rabbi-l-falaq, wa Qul aʿûdhu bi-Rabbi-n-nâs, trois fois, en soufflant légèrement dans les mains puis en les passant sur le corps."
+    },
+    "reference": "Invocation avant de dormir (13)",
+    "source_book": "Invocations avant de dormir"
+  },
+  {
+    "id": "before_sleep_2",
+    "context": "before_sleep",
+    "order": 2,
+    "active": true,
+    "text": {
+      "ar": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَ أَحْيَا",
+      "fr": "« C’est en Ton nom, Ô Allah, que je meurs et que je vis. »"
+    },
+    "transliteration": {
+      "fr": "Bi-smika-llâhumma amûtu wa aḥyâ."
+    },
+    "reference": "Invocation avant de dormir (2)",
+    "source_book": "Invocations avant de dormir"
+  },
+  {
+    "id": "before_sleep_3",
+    "context": "before_sleep",
+    "order": 3,
+    "active": true,
+    "text": {
+      "ar": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي، وَ بِكَ أَرْفَعُهُ، فَإِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَ إِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+      "fr": "« C’est en Ton nom, Seigneur, que je me couche, et en Ton nom que je me lève. Si Tu retiens mon âme, alors fais-lui miséricorde ; et si Tu la renvoies, protège-la comme Tu protèges Tes pieux serviteurs. »"
+    },
+    "transliteration": {
+      "fr": "Bi-smika Rabbî waḍaʿtu janbî wa bika arfaʿuh. Fa-in amsakta nafsî fa-rḥamhâ, wa in arsaltahâ fa-ḥfaẓhâ bimâ taḥfaẓu bihî ʿibâdaka-s-sâliḥîn."
+    },
+    "reference": "Invocation avant de dormir (3)",
+    "source_book": "Invocations avant de dormir"
+  },
+  {
+    "id": "before_sleep_4",
+    "context": "before_sleep",
+    "order": 4,
+    "active": true,
+    "text": {
+      "ar": "اللَّهُمَّ عَالِمَ الغَيْبِ وَ الشَّهَادَةِ فَاطِرَ السَّمَاوَاتِ وَ الأَرْضِ رَبَّ كُلِّ شَيْءٍ وَ مَلِيكَهُ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَ مِنْ شَرِّ الشَّيْطَانِ وَ شِرْكِهِ، وَ أَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ",
+      "fr": "« Ô Allah ! Connaisseur de l’invisible et de l’apparent, Créateur des cieux et de la Terre, Seigneur et Possesseur de toute chose, j’atteste qu’il n’y a aucune divinité en dehors de Toi. Je cherche refuge auprès de Toi contre le mal de mon âme, contre le mal de Satan et de son polythéisme, et contre le fait de me faire du mal à moi-même ou d’en faire à un musulman. »"
+    },
+    "transliteration": {
+      "fr": "Allâhumma ʿÂlima-l-ghaybi wa-sh-shahâdah, Fâṭira-s-samâwâti wa-l-arḍ, Rabba kulli shay’in wa Malîkah. Ash-hadu an lâ ilâha illâ ant. Aʿûdhu bika min sharri nafsî, wa min sharri-sh-shayṭâni wa shirkih, wa an aqtarifa ʿalâ nafsî sû’an aw ajurrahu ilâ muslim."
+    },
+    "reference": "Invocation avant de dormir (4)",
+    "source_book": "Invocations avant de dormir"
+  },
+  {
+    "id": "before_sleep_5",
+    "context": "before_sleep",
+    "order": 5,
+    "active": true,
+    "text": {
+      "ar": "اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ",
+      "fr": "« Ô Allah ! Épargne-moi Ton châtiment le jour où Tu ressusciteras Tes serviteurs. »"
+    },
+    "transliteration": {
+      "fr": "Allâhumma qinî ʿadhâbaka yawma tabʿathu ʿibâdak."
+    },
+    "reference": "Invocation avant de dormir (5)",
+    "source_book": "Invocations avant de dormir"
+  },
+  {
+    "id": "before_sleep_6",
+    "context": "before_sleep",
+    "order": 6,
+    "active": true,
+    "text": {
+      "ar": "الحَمْدُ للهِ الَّذِي أَطْعَمَنَا وَ سَقَانَا، وَ كَفَانَا، وَ آوَانَا، فَكَمْ مِمَّنْ لاَ كَافِيَ لَهُ وَ لاَ مُؤْوِيَ",
+      "fr": "« Louange à Allah qui nous a nourris, abreuvés, a suffi à tous nos besoins et nous a abrités ; alors que nombreux sont ceux qui n’ont personne pour les suffire et les abriter. »"
+    },
+    "transliteration": {
+      "fr": "Al-ḥamdu li-llâhi-lladhî aṭʿamanâ wa saqânâ, wa kafânâ wa âwânâ, fa-kam mimman lâ kâfiya lahu wa lâ muwî."
+    },
+    "reference": "Invocation avant de dormir (6)",
+    "source_book": "Invocations avant de dormir"
+  },
+  {
+    "id": "before_sleep_7",
+    "context": "before_sleep",
+    "order": 7,
+    "active": true,
+    "text": {
+      "ar": "اللَّهُمَّ أَنْتَ خَلَقْتَ نَفْسِي وَ أَنْتَ تَوَفَّاهَا لَكَ مَمَاتُهَا وَ مَحْيَاهَا، إِنْ أَحْيَيْتَهَا فاحْفَظْهَا ، وَ إِنْ أَمَتَّهَا فَاغْفِرْ لَهَا. اللَّهُمَّ إِنَّي أَسْأَلُكَ العَافِيَةَ",
+      "fr": "« Ô Allah ! C’est Toi qui as créé mon âme et c’est Toi qui la reprend, à Toi appartiennent sa mort et sa vie. Si Tu la laisses vivre, protège-la ; et si Tu la fais mourir, pardonne-lui. Ô Allah ! Je Te demande de m’accorder la bonne santé. »"
+    },
+    "transliteration": {
+      "fr": "Allâhumma anta khalaqta nafsî wa anta tawaffâhâ. Laka mamâtuhâ wa maḥyâhâ. In aḥyaytahâ fa-ḥfaẓhâ, wa in amattahâ fa-ghfir lahâ. Allâhumma innî as’aluka-l-ʿâfiyah."
+    },
+    "reference": "Invocation avant de dormir (7)",
+    "source_book": "Invocations avant de dormir"
+  },
+  {
+    "id": "before_sleep_8",
+    "context": "before_sleep",
+    "order": 8,
+    "active": true,
+    "text": {
+      "ar": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ وَ رَبَّ الأَرَضِينَ، وَ رَبَّنَا وَ رَبَّ كُلِّ شَيْءٍ، فَالِقَ الحَبِّ وَ النَّوَى، وَ مُنْزِلَ التَّوْرَاةِ وَ الإِنْجِيلِ و القُرْآنِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ ذِي شَرٍّ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَ أَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَ البَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنِّي الدَّيْنَ وَ أَغْنِنِي مِنَ الفَقْرِ",
+      "fr": "« Ô Allah ! Seigneur des cieux et Seigneur des terres, notre Seigneur et le Seigneur de toute chose, Toi qui fends la graine et le noyau, qui as fait descendre la Torah, l’Évangile et le Coran, je cherche refuge auprès de Toi contre le mal de toute créature mauvaise dont Tu tiens le contrôle. Tu es le Premier, rien ne Te précède ; Tu es le Dernier, rien ne Te succède ; Tu es l’Apparent, rien n’est au-dessus de Toi ; Tu es le Caché, rien n’est au-dessous de Toi. Acquitte ma dette et mets-moi à l’abri de la pauvreté. »"
+    },
+    "transliteration": {
+      "fr": "Allâhumma Rabba-s-samâwâti wa Rabba-l-aradîn, Rabbanâ wa Rabba kulli shay’, Fâliqa-l-ḥabbi wa-n-nawâ, wa Munzila-t-tawrâti wa-l-injîli wa-l-qur’ân. Aʿûdhu bika min sharri kulli dhî sharrin anta âkhidhun bi-nâṣiyatih. Anta-l-awwalu fa-laysa qablaka shay’, wa anta-l-âkhiru fa-laysa baʿdaka shay’, wa-dh-dhâhiru fa-laysa fawqaka shay’, wa-l-bâṭinu fa-laysa dûnaka shay’. Iqḍi ʿannî d-dayna wa aghninî min al-faqr."
+    },
+    "reference": "Invocation avant de dormir (8)",
+    "source_book": "Invocations avant de dormir"
+  },
+  {
+    "id": "before_sleep_9",
+    "context": "before_sleep",
+    "order": 9,
+    "active": true,
+    "text": {
+      "ar": "اللَّهُمَّ أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَ وَجَّهْتُ وَجْهِي إِلَيْكَ، وَ فَوَّضْتُ أَمْرِي إِلَيْكَ، وَ أَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَ رَهْبَةً إِلَيْكَ، لاَ مَلْجَأَ وَ لاَ مَنْجَا مِنْكَ إِلاَّ إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ وَ بِنَبِيِّكَ الَّذِي أَرْسَلْتَ",
+      "fr": "« Ô Allah ! Je me suis soumis à Toi, j’ai tourné mon visage vers Toi, je T’ai confié toutes mes affaires et je me suis réfugié auprès de Toi, par désir et par crainte de Toi. Il n’existe aucun refuge ni salut contre Toi si ce n’est auprès de Toi. J’ai cru en Ton Livre que Tu as descendu et en Ton Prophète que Tu as envoyé. »"
+    },
+    "transliteration": {
+      "fr": "Allâhumma aslamtu nafsî ilayk, wa wajjaḥtu wajhî ilayk, wa fawwaḍtu amrî ilayk, wa alja’tu ẓahrî ilayk, raghbatan wa rahbatan ilayk. Lâ malja’a wa lâ manjâ minka illâ ilayk. Âmantu bi-kitâbika-lladhî anzalt, wa bi-nabiyyika-lladhî arsalt."
+    },
+    "reference": "Invocation avant de dormir (9)",
+    "source_book": "Invocations avant de dormir"
+  },
+  {
+    "id": "bgEQox5cOofeUC3XlYcB",
+    "context": "entering_mosque",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ.",
+      "fr": "Ô Allah, ouvre pour moi les portes de Ta miséricorde."
+    },
+    "transliteration": {
+      "fr": "Allahumma iftaḥ lî abwâba raḥmatik."
+    },
+    "reference": "Sahih Muslim 713 – invocation en entrant dans la mosquée",
+    "active": true
+  },
+  {
+    "id": "c4qHChPYHPn9795Or8Wh",
+    "title": "Du‘â’ pour le rizq",
+    "context": "programmes_autres",
+    "order": 1,
+    "text": {
+      "ar": "يا خَيْرَ الْمَسْئُولينَ وَ يا خَيْرَ الْمُعْطينَ اُرْزُقْني وَارْزُقْ عِيالي مِنْ فَضْلِكَ فَاِنَّكَ ذُوالْفَضْلِ الْعَظيمِ",
+      "fr": "O le Meilleur des sollicités et le Meilleur des donateurs ! Accorde-moi, ainsi qu’à ma famille, par Ta Grâce, les moyens de subsistance ! Tu es, certes, le Maître de la Grâce abondante"
+    },
+    "transliteration": {
+      "fr": "“Yâ Khayr-al-Mas’ûlîn-a wa Yâ Khayr-al-Mu‘tîn-a, irzuqnî wa-rzuq ‘iyâlî min Fadhlik-a, fa-Innaka thu-l-Fadhl-il-‘Adhîm-i”"
+    },
+    "reference": "Selon l’Imam al-Bâqir (p) pour demander à Allah d’assurer ou d’augmenter vos moyens de subsistance, récitez le du‘â’ en vous prosternant.",
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "programmes_autres",
+    "share": true
+  },
+  {
+    "id": "cLIyp0HfrneMu3UImJMK",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 13,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ طَهِّرْني فيهِ مِنَ الدَّنَسِ وَالاَْقْذارِ، وَصَبِّرْني فيهِ عَلى كائِناتِ الأَقْدارِ، وَوَفِّقْني فيهِ لِلتُّقى وَصُحْبَةِ الاَْبْرارِ، بِعَوْنِكَ يا قُرَّةَ عَيْنِ الْمَساكينَ.",
+      "fr": "O Allah, lave-moi, en ce mois, de toutes impuretés et de toutes pratiques impures; donne-moi la force, en ce mois, de supporter toutes les manifestations des destins; guide-moi, en ce mois, vers la piété et la compagnie des vérédiques, par Ton Soutient. O objet de plaisir des indigents."
+    },
+    "transliteration": {
+      "fr": "Allâhumma tahhirnî fîhi min-ad-danasi wa-l-aqthâri, wa çabbirnî fîhi 'alâ kâ'inât-il-aqdâri, wa waffiqnî fîhi li-t-tuqâ wa çuhbat-il-abrâri, bi-'awnika yâ qurrata ayn-il-masâkîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 13",
+    "active": true
+  },
+  {
+    "id": "cOSS2VguV96hRGks6EY6",
+    "context": "going_to_mosque",
+    "order": 2,
+    "text": {
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَعَمَلًا مُتَقَبَّلًا وَقَلْبًا خَاشِعًا.",
+      "fr": "Ô Allah, je Te demande une science utile, une œuvre acceptée et un cœur humble."
+    },
+    "transliteration": {
+      "fr": "Allahumma innî as’aluka ‘ilman nâfi‘an, wa ‘amalan mutaqabbalan, wa qalban khâshi‘an."
+    },
+    "reference": "Formule pieuse inspirée des invocations prophétiques",
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses"
+  },
+  {
+    "id": "eiSKQ9iwrtlcfld1irIj",
+    "title": "Douaa pour faciliter",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "“Ô Allâh, rien n’est facile, sauf ce que Tu as rendu facile, et Tu es Celui qui, selon Ton vouloir, rend facile le chagrin”"
+    },
+    "transliteration": {
+      "fr": "Allâhoumma La Sahla illa ma ja’altahu sahlan wa anta taj’all al hazan idha chitta sahlan"
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "epFeCf0NnMXfe9QViAkh",
+    "context": "ramadan_common",
+    "school": "shia",
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ لَكَ صُمْتُ، وَعَلى رِزْقِكَ اَفْطَرْتُ، وَعَلَيْكَ تَوَكَّلْتُ",
+      "fr": "O mon Dieu ! C'est pour Toi que j'ai accompli le jeûne, c'est avec le moyen de subsistance que Tu m'as accordé que j'ai rompu le jeûne, et c'est sur Toi que je compte."
+    },
+    "transliteration": {
+      "fr": "Allâhumma laka çumtu wa 'alâ Rizqika aftartu wa 'alayka tawakkaltu"
+    },
+    "reference": "Petit du'â' à réciter chaque jour lors de la rupture du jeûne",
+    "active": true
+  },
+  {
+    "id": "ezgpzUhjx2cUlSsNCf0z",
+    "context": "going_to_mosque",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَفِي سَمْعِي نُورًا، وَفِي بَصَرِي نُورًا، وَمِنْ فَوْقِي نُورًا، وَمِنْ تَحْتِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ شِمَالِي نُورًا، وَمِنْ أَمَامِي نُورًا، وَمِنْ خَلْفِي نُورًا، وَاجْعَلْ لِي نُورًا.",
+      "fr": "Ô Allah, mets une lumière dans mon cœur, sur ma langue, dans mon ouïe, dans ma vue, au‑dessus de moi, au‑dessous de moi, à ma droite, à ma gauche, devant moi et derrière moi, et fais de moi une lumière."
+    },
+    "transliteration": {
+      "fr": "Allahumma-j‘al fî qalbî nûran, wa fî lisânî nûran, wa fî sam‘î nûran, wa fî basarî nûran, wa min fawqî nûran, wa min taḥtî nûran, wa ‘an yamînî nûran, wa ‘an shimâlî nûran, wa min amâmî nûran, wa min khalfî nûran, waj‘al lî nûran."
+    },
+    "reference": "Hadith authentique – invocation en allant à la mosquée",
+    "active": true
+  },
+  {
+    "id": "f1HYRKqaIo8UBZ8EYuu1",
+    "context": "going_to_mosque",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَفِي سَمْعِي نُورًا، وَفِي بَصَرِي نُورًا، وَمِنْ فَوْقِي نُورًا، وَمِنْ تَحْتِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ شِمَالِي نُورًا، وَمِنْ أَمَامِي نُورًا، وَمِنْ خَلْفِي نُورًا، وَاجْعَلْ لِي نُورًا.",
+      "fr": "Ô Allah, mets une lumière dans mon cœur, sur ma langue, dans mon ouïe, dans ma vue, au‑dessus de moi, au‑dessous de moi, à ma droite, à ma gauche, devant moi et derrière moi, et fais de moi une lumière."
+    },
+    "transliteration": {
+      "fr": "Allahumma-j‘al fî qalbî nûran, wa fî lisânî nûran, wa fî sam‘î nûran, wa fî basarî nûran, wa min fawqî nûran, wa min taḥtî nûran, wa ‘an yamînî nûran, wa ‘an shimâlî nûran, wa min amâmî nûran, wa min khalfî nûran, waj‘al lî nûran."
+    },
+    "reference": "Hadith – invocation en allant à la mosquée",
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "ramadan"
+  },
+  {
+    "id": "fH5WmnSaqLK6UqzYOGqL",
+    "title": "Douaa massa",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Ô Seigneur ! C’est par Toi que nous nous retrouvons au soir et c’est par Toi que nous nous retrouvons au matin. C’est par Toi que nous vivons et c’est par Toi que nous mourons et c’est vers Toi que se fera le retour"
+    },
+    "transliteration": {
+      "fr": "Allahumma bika amsayna wa a bika asbaHna, wa bika naHya wa bika namutu, wa ilayka l-maseer"
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "gn3SX6UvSWzvIz07YyJT",
+    "title": "invocation pour demander la pluie",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ أَسْقِنَا غَيْثاً مُغِيثاً مَرِيئاً مَرِيعاً، نَافِعاً، غَيْرَ ضَارٍّ، عَاجِلاً غَيْرَ آجِلٍ",
+      "fr": "Ô Seigneur ! Abreuve-nous d’une pluie abondante, saine et salvatrice, bénéfique et non nuisible, proche et non tardive."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": "Source: Rapporté par Abu Dawud (1169).",
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "hTj7xQBqGKN8wZIh91PN",
+    "title": "Invocation à prononcer pour un mort",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ اغْفِرْ لِي وَلَهُ وَأَعْقِبْنِي مِنْهُ عُقْبَى حَسَنَة",
+      "fr": "Ô Allah! Pardonne moi ainsi qu’à lui et donne moi après lui une bonne chose"
+    },
+    "transliteration": {
+      "fr": "Allahoumma Ghfirli Wa Lahou Wa A’qibni Minhou ‘Ouqba Hasana"
+    },
+    "reference": "Source: Rapporté par Mouslim dans son Sahih n°919.",
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "huve74HvZ95FQyzuk8Pr",
+    "context": "leaving_mosque",
+    "order": 2,
+    "text": {
+      "ar": "بِسْمِ اللهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ.",
+      "fr": "Au nom d’Allah, que la prière et la paix soient sur le Messager d’Allah. Ô Allah, je Te demande Ta faveur."
+    },
+    "transliteration": {
+      "fr": "Bismillâh, waṣ‑ṣalâtu wa‑s‑salâmu ‘alâ Rasûlillâh, Allahumma innî as’aluka min faḍlik."
+    },
+    "reference": "Hadith – étiquette de sortie de la mosquée",
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses"
+  },
+  {
+    "id": "i0ZGD7ouysu3lLu8WYbm",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 20,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ افْتَحْ لي فيهِ اَبْوابَ الْجِنانِ، وَاَغْلِقْ عَنّي فيهِ اَبْوابَ النّيرانِ، وَوَفِّقْني فيهِ لِتِلاوَةِ الْقُرْآنِ، يا مُنْزِلَ السَّكينَةِ في قُلُوبِ الْمُؤْمِنينَ.",
+      "fr": "O Allah, ouvre-moi, en ce mois, les Portes des Paradis, refermes-y devant moi les portes de l'Enfer, et offre-moi l'opportunité d'y réciter le Coran, o Toi Qui suscites la tranquillité dans les cœurs des croyants."
+    },
+    "transliteration": {
+      "fr": "Allâhumma-f-tah lî fîhi abwâb-aj-jinâni, wa aghliq 'annî fîhi abâb-an-nîrâni, wa waffiqnî fîhi li-tilâwat-il-Qur'âni, yâ Munzil-as-sakînati fî qulûb-il-mu'minîn-a."
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 20",
+    "active": true
+  },
+  {
+    "id": "i989xI4OVbfgoKcZIuJb",
+    "title": "Histoire",
+    "context": "programmes_autres",
+    "order": 1,
+    "text": {
+      "ar": "*مقالة رائعة. اقترح قراءتها الى نهايتها.  نفعنا الله واياكم*\n\n*على ماذا تتكبَّر ؟*\n*✍🏻د.محمد راتب النابلسي*\n---------------------------\n\n*من أنت ؟*\n*أنا الطبيب الفلاني*\n*وأنا المهندس الفلاني*\n*وأنا العالم الفلاني*\n*وأنا المحامي فلان*\n*وأنا التاجر فلان*\n*وأنا الصناعي فلان*\n*وأنا الأستاذ فلان*\n*وأنا إبن فلان*\n*وأنا من العائلة الفلانية*\n*وأنا من الجنسية الفلانية* \n*وأنا وأنا وأنا*\n\n*من أنت ؟*\n\n*هل تعلم أن ما من مخلوق في عالَم الأرض خلقه الله إلا ويفوقك عِلماً ؟*\n \n*الحوت الأزرق وزنه مائة وخمسون طنّاً، أنت ما وزنك؟*\n\n*أعلم علماء الأرض، الذي معه أعلى شهادة في الزلازل، لا يمكن أن يتنبَّأ الزلزال قبل وقوعه ولا بثانية*\n*أما الحمار فيتنبَّأ بالزلزال قبل وقوعه بخمس عشرة دقيقة !*\n\n*للكلب حاسة شمّ تفوق شمَّ الإنسان بمليون ضعف !*\n\n*الصقر يرى ثمانية أضعاف ما يراه الإنسان، الصقر وهو في علياء السماء، يرى السمكة تحت الماء، وينقضّ عليها !*\n\n*هناك حيوانات تبلغ سرعتها مائة وخمسة وعشرين كيلو متراً في الساعة !*\n\n*في أعماق المياه تعيش أسماك في خليج مريانة في المحيط الهادي، وهو أعمق مكان في الأرض، 12 ألف متر تحت سطح الماء، وأحدث غواصة في العالم لا تستطيع الوصول اليوم لأكثر من 7000 متر تحت سطح الماء وإلا تتحطم من ضغط الماء، وهذه السمكة تمشي وتسبح في خليج مريانة بكل سهولة !*\n\n*هناك حيوانات إذا فسد أحد أسنانها، نما مكانه سنٌّ جديد، أين هو طبُّ الأسنان؟*\n\n*هناك حيوان لو قطعت يده، لنمَت له يدٌ جديدة، هذا فوق طاقة كل البشر !*\n\n*هناك نوع من الديدان، لو قسمتها قسمين، ينمو برأسها ذنَب، ولذنَبها رأس !*\n\n*يعني ما من صفة مركبة في* *الإنسان *إلا وفي الحيوان ما يزيد عليها*..\n\n*فمن أنت ؟*\n\n*أنت تحت ألطاف الله* \n*أنت في قبضة الله*\n*جسدك وسلامتك بيد الله*\n*زوجتك وأولادك وأهلك ورزقك بيد الله*\n*أنت لا شيء بلا رحمة الله*\n*لو أنَّ نقطة دمٍ كرأس الدبوس، تجمدت في أحد شرايين دماغك، لفقدت كل ذاكرتك وخبراتك ومعلوماتك !*\n\n*على ماذا تتكبَّر ؟..*\n*سال النبي جبرئيل: هل انت تضحك؟❓*\n\n*قال له: نعم.‼️*\n\n*قال له النبي: متى؟*\n\n*قال عندما يخلق الانسان ومن اول مايولد الى ان يموت وهو يبحث عن شيء لم يخلق في الدنيا!‼️*\n\n*تعجب النبي وقال ماهو الشي الذي يبحث عنه الانسان ولم يخلق في الدنيا؟*\n\n*قال جبرائيل: الراحة*.‼️\n\n*ان الله لم يخلق الراحة في الدنيا بل خلقها في الاخرة*‼️\n\n*فالانسان يبحث دائما عن الراحة*‼️\n\n*فالطفل يقول متى اكبر*‼️\n\n*والشاب يقول ليتني اعود طفلا*‼️\n\n*والشیخ يقول ليت الشباب يعود يوما‼️*\n\n*والمتزوجة تقول ليتنی اعود عزباء*‼️\n\n*والعزباء تقول ليتني اتزوج‼️*\n\n*والذي لم ينجب اطفال يقول ليتني عندي طفل واحد‼️*\n\n*والذي انجب اطفال يتضجر ويقول ليتني لم انجب اطفال‼️*\n\n*والذي تزوج امرأة واحدة يريد ان يتزوج الاخرى بحثا عن الراحة‼️* \n\n*وكلا يبحث عن الراحة‼️*\n\n*ولكن لاوجود للراحة في هذه الدنيا‼️*\n\n*قالت مريم: ياليتني مت قبل هذا، ولم تعلم أن في بطنها نبي‼️*\n\n*فلا تيأسوا إنَ طال البلاء👍*\n\n*موسى عليه السلام لما دفن اخاه هارون عليه السلام ذكر مفارقته له وظلمة القبر... فأدركته الشفقة فبكى‼️*\n\n*فأوحى الله تعالى إليه: ياموسى لو اذنت لأهل القبور أن يخبروك بلطفي بهم لاخبروك!‼️*\n\n*ياموسى لم انساهم على ظاهر الارض احياء مرزوقين أفأنساهم في باطن الارض مقبورين!‼️*\n\n*ياموسى اذا مات العبد، لم انظر الى كثرة معاصيه ولكن انظر إلى قلة حيلته‼️*\n\n*بعض الكلام يريحك نفسياً*\n\n*ماأرحمك وماالطفك*\n*ياالله ياالله ياالله*\n\n *قرأتها واستحيت من ربي ألا أرسلها لمن أحب لما فيها من عبرة وثواب*.\n\n*إقرأها فهي قصيرة ولكنها مؤثرة جداً*\n\n*حكمة جميلة*\n*👍 ان الزيتون اذا ضغطت عليه اخرج ارقى الزيوت*\n*👍 وكذلك الفواكه اذا ضغطت عليها اخرجت احلى العصائر*\n*👍 فاذا احسست ان متاعب الدنيا تضغط عليك بهمومها فاعلم ان الله يريد ان يخرج منك احلى ما في قلبك*\n\n*🤲 فقل بسم الله الرحمن الرحيم، قل هو الله احد، الله الصمد، لم يلد ولم يولد، ولم يكن له كفؤا احد.*\n\n *ارسلها في هذه الساعة وسوف ترى كم شخص بسببك يقرأ ثلث القران فلا تحرم نفسك الاجر*",
+      "fr": "Le Prophète (pslf)demanda à l’ange Gabriel :\n« Est-ce que tu ris ? »\nIl répondit :\n« Oui. »\nLe Prophète lui demanda :\n« Quand cela ? »\nGabriel répondit :\n« Je ris lorsque l’être humain est créé, car dès sa naissance jusqu’à sa mort, il cherche quelque chose qui n’a pas été créé dans ce monde. »\nLe Prophète s’étonna et demanda :\n« Quelle est donc cette chose que l’homme cherche et qui n’a pas été créée dans ce monde ? »\nGabriel répondit :\n« Le repos. »\nDieu n’a pas créé le repos dans ce bas-monde, mais Il l’a créé dans l’au-delà.\nAinsi, l’homme est toujours à la recherche du repos.\nL’enfant dit : « Quand vais-je grandir ? »\nLe jeune dit : « Si seulement je pouvais redevenir un enfant. »\nLe vieillard dit : « Si seulement la jeunesse pouvait revenir un jour. »\nLa femme mariée dit : « Si seulement je pouvais redevenir célibataire. »\nLa célibataire dit : « Si seulement je pouvais me marier. »\nCelui qui n’a pas d’enfants dit : « Si seulement j’avais un seul enfant. »\nCelui qui a des enfants se plaint et dit : « Si seulement je n’avais pas eu d’enfants. »\nCelui qui a épousé une seule femme veut en épouser une autre à la recherche du repos.\nTous cherchent le repos,\nmais il n’y a pas de repos dans ce monde.\nMaryam (Marie) a dit :\n« Ah ! Si seulement j’étais morte avant cela »,\nsans savoir qu’elle portait en son sein un Prophète.\nNe désespérez donc pas, même si l’épreuve se prolonge.\nLorsque Moïse (paix sur lui) enterra son frère Aaron (paix sur lui), il se souvint de leur séparation et de l’obscurité de la tombe, et la compassion l’envahit ; il pleura.\nAlors Dieu Très-Haut lui révéla :\n« Ô Moïse, si J’autorisais les habitants des tombes à te parler de Ma douceur envers eux, ils te l’auraient racontée.\nÔ Moïse, Je ne les ai pas oubliés à la surface de la terre alors qu’ils étaient vivants et pourvus ; les oublierais-Je sous terre alors qu’ils sont enterrés ?\nÔ Moïse, lorsque le serviteur meurt, Je ne regarde pas le nombre de ses péchés, mais Je regarde la faiblesse de ses moyens. »"
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": "Envoyé par H.Z Janvier 2026",
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "programmes_autres",
+    "share": true
+  },
+  {
+    "id": "ifqI4vRg9l98Jf4gQcQU",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 10,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ اجْعَلْني فيهِ مِنَ الْمُتَوَكِّلينَ عَلَيْكَ، وَاجْعَلْني فيهِ مِنَ الْفائِزينَ لَدَيْكَ، وَاجْعَلْني فيهِ مِنَ الْمُقَرَّبينَ اِلَيْكَ، بِاِحْسانِكَ يا غايَةَ الطّالِبينَ.",
+      "fr": "O Allah, fais que je sois, en ce mois, au nombre de ceux qui se confient totalement à Toi, fais que je sois parmi ceux qui gagnent Ton estime, fais que je sois parmi ceux qui sont proches de Toi, par Ta Bienfaisance, o Refuge final des solliciteurs."
+    },
+    "transliteration": {
+      "fr": "Allâhumma-j'alnî fîhi min-al-mutawakkilîna 'alayka, wa-j'alnî fîhi min-al-fâ'izîna ladayka, wa-j'alnî fîhi min-al-muqarrabîna ilayka, bi-Ihsânika yâ ghâyat-at-tâlibîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 10",
+    "active": true
+  },
+  {
+    "id": "iqUWbuF9tEoL3K1YjoVS",
+    "title": "Programme recommandéà faire pendant le mois de Ramadhân",
+    "context": "programmes",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "1- Deux invocations (du'â') recommandées à lire après chaque Prière obligatoire, tous les Jours du mois de Ramdhân.\n\n2- 30 invocations dont chacune est destinée à un jour spécifique du mois de Ramadhan. Il est recommandé de les lire après chaque Prière, pendant ce mois béni, comme le faisait et le recommandait le Noble Prophète (P). L'invocation spécifique de chaque jour est à lire tout de suite après la lecture des deux invocations communes à tous les jours du mois de Ramadhan, mentionnées plus haut.\n\n1er Du'â'  (Invocation):\n\nCette invocation était lue par le Noble Prophète (P) tous les jours du mois de Ramadhan, après chaque Prière obligatoire.\n\nO Allah, fais entrer la joie chez ceux qui reposent dans les tombes ;\n\nاَللّـهُمَّ اَدْخِلْ عَلى اَهْلِ الْقُبُورِ السُّرُورَ\n\nAllâhumma adkhil 'alâ ahl-il-qobûr-as-sorûra,\n\n \n\nO Allah, enrichis tous les pauvres ;\n\nاَللّـهُمَّ اَغْنِ كُلَّ فَقير،\n\nAllâhumma aghni kolla kolla faqîr-in,\n\n \n\nO Allah, rassasie tous les affamés ;\n\nَللّـهُمَّ اَشْبِعْ كُلَّ جائِع\n\nAllâhumma achbi' kolla jâ'i'in,\n\n \n\nO Allah, habille tous ceux qui sont dévêtus ;\n\n اَللّـهُمَّ اكْسُ كُلَّ عُرْيان،\n\nAllâhumma-ksu kolla 'aryân-in,\n\n \n\nO Allah, aide règle la dette de tous les débiteurs;\n\nاَللّـهُمَّ اقْضِ دَيْنَ كُلِّ مَدين\n\nAllâhumma-qdhi dayna kolli madîn-in,\n\n \n\nO Allah, soulage la souffrance de tous ceux qui sont dans la détresse ;\n\n، اَللّـهُمَّ فَرِّجْ عَنْ كُلِّ مَكْرُوب،\n\nAllâhumma farrij 'an kolli makrûb-in,\n\n \n\nO Allah, aide tous les gens dépaysés à retourner chez eux ;\n\nاَللّـهُمَّ رُدَّ كُلَّ غَريب،\n\nAllâhumma rodda kolla gharîb-in,\n\n \n\nO Allah, libère tous les prisonniers ;\n\nاَللّـهُمَّ فُكَّ كُلَّ اَسير،\n\nAllâhumma fukka kolla asîr-in,\n\n \n\nO Allah, réforme tout ce qui est pervers dans les affaires des Msulmans ;\nاَللّـهُمَّ اَصْلِحْ كُلَّ فاسِد مِنْ اُمُورِ الْمُسْلِمينَ\n\nAllâhumma açlih kolla fâsidin min omûr-il-moslimîn-a,\n\n \n\nO Allah, guéris tous les malades ;\n\n، اَللّـهُمَّ اشْفِ كُلَّ مَريض،\n\nAllâhumma-chfi kolla marîdh-in,\n\n \n\nO Allah, colmate notre pauvreté avec Ta Richesse;  \nاللّهُمَّ سُدَّ فَقْرَنا بِغِناكَ،\n\nAllâhumma sudda faqrinâ bi-ghinâk-a,\n\n \n\nO Allah, change notre difficile situation par l'Excellence de Ton Etat.\n\nاَللّـهُمَّ غَيِّر سُوءَ حالِنا بِحُسْنِ حالِكَ،\n\nAllâhumma ghayyir sû'a hâlinâ bi-husni Hâlika,\n\n \n\nO Allah, aide-nous à payer nos dettes et libère-nous de la pauvreté.\n\nاَللّـهُمَّ اقْضِ عَنَّا الدَّيْنَ وَاَغْنِنا مِنَ الْفَقْرِ،\n\nAllâhumma-qdhi 'anna-d-dayna, wa aghninâ min-al-faqri,\n\n \n\nCertes, Tu es capable de toutes choses.\nاِنَّكَ عَلى كُلِّ شَيء قَديرٌ.\n\nInnaka 'alâ kolli chay'in qadîr-on\n\n \n\n2e Du'â' :\n\nD'après les Imams Ja'far al-Sâdiq et Mûsâ al-Kâdhim, il est recommandé de lire cette invocation après chaque Prière obligatoire tous les jours du mois de Ramadhan.\n\nTraduction:\n\nO le Très-Haut, O le Grand, O le Pardonneur, O le Miséricordieux, Tu es le Seigneur le plus Grand, Celui à Qui rien ne peut ressembler, et Qui est Tout-Entendant, Tout-Voyant. Ce mois est le mois que Tu as honoré, exalté, glorifié, et placé au-dessus des autres mois. C'est le mois dans lequel Tu as prescrit le jeûne pour moi. C'est le mois de Ramadhan, dans lequel Tu as fait descendre le Coran, comme guide pour les gens, et comme signes clairs de guidance et de ligne de démarcation (Furqan :distinction entre le bien et le mal), et Tu as placé la Nuit du Destin que Tu as rendue meilleure que mille mois. O Toi Qui combles de faveurs (les autres) sans que personne puisse T'en comble, place-moi parmi ceux auxquels Tu as accordé Tes faveurs en les sauvant de l'Enfer. Admets-moi au paradis par Ta Miséricorde, o plus Miséricordieux des miséricordieux.\n\nTranslittération:\n\nYâ 'Aliyyo yâ 'Adhîm-o, yâ Ghafûro yâ Rahîm-o, Anta-r-Rabb-ol-'Adhîmo, Al-lathî laysa kamith-lihi chay'-on wa-Huwa-s-Samî'-ol-Baçîr-o. Wa hâthâ chahrun Charraftaho wa 'adh-dhamtaho wa karramtaho wa fadh-dhaltaho 'alâ-ch-chohûr, wa-huwa-ch-chahr-ul-lathî faradh-ta çiyâmaho 'alayya, wa-huwa chahru Ramadhân al-lathî anzalta fihî-l-Qor'âna Hudan li-n-nâsi wa bayyinâtin min-al-hudâ wa-l-forqân, wa ja'alta fîhi Laylat-al-Qadri, wa ja'altahâ khayran min alfi chahr-in. Fa-yâ Tha-l-Manni wa lâ yomanno 'alayka, monna 'alayya bi-fikâki raqabati min-an-nâr, fîman tamonno 'alayhi, wa adkhilnî-l-jannata, bi-Rahmatika yâ Arham-ar-Râhimîn\n \n يا عَلِيُّ  يا عَظيمُ، يا غَفُورُ يا رَحيمُ، اَنْتَ الرَّبُّ الْعَظيمُ الَّذي لَيْسَ كَمِثْلِهِ شَيءٌ وَهُوَ السَّميعُ الْبَصيرُ، وَهذا شَهْرٌ عَظَّمْتَهُ وَكَرَّمْتَهْ، وَشَرَّفْتَهُ وَفَضَّلْتَهُ عَلَى الشُّهُورِ، وَهُوَ الشَّهْرُ الَّذي فَرَضْتَ صِيامَهُ عَلَيَّ، وَهُوَ شَهْرُ رَمَضانَ، الَّذي اَنْزَلْتَ فيهِ الْقُرْآنَ، هُدىً لِلنّاسِ وَبَيِّنات مِنَ الْهُدى وَالْفُرْقانَ، وَجَعَلْتَ فيهِ لَيْلَةَ الْقَدْرِ، وَجَعَلْتَها خَيْراً مِنْ اَلْفِ شَهْر، فَيا ذَا الْمَنِّ وَلا يُمَنُّ عَلَيْكَ، مُنَّ عَلَيَّ بِفَكاكِ رَقَبَتي مِنَ النّارِ فيمَنْ تَمُنَّ عَلَيْهِ، وَاَدْخِلْنِى الْجَنَّةَ بِرَحْمَتِكَ يا اَرْحَمَ الرّاحِمينَ.\n\n \n\nAprès la lecture des deux invocations précédentes, il est recommandé de lire l'invocation spécifique de chaque jour du mois (voir dans Duas du Ramadan).\n\nAprès la dua du jour, il est recommandé de lire Du'â' al-Iftitâh qui se trouve dans \"Les grandes duas\" de l'application."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": "Proposé par KB",
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "programmes",
+    "share": true
+  },
+  {
+    "id": "j45pTbw6iPyHA3bOwyOY",
+    "title": "Doua de l'Imam Housseyn (as) enseigné à son fils le jour de 'Ashoura",
+    "context": "programmes_autres",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Par le statut de Yâ-Sin (un titre du Saint Prophète saw) et du Coran plein de sagesse, et par le statut de Tâ-hâ (un autre titre du Saint Prophète saw) et du Coran Grandiose, O Celui qui est en mesure de satisfaire les désirs de ceux qui demandent, O Celui qui connait ce qui est dans le coeur, O Celui qui bannit la tristesse de l'attristé, O Celui qui dissipe le chagrin de ceux qui pleurent, O Celui qui est miséricordieux envers les vieillards, O Celui qui pourvois aux moyens de subsistance des nourrissons, O Celui qui n'a pas besoin d'être expliqué, Envoye tes bénédictions sur Mohammad et sa sainte famille, et accomplis pour moi...\n\n(formulez votre Hajaat, Insha'Allàh vos souhaits legitimes seront aceeptés par le biais de ce doua)"
+    },
+    "transliteration": {
+      "fr": "BIHAQQI YASEEN WAL QUR-AANIL ‘HAKEEM WA BIHAQQI TAA-HAA WAL QUR-AANIL ‘ADHEEM, YAA MAN YAQDIRU ‘ALAA ‘HAWAA-IJIS-SAA-ILEEN, YAA MAN YA’LAMU MAA FID-DHAMEER, YAA MUNAFFISAN ‘ANIL MAKROOBEEN, YAA MUFARRIJAN ‘ANIL MAGHMOOMEEN, YAA RAA-‘HIMA SHAYKHIL KABEER, YAA RAAZIQAT TIFLIS-SAGHEER, YAA MAN LAA YAHTAAJU ILAT-TAFSEER, SALLI ‘ALAA MUHAMMADIN WA AALI MUHAMMADIN WAF-‘AL BEE...\n\n(formulez votre Hajaat, Insha'Allàh vos souhaits legitimes seront aceeptés par le biais de ce doua)"
+    },
+    "reference": "Lors du 10e jour du mois de Muharram, connu comme étant le jour de 'Ashoura (en l'an 61 après l'Hégire) quand l'imam Abou'Abdillahil Housseyn (as) est venu dans les tentes dire adieu aux membres de sa famille, il a pris la main de son fils malade, Ali ibn al-Housseyn (as) et la serra contre sa poitrine. Il dit alors:\n\"O fils! Je vais t'apprendre un doua dont tu devras toujours te rappeler. C'est l'Ange Jibraïl qui l'a enseigné à mon grand-père le messager d'Allàh (saw), qui l'a transmise à ma mère Fatema (sa). A chaque fois que tu as un besoin particulier ou que tu dois surmonter une épreuve ou une crise ou que tu es affligé par une peine ou une difficulté, alors récite l'invocation suivante\":",
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "programmes_autres",
+    "share": true
+  },
+  {
+    "id": "j5zLbej75X2KD3dHOW6o",
+    "context": "going_to_mosque",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَفِي سَمْعِي نُورًا، وَفِي بَصَرِي نُورًا، وَمِنْ فَوْقِي نُورًا، وَمِنْ تَحْتِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ شِمَالِي نُورًا، وَمِنْ أَمَامِي نُورًا، وَمِنْ خَلْفِي نُورًا، وَاجْعَلْ لِي نُورًا.",
+      "fr": "Ô Allah, mets une lumière dans mon cœur, sur ma langue, dans mon ouïe, dans ma vue, au‑dessus de moi, au‑dessous de moi, à ma droite, à ma gauche, devant moi et derrière moi, et fais de moi une lumière."
+    },
+    "transliteration": {
+      "fr": "Allahumma-j‘al fî qalbî nûran, wa fî lisânî nûran, wa fî sam‘î nûran, wa fî basarî nûran, wa min fawqî nûran, wa min taḥtî nûran, wa ‘an yamînî nûran, wa ‘an shimâlî nûran, wa min amâmî nûran, wa min khalfî nûran, waj‘al lî nûran."
+    },
+    "reference": "Hadith authentique – invocation en allant à la mosquée",
+    "active": true
+  },
+  {
+    "id": "jYqUt4isZO1dI1TcBlod",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 6,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ لا تَخْذُلْني فيهِ لِتَعَرُّضِ مَعْصِيَتِكَ، وَلاتَضْرِبْني بِسِياطِ نَقِمَتِكَ، وَزَحْزِحْني فيهِ مِنْ مُوجِباتِ سَخَطِكَ، بِمَنِّكَ وَاَياديكَ يا مُنْتَهى رَغْبَةِ الرّاغِبينَ.",
+      "fr": "O Allah, ne m'abandonne pas, durant ce mois, alors que je suis confronté à mes péchés. Ne me frappe pas, durant ce mois, avec les fuets de Ta Vengeance. Mets-moi à l'abri des motifs de Ton courroux. Je fais appel à Ta Faveur et à Ton Secours, o Sommet du désir des désireux."
+    },
+    "transliteration": {
+      "fr": "Allâhumma lâ takh-thilnî fîhi li-ta'arrudhi ma'çiyatika, wa lâ tadhribnî bi-siyâti Niqmatika, wa zahzihnî fîhi min mûjibâti Sakhatika, bi-Mannika wa Ayâdika, yâ Muntahâ raghbat-ir-râghibîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 6",
+    "active": true
+  },
+  {
+    "id": "kWYYd8q74HfdXnREkPHC",
+    "context": "ramadan_common",
+    "school": "shia",
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 3,
+    "text": {
+      "ar": "يا عَلِيُّ  يا عَظيمُ، يا غَفُورُ يا رَحيمُ، اَنْتَ الرَّبُّ الْعَظيمُ الَّذي لَيْسَ كَمِثْلِهِ شَيءٌ وَهُوَ السَّميعُ الْبَصيرُ، وَهذا شَهْرٌ عَظَّمْتَهُ وَكَرَّمْتَهْ، وَشَرَّفْتَهُ وَفَضَّلْتَهُ عَلَى الشُّهُورِ، وَهُوَ الشَّهْرُ الَّذي فَرَضْتَ صِيامَهُ عَلَيَّ، وَهُوَ شَهْرُ رَمَضانَ، الَّذي اَنْزَلْتَ فيهِ الْقُرْآنَ، هُدىً لِلنّاسِ وَبَيِّنات مِنَ الْهُدى وَالْفُرْقانَ، وَجَعَلْتَ فيهِ لَيْلَةَ الْقَدْرِ، وَجَعَلْتَها خَيْراً مِنْ اَلْفِ شَهْر، فَيا ذَا الْمَنِّ وَلا يُمَنُّ عَلَيْكَ، مُنَّ عَلَيَّ بِفَكاكِ رَقَبَتي مِنَ النّارِ فيمَنْ تَمُنَّ عَلَيْهِ، وَاَدْخِلْنِي الْجَنَّةَ بِرَحْمَتِكَ يا اَرْحَمَ الرّاحِمينَ.",
+      "fr": "O le Très-Haut, O le Grand, O le Pardonneur, O le Miséricordieux, Tu es le Maître le plus Grand, Celui à Qui rien ne peut ressembler, et Qui est Tout-Entendant, Tout-Voyant. Ce mois est le mois que Tu a honoré, exalté, glorifié, et placé au-dessus des autres mois. C'est le mois dans lequel Tu as prescrit le jeûne pour moi. C'est le mois de Ramadhan, dans lequel Tu as fait descendre le Coran, comme guide pour les gens, et les signes clairs de guidance et de ligne de démarcation (Furqan : distinction entre le bien et le mal), et Tu as placé la Nuit du Destin que Tu as rendue meilleure que mille mois. O Toi Qui combles de faveurs (les autres) sans que personne ne puisse T'en combler, place-moi parmi ceux auxquels Tu as accordé Tes faveurs en les sauvant de l'Enfer. Admets-moi au Paradis par Ta Miséricorde, o plus Miséricordieux des miséricordieux."
+    },
+    "transliteration": {
+      "fr": "Yâ 'Aliyyu yâ 'Adhîm-u, yâ Ghafûru yâ Rahîm-u, Anta-r-Rabb-ul-'Adhîmu, Al-lathî laysa kamith-lihi chay'-un wa-Huwa-s-Samî'-ul-Baçîr-u. Wa hâthâ chahrun Charraftahu wa 'adh-dhamtahu wa karramtahu wa fadh-dhaltahu 'alâ-ch-chuhûri, wa-huwa-ch-chahr-ul-lathî faradh-ta çiyâmahu 'alayya, wa-huwa chahru Ramadhân al-lathî anzalta fihî-l-Qur'âna Hudan li-n-nâsi wa bayyinâtin min-al-hudâ wa-l-furqân, wa ja'alta fîhi Laylat-al-Qadri, wa ja'altahâ khayran min alfi chahr-in. Fa-yâ Tha-l-Manni wa lâ yumannu 'alayka, munna 'alayya bi-fikâki raqabati min-an-nâr, fîman tamunnu 'alayhi, wa adkhilnî-l-jannata, bi-Rahmatika yâ Arham-ar-Râhimîn"
+    },
+    "reference": "Invocation commune à tous les jours du mois, n°1",
+    "active": true
+  },
+  {
+    "id": "kzmzo0nbgrND7psRb463",
+    "title": "Invocation pour faciliter les choses",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": "اللهم لا سهل إلا ما جعلته سهلا وأنت تجعل الحزن إذا شئت سهلا",
+      "fr": "“Ô Allâh, rien n’est facile, sauf ce que Tu as rendu facile, et Tu es Celui qui, selon Ton vouloir, rend facile le chagrin”"
+    },
+    "transliteration": {
+      "fr": "Allâhoumma La Sahla illa ma ja’altahu sahlan wa anta taj’all al hazan idha chitta sahlan"
+    },
+    "reference": null,
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "lwlLHpMMzLx6lun3VfvB",
+    "context": "ramadan_common",
+    "school": "shia",
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 2,
+    "text": {
+      "ar": "اَللّـهُمَّ رَبَّ شَهْرِ رَمَضانَ الَّذي اَنْزَلْتَ فيهِ الْقُرْآنَ، وَافْتَرَضْتَ على عِبادِكَ فيهِ الصِّيامَ، صَلِّ عَلى مُحَمَّد وَآلِ مُحَمَّد، وَارْزُقْني حَجَّ بَيْتِكَ الْحَرامِ في عامي هذا وَفي كُلِّ عام، وَاغْفِرْ لي تِلْكَ الذُّنُوبَ الْعِظامَ، فَاِنَّهُ لا يَغْفِرُها غَيْرُكَ يا رَحْمنُ يا عَلاّمُ",
+      "fr": "O mon Dieu, Seigneur du mois de Ramadhân dans lequel Tu as fait descendre le Coran et rendu le jeûne obligatoire pour Tes serviteurs. Prie sur Muhammad et sur la Famille de Muhammad et accorde-moi l'opportunité d'accomplir le Pèlerinage de Ta Maison sacrée, cette année-ci et chaque année. Pardonne-moi également les (mes) grands péchés que nul autre ne peut pardonner, o Miséricordieux ! o Grand-Connaisseur !"
+    },
+    "transliteration": {
+      "fr": "Allâhumma Rabba chahri Ramadhân-allathi anzalta fîfi-l-Qur'âna wa-ftaradhta 'alâ 'ibâdika fîfi-ç-çiyâma, çalli 'alâ Muhammadin wa Âle Muhammadin wa-rzuqnî Hajja Baytika-l-Harâmi fî 'âmî hathâ wa fî kulli 'âm, wa-gh-fir lî tilka-th-thunuba-l-'idhâma, fa-innahu lâ yagh-firuhâ ghayruka yâ Rahmânu yâ 'Allâmu"
+    },
+    "reference": "Petit du'â' à lire chaque nuit du mois de Ramadhân",
+    "active": true
+  },
+  {
+    "id": "megt0lJnPZySb9VoHTZ7",
+    "title": "Dou'a à dire durant laylat ul qadr",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ العَفْوَ فَاعْفُ عَنِّي.",
+      "fr": "Ô Allah ! Tu es certes Pardonneur, Tu aimes le pardon alors pardonne-moi !"
+    },
+    "transliteration": {
+      "fr": "Allâhumma innaka ‘afuwwun tuhibbu-l-‘afwa fa-‘fu ‘annî."
+    },
+    "reference": null,
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "mkx0PwSLaiVq4C96MS0M",
+    "context": "going_to_mosque",
+    "order": 2,
+    "text": {
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَعَمَلًا مُتَقَبَّلًا وَقَلْبًا خَاشِعًا.",
+      "fr": "Ô Allah, je Te demande une science utile, une œuvre acceptée et un cœur humble."
+    },
+    "transliteration": {
+      "fr": "Allahumma innî as’aluka ‘ilman nâfi‘an, wa ‘amalan mutaqabbalan, wa qalban khâshi‘an."
+    },
+    "reference": "Formule pieuse inspirée des invocations prophétiques",
+    "active": true
+  },
+  {
+    "id": "njdJRhJj4a4s4MWhbA2G",
+    "title": "Invocation lors de la circoncision",
+    "context": "programmes_autres",
+    "order": 1,
+    "text": {
+      "ar": "اَللّهُمَّ هذِهِ سُنَّتُكَ وَ سُنَّةُ نَبِيِّكَ صَلَواتُكَ عَلَيْهِ وَ آلِهِ وَاتِّباعٌ مِنّا لَكَ وَ لِنَبِّيِكَ بِمَشِيَّتِكَ وَ بِاِرادَتِكَ وَ قَضآئِكَ لاَِمْر اَرَدْتَهُ وَ قَضآءً حَتَمْتَهُ وَ اَمْر اَنْفَذْتَهُ وَ اَذَقْتَهُ حَرَّ الْحَديدِ في خِتانِهِ وَ حِجامَتِهِ بِاَمْرٍ اَنْتَ اَعْرَفُ بِهِ مِنّي اَللّهُمَّ فَطَهِّرْهُ مِنَ الذُّنُوبِ وَزِدْ في عُمْرِهِ وَادْفَعِ الاْفاتِ عَنْ بَدَنِهِ وَالاَْوْجاعَ عَنْ جِسْمِهِ وَ زِدْهُ مِنَ الْغِنى وَ ادْفَعْ عَنْهُ الْفَقْرَ فَاِنَّكَ تَعْلَمُ وَلانَعْلَمُ",
+      "fr": "O Allah ! Ceci est Ta Législation et la sunna (la Tradition) de Ton Prophète – que Tes Prières soient sur lui et sur les Membres de sa Famille – et l’acquittement de notre part, par obéissance à Toi et à Ton Prophète, selon Ta Volonté, Ton Dessein et Ton Décret, d’une chose que Tu as voulue et un décret que Tu as rendu obligatoire, et par laquelle Tu fais goûter (à cet enfant) la chaleur du fer lors de la circoncision et du saignement (de la ventouse), pour une raison que Tu connais mieux que moi.  O Allah ! Purifie-le donc de ses péchés, prolonge sa vie, éloigne de son organisme les maladies et les douleurs de son corps. Augmente sa richesse et éloigne de lui la pauvreté. Car Tu sais et nous ne savons pas"
+    },
+    "transliteration": {
+      "fr": "“Allâhumma hâthihi Sunnatuka wa sunnatu nabiyyika çalawâtuka ‘alayhi wa âlihi, wa-t-tibâ‘un minnâ laka wa li-nabiyyika bi-Machî’atika wa bi-Irâdatika wa Qadhâ’ika, li-amrin aradtahu wa qadhâ’in hatamtahu wa amrin anfath-tahu wa athiqtahu harr-al-hadîdi fî khitânihi wa hijâmatihi bi-amrain Anta a‘rafu bihi minnî. Allâhumma fa-tahhirhu min-ath-thunûbi wa zid fî ‘umrihi wa-dfa‘-il-âfâti ‘an badanihi wa-l-awjâ‘a ‘an jismihi, wa zid-hu min-al-ghinâ wa-dfa‘ ‘anhu-l-faqra, fa-innaka ta‘lamu wa lâ na‘lamu”"
+    },
+    "reference": "Selon l’Imam al-Sâdiq (p) il est recommandé de réciter l’invocation suivante lors de la circoncision d’un enfant (et même après la circoncision si l’on omet de le faire tout de suite) :",
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "programmes_autres",
+    "share": true
+  },
+  {
+    "id": "oHL5sYg30i48XQf2h5El",
+    "title": "Formules d’éloge 2",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "« Ô notre Seigneur, à Toi la louange qui remplit les cieux et la terre ainsi que ce que Tu veux après cela. Tu es digne d’éloges et de glorification. \nLa chose la plus véridique qu’a dite un serviteur – et nous sommes tous Tes serviteurs – est : Nul ne peut priver quelqu’un de ce que Tu lui donnes\nni donner à quelqu’un ce dont Tu le prives et la richesse du riche ne le prémunit pas contre Toi.»."
+    },
+    "transliteration": {
+      "fr": "“rabbanā laka l-ḥamdu mil`us-sam āwāti wal arḍ. Wa mil’u mā shi’ta min shai-in ba’d, ahla th-thanā`i wa l-majd, aḥaqqu mā qāla l-ʾabd,\nwa kullunā laka ʾabd, allāhumma lā māniʾa li-mā a’ṭayt, wa lā muʾṭiya li-mā mana’t, wa lā yanfa’u dha l-jaddi minka l-jadd”."
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "pXRK5RlqR39PWAfP6E9w",
+    "title": "Pour le mort pendant l’office funéraire",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Ô Seigneur ! Pardonne à nos vivants et à nos morts, aux présents et aux absents, aux jeunes et aux vieux, aux hommes et aux femmes. Ô Seigneur ! Celui d'entre nous que Tu maintiens en vie, fais-le vivre sur la voie de l'Islam et celui d'entre nous dont Tu as repris l'âme, fais-le mourir dans la foi. Ô Seigneur ! Ne nous prive pas de sa récompense et ne nous égare pas après sa mort."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "pZvV2Wtqfpq2sxmVUVUM",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 25,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ اجْعَلْني فيهِ مُحِبَّاً لاَِوْلِيائِكَ، وَمُعادِياً لاَِعْدائِكَ، مُسْتَنّاً بِسُنَّةِ خاتَمِ اَنْبِيائِكَ، يا عاصِمَ قُلُوبِ النَّبِيّينَ.",
+      "fr": "O Allah, fais-moi amoureux, en ce mois, de Tes serviteurs pieux et ennemi de Tes ennemis. Amène-moi, en ce mois, à suivre les pas du Sceau de Tes Prophètes, o \"Immunisateur\" des coeurs des Prophètes."
+    },
+    "transliteration": {
+      "fr": "Allâhumma -j'alnî fîhi muhibban li-awliyâ'ika, wa mu'âdiyan li-a'dâ'ika, mustannan bi-sunnati khâtami anbiyâ'ika, yâ 'âçima qulûb-an-nabiyyîn-a."
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 25",
+    "active": true
+  },
+  {
+    "id": "q4TjrICbgtt2Af3HWvhL",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 14,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ لا تُؤاخِذْني فيهِ بِالْعَثَراتِ، وَاَقِلْني فيهِ مِنَ الْخَطايا وَالْهَفَواتِ، وَلا تَجْعَلْني فيهِ غَرَضاً لِلْبَلايا وَالاْفاتِ، بِعِزَّتِكَ يا عِزَّ الْمُسْلِمينَ.",
+      "fr": "O Allah, ne tiens pas vigueur, en ce mois, de mes trébuchements; pardonne-moi, en ce mois, mes fautes et mes faux-pas; ne me laisse pas, en ce mois, être l'objet des maux et des vicissitudes, par Ta Puissance, o Puissance des musulmans."
+    },
+    "transliteration": {
+      "fr": "Allâhumma lâ tu'âkhithnî fîhi bi-l-'tharâti, wa aqilnî fîhi min-al-khatâyâ wa-l-hafawâti, wa lâ taj'alnî fîhi gharadhan li-l-balâyâ wa-l-âfâti, bi-'izzatika yâ 'Izza-l-muslimîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 14",
+    "active": true
+  },
+  {
+    "id": "rZEjfRlKe4lOKXnAEoKs",
+    "title": "L’invocation pour se marier",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": "L’invocation pour se marier issue du douaa du prophète Moussa, paix sur lui, au verset 24 de la sourate 28 :",
+      "fr": "“Seigneur, j’ai grand besoin de toute grâce dont Tu voudras bien me gratifier !”"
+    },
+    "transliteration": {
+      "fr": "Rabbi inni lima anzalta ilayya min khayran faqir."
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "rz1CpYqKyoPuUBs3SHcQ",
+    "context": "going_to_mosque",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَفِي سَمْعِي نُورًا، وَفِي بَصَرِي نُورًا، وَمِنْ فَوْقِي نُورًا، وَمِنْ تَحْتِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ شِمَالِي نُورًا، وَمِنْ أَمَامِي نُورًا، وَمِنْ خَلْفِي نُورًا، وَاجْعَلْ لِي نُورًا.",
+      "fr": "Ô Allah, mets une lumière dans mon cœur, sur ma langue, dans mon ouïe, dans ma vue, au‑dessus de moi, au‑dessous de moi, à ma droite, à ma gauche, devant moi et derrière moi, et fais de moi une lumière."
+    },
+    "transliteration": {
+      "fr": "Allahumma-j‘al fî qalbî nûran, wa fî lisânî nûran, wa fî sam‘î nûran, wa fî basarî nûran, wa min fawqî nûran, wa min taḥtî nûran, wa ‘an yamînî nûran, wa ‘an shimâlî nûran, wa min amâmî nûran, wa min khalfî nûran, waj‘al lî nûran."
+    },
+    "reference": "Hadith – invocation en allant à la mosquée",
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses"
+  },
+  {
+    "id": "sIclmpJvuza0ATdUctjH",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 19,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ وَفِّرْ فيهِ حَظّي مِنْ بَرَكاتِهِ، وَسَهِّلْ سَبيلي اِلى خَيْراتِهِ، وَلا تَحْرِمْني قَبُولَ حَسَناتِهِ، يا هادِياً اِلَى الْحَقِّ الْمُبينِ.",
+      "fr": "O Allah, réseve ma part, en ce mois, dans les bénédictions qu'il porte, aplatis mon chemin vers les bienfaits qu'il porte, et ne me prive pas de l'acceptation de ses bienfaisances, o Toi Qui guides vers la Vérité évidente."
+    },
+    "transliteration": {
+      "fr": "Allâhumma waffir fîhi hadh-dhî min barkâtihi, wa sahhil sabîlî ilâ khayrâtihi, wa lâ tahrimnî qabûla hasanâtihi, yâ Hâdiyan ilâ-l-Haqq-il mubîn-i."
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 19",
+    "active": true
+  },
+  {
+    "id": "shia-going_to_mosque_1",
+    "active": true,
+    "source_book": "Ziyârât et prières des jours",
+    "reference": "Ziyârah du Vendredi – Imam al-Sâdiq (p)",
+    "context": "going_to_mosque_shia",
+    "transliteration": {
+      "fr": "Assalâmu 'alyka ayyuha-n-nabiyyu wa Rahmat-ullâhi wa barakâtuh-u. Assalâmu 'alayka ayyuhâ-l-nabiyyu-l-mursalu wa-l-waçiyy-ul-Murtadhâ wa-l-Sayyidatu-l-Kubrâ wa-l-Sayyidatu-z-Zahrâ'-u wa-s-Sibtân-il-muntajabâni wa-l-awlâdu-l-a'lâmu wa-l-umanâ'u-l-muntajabûn-a. Ji'tu inqitâ'an ilaykum wa ilâ âbâ'ikum wa waladikum-ul-khalafi 'alâ barakat-il-haqqi, fa-qalbî lakum musallimun wa nuçratî lakum mu'addatun hattâ yah-kum-Allâhu bi-dînihi. Fa-ma'akum lâ ma'a a'aduwwikum. Innî li-man al-qâ'ilîna bi-fadh-likum, muqirrun bi-raj'atikum, lâ unkir lillâhi qudratan wa lâ az'umu illâ mâ châ'-Allâhu, subhân-Allâhi thîl-mulki wa-l-malakûti, yusabbihu-llâha bi-asmâ'ihi jamî'u khalqihi wa-s-salâmu 'alâ arwâhikum wa ajsâdikum wa-s-salâmu 'alaykum wa rahmat-ullâhi wa barakâtuhu"
+    },
+    "text": {
+      "fr": "Que la Paix, la Miséricorde et les Bénédictions d'Allah soient sur toi, ô Prophète ! Que la paix soit sur vous, ô Prophète envoyé, ô l'héritier présomptif (l'Imam Ali), ô la Dame Khadîjah la Grande, ô la Dame Fâtimah al-Zahrâ', ô les deux nobles petits-fils du Prophète (al-Hassan et al-Hussayn), ô leurs descendants savants et confidents élus. Je suis venu exclusivement à vous, à vos pères et à votre fils, l'Héritier, par la bénédiction de la Vérité. Mon coeur est soumis à vous et mon soutien vous est acquis et ce jusqu'à ce qu'Allah rétablisse sa Religion. Je suis donc avec vous et contre vos ennemis. Je suis au nombre de ceux qui affirment votre préséance, et reconnaissent votre retour. Je ne nie rien du Pouvoir d'Allah et je ne prétends qu'à ce qu'Allah veut. Gloire à Allah qui détient la Royauté et le Royaume et dont les Noms sont glorifiés par toute Sa créature. Que la Paix, soit sur vos âmes et vos corps. Que la Paix, la Miséricorde et les Bénédictions d'Allah soient sur vous.",
+      "ar": "اَلسَّلامُ عَلَيْكَ اَيُّهَا النَّبِيُّ وَرَحْمَةُ اللهِ وَبَرَكاتُهُ، اَلسَّلامُ عَلَيْكَ اَيُّهَا النَّبِيُّ الْمُرْسَلُ، وَالْوَصيُّ الْمُرْتَضى، وَالسَّيِّدَةُ الْكُبْرى، وَالسَّيِّدَةُ الزَّهْراءُ، وَالسِّبْطانِ الْمُنْتَجَبانِ، وَالاَْوْلادُ الاَْعْلامُ، وَالاُُمَناءُ الْمُنْتَجَبُونَ، جِئْتُ اِنْقِطاعاً اِلَيْكُمْ وَاِلى آبائِكُمْ وَوَلَدِكُمُ الْخَلَفِ، عَلى بَرَكَةِ الْحَقِّ، فَقَلْبي لَكُمْ مُسَلِّمٌ وَنُصْرَتي لَكُمْ مُعَدَّةٌ، حَتّى يَحْكُمَ اللهُ بِدينِهِ، فَمَعَكُمْ مَعَكُمْ لا مَعَ عَدُوِّكُمْ، اِنّي لَمِنَ الْقائِلينَ بِفَضْلِكُمْ، مُقِرٌّ بِرَجْعَتِكُمْ، لا اُنْكِرُ للهِ قُدْرَةً وَلا اَزْعُمُ إلاّ ماشاءَ اللهُ سُبْحانَ اللهِ ذِي الْمُلْكِ وَالْمَلَكُوتِ، يُسَبِّحُ اللهَ بِاَسْمائِهِ جَميعُ خَلْقِهِ، وَالسَّلامُ عَلى اَرْواحِكُمْ وَاَجْسادِكُمْ، وَالسَّلامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكاتُهُ."
+    },
+    "order": 1
+  },
+  {
+    "id": "shia-going_to_mosque_10",
+    "active": true,
+    "context": "going_to_mosque_shia",
+    "transliteration": {
+      "fr": "Bism-illâhi, hasbi-yallâhu, wa tawakkaltu 'alâ-llâhi. Allâhumma innî as'aluka khayra umûrî kullihâ wa a'ûthu bika min khizy-id-dunyâ wa 'athâb-il-âkhira-ti"
+    },
+    "reference": "Du'â' en sortant de la maison – Imam al-Bâqir (p)",
+    "text": {
+      "fr": "Au Nom d'Allah ! Allah me suffit et je me suis confié à Allah ! O Allah ! Je Te demande de m'accorder les meilleures de toutes mes affaires, et je me protège auprès de Toi contre l'ignominie de ce bas-monde et la torture dans l'Autre-monde",
+      "ar": "بِسْمِ اللهِ حَسْبِيَ اللهُ تَوَكَّلْتُ عَلَى اللهِ اَللّهُمَّ اِنّي اَسْئَلُكَ خَيْرَ اُمُوري كُلِّها وَ اَعُوذُبِكَ مِنْ خِزْيِ الدُّنْيا وَ عَذابِ الاْخِرَةِ"
+    },
+    "order": 10,
+    "source_book": "Ziyârât et prières des jours"
+  },
+  {
+    "id": "shia-going_to_mosque_11",
+    "source_book": "Ziyârât et prières des jours",
+    "reference": "Protection contre la peur et l'angoisse – Imam al-Bâqir (p)",
+    "transliteration": {
+      "fr": "Yâ Abçar-an-nâdhirîn-a wa Yâ Asma'-as-sâmi'în-a wa Yâ Asra'-al-hâsibîn-a wa Yâ Arham-ar-râhimîn-a"
+    },
+    "context": "going_to_mosque_shia",
+    "active": true,
+    "order": 11,
+    "text": {
+      "fr": "O le Plus Voyant des voyants ! O le Plus Entendant des entendants ! O le Plus Rapide des comptables ! O le Plus Miséricordieux des miséricordieux !",
+      "ar": "يا اَبْصَرَ النّاظِرينَ وَ يا اَسْمَعَ السّامِعينَ وَ يا اَسْرَعَ الْحاسِبينَ وَ يا اَرْحَمَ الرّاحِمينَ"
+    }
+  },
+  {
+    "id": "shia-going_to_mosque_12",
+    "context": "going_to_mosque_shia",
+    "source_book": "Ziyârât et prières des jours",
+    "transliteration": {
+      "fr": "Allâhu Rabbî lâ uchriku bihi chay'an. Tawakkaltu 'alâ-l-Hayy-il-lathî la yamût-u"
+    },
+    "order": 12,
+    "active": true,
+    "reference": "Du'â' contre les soucis et difficultés – Le Prophète (P)",
+    "text": {
+      "fr": "Allah est mon Seigneur; je ne Lui associe rien; Je me suis confié au Vivant qui ne meurt jamais",
+      "ar": "اَللهُ رَبّي لا اُشْرِكُ بِهِ شَيْئاً تَوَكَّلْتُ عَلَى الْحَيِّ الَّذي لايَمُوتُ"
+    }
+  },
+  {
+    "id": "shia-going_to_mosque_13",
+    "transliteration": {
+      "fr": "Allâhumma innî as'aluka bi-anna laka-l-hamdu, lâ Ilâha illâ Anta-l-Mannân-u, Badî'-us-samâwâti wa-l-ardhi, Thû-l-Jalâli wa-l-Ikrâm-i, an tuçalliy-a 'alâ Muhammadin wa Âle Muhammadin, wa an taj'ala lî mimmâ anâ fîhi farajan wa makhrajan"
+    },
+    "active": true,
+    "order": 13,
+    "context": "going_to_mosque_shia",
+    "source_book": "Ziyârât et prières des jours",
+    "reference": "Du'â' du Prophète Yûsuf (Joseph) – Imam al-Sâdiq (p)",
+    "text": {
+      "fr": "O Allah ! Je Te demande, Toi à Qui reviennent les Louanges, Toi en dehors de Qui il n'y a de Dieu que Toi, le Créateur des cieux et de la terre, Maître de Majesté et de Noblesse, de prier sur Muhammad et sur les membres de la Famille de Muhammad, et de me sortir et de me délivrer de ma situation difficile",
+      "ar": "اَللّهُمَّ اِنّي اَسْئَلُكَ بِاَنَّ لَكَ الْحَمْدَ لا اِلهَ اِلاّ اَنْتَ الْمَنّانُ بَديعُ السَّمواتِ وَالاَْرْضِ ذُوالْجَلالِ وَالاِْكْرامِ اَنْ تُصَلِّيَ عَلى مُحَمَّدٍ وَ آلِ مُحَمَّدٍ وَ اَنْ تَجْعَلَ لي مِمّا اَنَا فيهِ فَرَجَاً وَ مَخْرَجَاً"
+    }
+  },
+  {
+    "id": "shia-going_to_mosque_2",
+    "reference": "La Prière du Samedi – Imam al-Hassan al-'Askari (p)",
+    "order": 2,
+    "text": {
+      "ar": "",
+      "fr": "Quiconque accomplit le samedi quatre rak'ah de prière et qu'il récite dans chacune d'elles les sourates (chapitres) al-Fâtihah, al-Tawhîd, ainsi que Âyat al-Kursî, Allah - Il est Puissant et Sublime- l'inscrit dans la position des prophètes, des martyrs et des serviteurs pieux. Quelle bonne compagnie !"
+    },
+    "context": "going_to_mosque_shia",
+    "active": true,
+    "source_book": "Ziyârât et prières des jours",
+    "transliteration": {
+      "fr": ""
+    }
+  },
+  {
+    "id": "shia-going_to_mosque_3",
+    "source_book": "Ziyârât et prières des jours",
+    "text": {
+      "fr": "Quiconque accomplit le dimanche quatre rak'ah de prière et qu'il lit dans chacune d'elles les sourates al-Fâtihah, Tabârak (al-Mulk, No. 67), Allah lui accordera au Paradis la maison qu'il choisirait",
+      "ar": ""
+    },
+    "transliteration": {
+      "fr": ""
+    },
+    "reference": "La Prière du Dimanche – Imam al-Hassan al-Askari (p)",
+    "active": true,
+    "context": "going_to_mosque_shia",
+    "order": 3
+  },
+  {
+    "id": "shia-going_to_mosque_4",
+    "active": true,
+    "context": "going_to_mosque_shia",
+    "transliteration": {
+      "fr": ""
+    },
+    "source_book": "Ziyârât et prières des jours",
+    "text": {
+      "fr": "Quiconque accomplit le lundi dix rak'ah de prière et qu'il récite dans chacune d'elles, la sourate al-Fâtihah et 11fois la sourate al-Tawhîd, Allah fera du jour de vendredi une source lumineuse qui illumine ce jour-là tellement le lieu de sa prière que toutes les créatures d'Allah l'en envieraient",
+      "ar": ""
+    },
+    "reference": "La Prière du Lundi – Imam al-Hassan al-Askari (p)",
+    "order": 4
+  },
+  {
+    "id": "shia-going_to_mosque_5",
+    "source_book": "Ziyârât et prières des jours",
+    "reference": "La Prière du Mardi – Imam al-Hasan al-Askari (p)",
+    "active": true,
+    "context": "going_to_mosque_shia",
+    "transliteration": {
+      "fr": ""
+    },
+    "order": 5,
+    "text": {
+      "fr": "Quiconque accomplit le mardi six rak'ah de prière et qu'il récite dans chacune d'elles la sourate al-Hamd, le verset de \"Âman-ar-rasûlu\" et la sourate al-Zalzalah (chapitre 99), Allah absout ses péchés jusqu'à ce qu'il en soit aussi purifié que le jour où sa mère l'a mis au monde",
+      "ar": ""
+    }
+  },
+  {
+    "id": "shia-going_to_mosque_6",
+    "transliteration": {
+      "fr": ""
+    },
+    "text": {
+      "ar": "",
+      "fr": "Quiconque accomplit le mercredi quatre rak'ah de prière et qu'il récite dans chacune d'elles les sourates al-Hamd, al-Ikhlâç et al-Qadr, Allah lui pardonnera tous ses péchés et le mariera à une houri aux grands yeux"
+    },
+    "order": 6,
+    "source_book": "Ziyârât et prières des jours",
+    "context": "going_to_mosque_shia",
+    "active": true,
+    "reference": "La Prière du Mercredi – Imam al-Hasan al-Askari (p)"
+  },
+  {
+    "id": "shia-going_to_mosque_7",
+    "reference": "La Prière du Jeudi – Imam al-Hasan al-Askari (p)",
+    "source_book": "Ziyârât et prières des jours",
+    "context": "going_to_mosque_shia",
+    "transliteration": {
+      "fr": ""
+    },
+    "text": {
+      "ar": "",
+      "fr": "Quiconque accomplit le jeudi 10 rak'ah de prière comprenant chacune la lecture de la sourate al-Fâtihâh (une fois) et la sourate al-Tawhîd (11 fois), les Anges lui diront: \"Demande ce que tu voudrais, tu l'auras\""
+    },
+    "order": 7,
+    "active": true
+  },
+  {
+    "id": "shia-going_to_mosque_8",
+    "order": 8,
+    "text": {
+      "fr": "Quiconque accomplit le vendredi 4 rak'ah de prière comprenant chacune la lecture des sourates al-Fâtihâh, al-Mulk (chapitre 67) et Hâ' Mîm al-Sajdah, Allah le fera entrer dans Son Paradis, acceptera son intercession en faveur des membres de sa famille, lui évitera la pression de la tombe et la terreur du Jour de la Résurrection",
+      "ar": ""
+    },
+    "reference": "La Prière du Vendredi – Imam al-Hasan al-Askari (p)",
+    "active": true,
+    "context": "going_to_mosque_shia",
+    "source_book": "Ziyârât et prières des jours",
+    "transliteration": {
+      "fr": ""
+    }
+  },
+  {
+    "id": "shia-going_to_mosque_9",
+    "transliteration": {
+      "fr": "Bism-illâhi wa bi-llâhi tawakkaltu 'alâ-llâhi"
+    },
+    "active": true,
+    "context": "going_to_mosque_shia",
+    "reference": "Du'â' en sortant de la maison – Imam al-Sajjâd (p)",
+    "source_book": "Ziyârât et prières des jours",
+    "text": {
+      "fr": "Au Nom d'Allah et par Allah, je me suis confié à Allah",
+      "ar": "بِسْم اللَّه وبِاللّه تَوَكَّلْتُ على اللَّه"
+    },
+    "order": 9
+  },
+  {
+    "id": "soHcHeoNPc2RBV48ag2w",
+    "title": "Pour entrer au Paradis",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": "اللّهـمَّ أَنْتَ رَبِّـي لا إلهَ إلاّ أَنْتَ ، خَلَقْتَنـي وَأَنا عَبْـدُك ، وَأَنا عَلـى عَهْـدِكَ وَوَعْـدِكَ ما اسْتَـطَعْـت ، أَعـوذُبِكَ مِنْ شَـرِّ ما صَنَـعْت ، أَبـوءُ لَـكَ بِنِعْـمَتِـكَ عَلَـيَّ وَأَبـوءُ بِذَنْـبي فَاغْفـِرْ لي فَإِنَّـهُ لا يَغْـفِرُ الذُّنـوبَ إِلاّ أَنْتَ",
+      "fr": "« Ô Seigneur ! Tu es mon Dieu. Il n’y a d’autre divinité que Toi. Tu m’as créé et je suis ton esclave, je me conforme autant que je peux à mon engagement et à ma promesse vis-à-vis de Toi. Je me mets sous Ta protection contre le mal que j’ai commis. Je reconnais Ton bienfait à mon égard et je reconnais mon péché. Pardonne-moi car Il n’y a que Toi qui pardonne les péchés. »"
+    },
+    "transliteration": {
+      "fr": "Allâhumma anta rabbî, lâ ilâha illâ anta. Khalaqtanî wa anâ ‘abduka, wa anâ ‘alâ ‘ahdika wa wa’dika mâ stata’tu. A’ûdhu bika min sharri mâ sana’tu. Abû’u laka bi-ni’matika ‘alayya wa abû’u bi-dhanbî. Fa-ghfir lî fa-innahu lâ yaghfiru dh-dhunûba illâ ant.*"
+    },
+    "reference": "La citadelle du Musulman\nLe Prophete (SAWS) a dit: « Celui qui prononce cette invocation le soir avec conviction et meurt avant le lever du jour entrera au paradis de même que celui qui la prononce le jour et meurt avant le coucher du soleil » (Rapporté Par Al Boukhari)",
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses"
+  },
+  {
+    "id": "swpz4BSs3eU4mwICn303",
+    "context": "entering_mosque",
+    "order": 2,
+    "text": {
+      "ar": "بِسْمِ اللهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ.",
+      "fr": "Au nom d’Allah, que la prière et la paix soient sur le Messager d’Allah. Ô Allah, ouvre pour moi les portes de Ta miséricorde."
+    },
+    "transliteration": {
+      "fr": "Bismillâh, waṣ‑ṣalâtu wa‑s‑salâmu ‘alâ Rasûlillâh, Allahumma iftaḥ lî abwâba raḥmatik."
+    },
+    "reference": "Hadith – étiquette d’entrée dans la mosquée",
+    "active": true,
+    "category": "general",
+    "subCategory": "duas_diverses"
+  },
+  {
+    "id": "tK6TnZtBs3A5YDfOoeIL",
+    "context": "leaving_mosque",
+    "order": 2,
+    "text": {
+      "ar": "بِسْمِ اللهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ.",
+      "fr": "Au nom d’Allah, que la prière et la paix soient sur le Messager d’Allah. Ô Allah, je Te demande Ta faveur."
+    },
+    "transliteration": {
+      "fr": "Bismillâh, waṣ‑ṣalâtu wa‑s‑salâmu ‘alâ Rasûlillâh, Allahumma innî as’aluka min faḍlik."
+    },
+    "reference": "Rapports sur l’étiquette de sortie de la mosquée",
+    "active": true
+  },
+  {
+    "id": "tUyLwqmsWbyfWckQiJCu",
+    "title": "En visitant le cimetière",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Que le salut soit sur vous, habitant de ces demeures, croyants et musulmans. Nous allons, si Allah veut, certainement vous rejoindre. [qu'Allah accorde Sa grâce à ceux qui sont morts avant nous et à ceux qui vont les suivre.] Je demande à Allah pour nous et pour vous le salut."
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "uPp0jg5YXm3AjZRaU1jd",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 8,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ ارْزُقْني فيهِ رَحْمَةَ الاَْيْتامِ، وَاِطْعامَ اَلطَّعامِ، وَاِفْشاءَ السَّلامِ، وَصُحْبَةَ الْكِرامِ، بِطَولِكَ يا مَلْجَاَ الاْمِلينَ.",
+      "fr": "O Allah, pourvois-moi, en ce mois, de la faveur d'être bon envers les orphelins, généreux envers les affamés, répandeur de la paix et compagnon des vertueux, par Ta bienveillance, o Refuge de ceux qui espèrent."
+    },
+    "transliteration": {
+      "fr": "Allâhumma-rzuqnî fîhi rahmat-il-aytâmi, wa it'âm-it-ta'âmi, wa ifchâ'-is-salâmi, wa çuhbat-il-kirâmi, bi-Tawlika, yâ Malja'-al-âmilîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 8",
+    "active": true
+  },
+  {
+    "id": "uRMIatDIljtZcaIod2jp",
+    "title": "Hadit Nawawi : doute",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "D’après Abou Muhammad Al-Hassan ibn ‘Alî Ibn Abî Tâlib, le petit-fils du Messager d’Allah (ﷺ) et son protégé (Qu’Allah l’agrée) a dit : « J’ai retenu cette parole du Messager d’Allah (ﷺ) : « Laisse ce qui te plonge dans le doute  pour ce qui ne t’y plonge pas ». »\n(Hadith n°11/42, 40 Hadith Nawawi, Rapporté par At-Tirmidhî n°2520 et An-Nassâ’î. At-Tirmidhî dit que c’est un hadith Hassan Sahîh.)"
+    },
+    "transliteration": {
+      "fr": null
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "uYVzoRKR9dIvsseV6T2X",
+    "title": "Douaa du soir",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "« C’est en Ton nom, Ô Allah, que je meurs et que je vis. »"
+    },
+    "transliteration": {
+      "fr": "Bi-smika-llâhoumma amûtu wa ahyâ."
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "vbx6qH84YoqkNdvLWWBd",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 28,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ وَفِّرْ حَظّي فيهِ مِنَ النَّوافِلِ، وَاَكْرِمْني فيهِ بِاِحْضارِ الْمَسائِلِ، وَقَرِّبْ فيهِ وَسيلَتي اِلَيْكَ مِنْ بَيْنِ الْوَسائِلِ، يا مَنْ لا يَشْغَلُهُ اِلْحـاحُ الْمُلِحّينَ.",
+      "fr": "O Allah, accorde-moi, en ce mois, la chance d'accomplir les actes surérogatoires, favorise-m'y d'une présence de cœur concernant l'accomplissement de mes actes de piété, trouve-moi un raccourci parmi les voies qui mènent vers Toi, o Toi, Celui Qui n'est jamais rendu indisponible par l'insistance des solliciteurs."
+    },
+    "transliteration": {
+      "fr": "Allaâhumma waffir hadh-dhî fîhi min-an-nawâfili, wa akrimni fîhi bi-ikhçâr-il-masâ'ili, wa qarrib fîhi wasîlati ilayka min bayna-l-wasâ'ili, yâ man lâ yach-ghaluhu ilhâh-al-mulihhîn-a"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 28",
+    "active": true
+  },
+  {
+    "id": "w9Seabs4a7JclGBSNUPe",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 4,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ قَوِّني فيهِ عَلى اِقامَةِ اَمْرِكَ، وَاَذِقْني فيهِ حَلاوَةَ ذِكْرِكَ، وَاَوْزِعْني فيهِ لاَِداءِ شُكْرِكَ بِكَرَمِكَ، وَاحْفَظْني فيهِ بِحِفْظِكَ وَسَتْرِكَ، يا اَبْصَرَ النّاظِرينَ.",
+      "fr": "O Allah, donne-moi la force d'observer Tes ordres, en ce mois. Fais-moi apprécier, en ce mois, Ton invocation. Encourage-moi, par Ta Générosité, à Te remercier, en ce mois. Gardes-moi, en ce mois, sous Ta protection et sous Ton Voile ; O Toi, le plus Perspicace des voyants."
+    },
+    "transliteration": {
+      "fr": "Bismillâh-ir-Rahmân-ir-Rahîm. Allâhumma qawwinî fîhi 'alâ iqâmati amrika, wa athiqnî fîhi halâwati thikrika, wa awzi'nî fîhi li-adâ'i chukraka bi-Karamika, wa ahfidhnî fîhi bi-Hif-dhika wa Sitrika yâ Abçar-an-nâdhirîn"
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 4",
+    "active": true
+  },
+  {
+    "id": "wQUhFqSRBYZtbifhNAdJ",
+    "context": "leaving_mosque",
+    "order": 2,
+    "text": {
+      "ar": "بِسْمِ اللهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ.",
+      "fr": "Au nom d’Allah, que la prière et la paix soient sur le Messager d’Allah. Ô Allah, je Te demande Ta faveur."
+    },
+    "transliteration": {
+      "fr": "Bismillâh, waṣ‑ṣalâtu wa‑s‑salâmu ‘alâ Rasûlillâh, Allahumma innî as’aluka min faḍlik."
+    },
+    "reference": "Hadith – étiquette de sortie de la mosquée",
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "ramadan"
+  },
+  {
+    "id": "xFZ2xyg64DLLYslftAwD",
+    "context": "leaving_mosque",
+    "order": 2,
+    "text": {
+      "ar": "بِسْمِ اللهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ.",
+      "fr": "Au nom d’Allah, que la prière et la paix soient sur le Messager d’Allah. Ô Allah, je Te demande Ta faveur."
+    },
+    "transliteration": {
+      "fr": "Bismillâh, waṣ‑ṣalâtu wa‑s‑salâmu ‘alâ Rasûlillâh, Allahumma innî as’aluka min faḍlik."
+    },
+    "reference": "Rapports sur l’étiquette de sortie de la mosquée",
+    "active": true
+  },
+  {
+    "id": "xRZKJnxtBJyO3t9jvptc",
+    "context": "entering_mosque",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ.",
+      "fr": "Ô Allah, ouvre pour moi les portes de Ta miséricorde."
+    },
+    "transliteration": {
+      "fr": "Allahumma iftaḥ lî abwâba raḥmatik."
+    },
+    "reference": "Hadith – invocation en entrant dans la mosquée",
+    "active": true,
+    "category": "jafarite",
+    "subCategory": "ramadan"
+  },
+  {
+    "id": "z2l18QahKrnw0ZEl4rpJ",
+    "title": "Douaa mariage",
+    "context": "duas_diverses",
+    "order": 1,
+    "text": {
+      "ar": null,
+      "fr": "Qu’Allah te bénisse, qu’il mette la bénédiction sur toi et qu’il vous rassemble tous les deux dans le bien."
+    },
+    "transliteration": {
+      "fr": "Baraka Allahou Laka Wa Baraka ‘Alayka Wa Jama’a Baynakouma Fi kheyr"
+    },
+    "reference": null,
+    "active": true,
+    "category": "sunnite",
+    "subCategory": "duas_diverses",
+    "share": true
+  },
+  {
+    "id": "z2lzC5YbFevjU48f2Bw7",
+    "context": "leaving_mosque",
+    "order": 1,
+    "text": {
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ.",
+      "fr": "Ô Allah, je Te demande Ta faveur."
+    },
+    "transliteration": {
+      "fr": "Allahumma innî as’aluka min faḍlik."
+    },
+    "reference": "Sahih Muslim 713 – invocation en quittant la mosquée",
+    "active": true
+  },
+  {
+    "id": "zSq93Y6uXcs3NVg6LoHS",
+    "context": "ramadan_daily",
+    "school": "shia",
+    "ramadan_day": 26,
+    "source_book": "Anthologie des Clés du Paradis (Mafatih al-Jinan)",
+    "order": 1,
+    "text": {
+      "ar": "اَللّـهُمَّ اجْعَلْ سَعْيي فيهِ مَشْكُوراً، وَذَنْبي فيهِ مَغْفُوراً وَعَمَلي فيهِ مَقْبُولاً، وَعَيْبي فيهِ مَسْتُوراً، يا اَسْمَعَ السّامِعينَ.",
+      "fr": "O Allah, fais que mes efforts soient, en ce mois, récompensés, mon péché absous, mes actes de piété acceptés et mon défaut couvert, o le plus Entendant des entendants."
+    },
+    "transliteration": {
+      "fr": "Allâhumma-j'al sa'yî fîhi mach-kûran, wa thanbî fîhi magh-fûran, wa 'amalî fîhi maqbûlan, wa 'aybî fîhi mastûran, yâ Asma'a-s-sâmi'în-a."
+    },
+    "reference": "Invocation quotidienne du mois de Ramadhân, jour 26",
+    "active": true
+  }
+]

@@ -1,19 +1,26 @@
-module.exports = function (api) {
-  api.cache(true);
-  return {
-    presets: ["babel-preset-expo"],
-    plugins: [
-      [
-        "module:react-native-dotenv",
-        {
-          moduleName: "@env",
-          path: ".env",
-          blacklist: null,
-          whitelist: null,
-          safe: false,
-          allowUndefined: true,
+// babel.config.js
+module.exports = {
+  presets: [
+    "babel-preset-expo",
+  ],
+  plugins: [
+    "react-native-reanimated/plugin",
+    [
+      "module-resolver",
+      {
+        alias: {
+          "@utils": "./scripts/utils",
+          "@models": "./scripts/types",
+          "@/components": "./app/components",
+          "@/hooks": "./hooks",
+          "@/constants": "./app/constants",
+          "@/firebaseConfig": "./firebaseConfig.js",
+          "@scripts": "./scripts",
+          "@": "./",
         },
-      ],
+        root: ["./scripts"],
+        extensions: [".ts", ".tsx", ".js", ".jsx"],
+      },
     ],
-  };
+  ],
 };

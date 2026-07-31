@@ -1,15 +1,33 @@
 import React from "react";
-import { View, StyleSheet } from "react-native";
-import { Slot } from "expo-router";
+import { Stack } from "expo-router";
 
 export default function AdminLayout() {
   return (
-    <View style={styles.container}>
-      <Slot />
-    </View>
+    <Stack>
+      <Stack.Screen
+        name="calendars"
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="ramadan-start"
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="ramadan-calendar-shia"
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="ramadan-calendar-sunnite"
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="month-calendar-shia"
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="month-calendar-sunni"
+        options={{ headerShown: false }}
+      />
+    </Stack>
   );
 }
-
-const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#fff", padding: 20 },
-});
