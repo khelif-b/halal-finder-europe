@@ -5,7 +5,8 @@ export default {
     scheme: "halalvibe",
 
     // Version marketing (visible sur les stores)
-    version: "1.2.8",
+    // ↑ à mettre à la nouvelle version visible sur App Store / Play Store
+    version: "1.2.9",
 
     orientation: "portrait",
     platforms: ["ios", "android", "web"],
@@ -23,8 +24,8 @@ export default {
       supportsTablet: true,
       googleServicesFile: "./GoogleService-Info.plist",
       bundleIdentifier: "com.kbeghri.halalfinder",
-      // Numéro de build iOS incrémenté
-      buildNumber: "30",
+      // Numéro de build iOS incrémenté (string, doit augmenter)
+      buildNumber: "31",
       sound: true,
       infoPlist: {
         NSLocationWhenInUseUsageDescription:
@@ -35,8 +36,8 @@ export default {
 
     android: {
       package: "com.kbeghri.halalfinder.android",
-      // versionCode incrémenté
-      versionCode: 47,
+      // versionCode incrémenté (entier, doit toujours augmenter)
+      versionCode: 48,
       adaptiveIcon: {
         foregroundImage: "./app/logo.jpg",
         backgroundColor: "#FFE082",
