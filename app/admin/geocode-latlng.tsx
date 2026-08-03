@@ -1,4 +1,3 @@
-// app/admin/geocode-latlng.tsx
 import React, { useEffect, useMemo, useState } from "react";
 import {
   View,
@@ -11,12 +10,7 @@ import {
   Alert,
 } from "react-native";
 import { useRouter } from "expo-router";
-import {
-  collection,
-  getDocs,
-  doc,
-  updateDoc,
-} from "firebase/firestore";
+import { collection, getDocs, doc, updateDoc } from "firebase/firestore";
 import { db } from "@/firebaseConfig";
 
 type PlaceKind = "mosquee" | "restaurant";
@@ -39,31 +33,41 @@ type GeocodeResult = {
   formattedAddress?: string | null;
 };
 
-const GOOGLE_GEOCODING_BASE =
-  "https://maps.googleapis.com/maps/api/geocode/json";
+const GOOGLE_GEOCODING_BASE = "https://maps.googleapis.com/maps/api/geocode/json";
 
-const sleep = (ms: number) =>
-  new Promise((resolve) => setTimeout(resolve, ms));
+const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
+
+function cleanPart(value?: string | null): string {
+  return (value ?? "").trim();
+}
+
+function isValidNumber(value: unknown): value is number {
+  return typeof value === "number" && Number.isFinite(value);
+}
 
 function buildAddress(place: MissingPlace): string {
   const parts = [
-    place.adresse?.trim(),
-    place.code_postal?.trim(),
-    place.ville?.trim(),
-    place.pays?.trim() || "France",
-  ].filter(Boolean);
+    cleanPart(place.adresse),
+    cleanPart(place.code_postal),
+    cleanPart(place.ville),
+    cleanPart(place.pays) || "France",
+  ].filter((p) => p.length > 0);
+
   return parts.join(", ");
 }
 
-async function geocodeWithGoogle(
-  address: string
-): Promise<GeocodeResult | null> {
+async function geocodeWithGoogle(address: string): Promise<GeocodeResult | null> {
   const apiKey = process.env.EXPO_PUBLIC_GOOGLE_MAPS_API_KEY;
+
   if (!apiKey) {
     Alert.alert(
       "Erreur clé API",
-      "Clé Google Maps manquante. Ajoutez EXPO_PUBLIC_GOOGLE_MAPS_API_KEY dans .env et redémarrez Expo."
+      "Clé Google Maps manquante. Ajoutez EXPO_PUBLIC_GOOGLE_MAPS_API_KEY dans .env puis redémarrez Expo."
     );
+    return null;
+  }
+
+  if (!address.trim()) {
     return null;
   }
 
@@ -80,19 +84,16 @@ async function geocodeWithGoogle(
       return null;
     }
 
-    if (json.status !== "OK" || !json.results || !json.results.length) {
-      console.log(
-        "Geocoding non OK:",
-        json.status,
-        json.error_message
-      );
+    if (json.status !== "OK" || !Array.isArray(json.results) || json.results.length === 0) {
+      console.log("Geocoding non OK:", json.status, json.error_message, address);
       return null;
     }
 
     const first = json.results[0];
     const loc = first?.geometry?.location;
-    if (!loc || typeof loc.lat !== "number" || typeof loc.lng !== "number") {
-      console.log("Location manquante dans geocoding:", first);
+
+    if (!loc || !isValidNumber(loc.lat) || !isValidNumber(loc.lng)) {
+      console.log("Location manquante dans geocoding:", first, address);
       return null;
     }
 
@@ -114,92 +115,89 @@ export default function AdminGeocodeLatLng() {
   const [running, setRunning] = useState(false);
   const [report, setReport] = useState<string>("");
   const [mosquesMissing, setMosquesMissing] = useState<MissingPlace[]>([]);
-  const [restaurantsMissing, setRestaurantsMissing] = useState<
-    MissingPlace[]
-  >([]);
+  const [restaurantsMissing, setRestaurantsMissing] = useState<MissingPlace[]>([]);
 
   const totalMissing = useMemo(
     () => mosquesMissing.length + restaurantsMissing.length,
-    [mosquesMissing.length, restaurantsMissing.length]
+    [mosquesMissing, restaurantsMissing]
   );
 
+  const loadMissingPlaces = async () => {
+    try {
+      setLoading(true);
+      setReport("");
+
+      const [mosqSnap, restSnap] = await Promise.all([
+        getDocs(collection(db, "mosquees")),
+        getDocs(collection(db, "restaurants")),
+      ]);
+
+      const mosques: MissingPlace[] = [];
+      mosqSnap.forEach((d) => {
+        try {
+          const data = d.data() as any;
+          const lat = data?.latitude;
+          const lng = data?.longitude;
+
+          if (isValidNumber(lat) && isValidNumber(lng)) {
+            return;
+          }
+
+          mosques.push({
+            id: d.id,
+            kind: "mosquee",
+            nom: cleanPart(data?.nom) || cleanPart(data?.name) || "Mosquée",
+            ville: cleanPart(data?.ville) || null,
+            code_postal: cleanPart(data?.code_postal) || null,
+            adresse: cleanPart(data?.adresse) || null,
+            pays: cleanPart(data?.pays) || "France",
+            latitude: isValidNumber(lat) ? lat : null,
+            longitude: isValidNumber(lng) ? lng : null,
+          });
+        } catch (e) {
+          console.error("Erreur parsing mosquee:", d.id, e);
+        }
+      });
+
+      const restaurants: MissingPlace[] = [];
+      restSnap.forEach((d) => {
+        try {
+          const data = d.data() as any;
+          const lat = data?.latitude;
+          const lng = data?.longitude;
+
+          if (isValidNumber(lat) && isValidNumber(lng)) {
+            return;
+          }
+
+          restaurants.push({
+            id: d.id,
+            kind: "restaurant",
+            nom: cleanPart(data?.nom) || cleanPart(data?.name) || "Restaurant",
+            ville: cleanPart(data?.ville) || null,
+            code_postal: cleanPart(data?.code_postal) || null,
+            adresse: cleanPart(data?.adresse) || null,
+            pays: cleanPart(data?.pays) || "France",
+            latitude: isValidNumber(lat) ? lat : null,
+            longitude: isValidNumber(lng) ? lng : null,
+          });
+        } catch (e) {
+          console.error("Erreur parsing restaurant:", d.id, e);
+        }
+      });
+
+      setMosquesMissing(mosques);
+      setRestaurantsMissing(restaurants);
+    } catch (e) {
+      console.error("Erreur chargement geocode:", e);
+      setReport("Erreur lors du chargement des lieux à géocoder.");
+    } finally {
+      setLoading(false);
+    }
+  };
+
   useEffect(() => {
-    const loadMissing = async () => {
-      try {
-        setLoading(true);
-        setReport("");
-
-        const [mosqSnap, restSnap] = await Promise.all([
-          getDocs(collection(db, "mosquees")),
-          getDocs(collection(db, "restaurants")),
-        ]);
-
-        const mosques: MissingPlace[] = [];
-        mosqSnap.forEach((d) => {
-          try {
-            const data = d.data() as any;
-            const lat = data?.latitude;
-            const lng = data?.longitude;
-
-            if (typeof lat === "number" && typeof lng === "number") {
-              // déjà géocodé
-              return;
-            }
-
-            mosques.push({
-              id: d.id,
-              kind: "mosquee",
-              nom: data?.nom || data?.name || "Mosquée",
-              ville: data?.ville ?? null,
-              code_postal: data?.code_postal ?? null,
-              adresse: data?.adresse ?? null,
-              pays: data?.pays ?? "France",
-              latitude: typeof lat === "number" ? lat : null,
-              longitude: typeof lng === "number" ? lng : null,
-            });
-          } catch (e) {
-            console.error("Erreur parsing mosquee:", d.id, e);
-          }
-        });
-
-        const restaurants: MissingPlace[] = [];
-        restSnap.forEach((d) => {
-          try {
-            const data = d.data() as any;
-            const lat = data?.latitude;
-            const lng = data?.longitude;
-
-            if (typeof lat === "number" && typeof lng === "number") {
-              return;
-            }
-
-            restaurants.push({
-              id: d.id,
-              kind: "restaurant",
-              nom: data?.nom || data?.name || "Restaurant",
-              ville: data?.ville ?? null,
-              code_postal: data?.code_postal ?? null,
-              adresse: data?.adresse ?? null,
-              pays: data?.pays ?? "France",
-              latitude: typeof lat === "number" ? lat : null,
-              longitude: typeof lng === "number" ? lng : null,
-            });
-          } catch (e) {
-            console.error("Erreur parsing restaurant:", d.id, e);
-          }
-        });
-
-        setMosquesMissing(mosques);
-        setRestaurantsMissing(restaurants);
-      } catch (e) {
-        console.error("Erreur chargement geocode:", e);
-        setReport("Erreur lors du chargement des lieux à géocoder.");
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    loadMissing();
+    loadMissingPlaces();
   }, []);
 
   const runGeocoding = async () => {
@@ -212,21 +210,20 @@ export default function AdminGeocodeLatLng() {
       let updatedMosques = 0;
       let updatedRestaurants = 0;
       let failed = 0;
+      let skipped = 0;
 
       const processList = async (items: MissingPlace[], kindLabel: string) => {
-        // Pour tester, on peut limiter à quelques éléments.
-        // Si tout est stable, enlève le slice.
-        const toProcess = items; // ou items.slice(0, 20);
-
-        for (const place of toProcess) {
+        for (const place of items) {
           try {
             const address = buildAddress(place);
+
             if (!address.trim()) {
-              failed++;
+              skipped++;
               continue;
             }
 
             const result = await geocodeWithGoogle(address);
+
             if (!result) {
               failed++;
               continue;
@@ -248,7 +245,7 @@ export default function AdminGeocodeLatLng() {
             if (place.kind === "mosquee") updatedMosques++;
             else updatedRestaurants++;
 
-            await sleep(200);
+            await sleep(250);
           } catch (e) {
             console.error(`Erreur géocodage lieu (${kindLabel}):`, e);
             failed++;
@@ -260,64 +257,15 @@ export default function AdminGeocodeLatLng() {
       await processList(restaurantsMissing, "restaurant");
 
       setReport(
-        `Terminé. Mosquées mises à jour: ${updatedMosques}. Restaurants mis à jour: ${updatedRestaurants}. Échecs: ${failed}.`
+        `Terminé. Mosquées mises à jour: ${updatedMosques}. Restaurants mis à jour: ${updatedRestaurants}. Ignorés: ${skipped}. Échecs: ${failed}.`
       );
 
       Alert.alert(
         "Géocodage terminé",
-        `Mosquées: ${updatedMosques}\nRestaurants: ${updatedRestaurants}\nÉchecs: ${failed}`
+        `Mosquées: ${updatedMosques}\nRestaurants: ${updatedRestaurants}\nIgnorés: ${skipped}\nÉchecs: ${failed}`
       );
 
-      // Rafraîchir les listes pour voir ce qui reste sans coordonnées
-      const [mosqSnap, restSnap] = await Promise.all([
-        getDocs(collection(db, "mosquees")),
-        getDocs(collection(db, "restaurants")),
-      ]);
-
-      const mosques: MissingPlace[] = [];
-      mosqSnap.forEach((d) => {
-        try {
-          const data = d.data() as any;
-          const lat = data?.latitude;
-          const lng = data?.longitude;
-          if (typeof lat === "number" && typeof lng === "number") return;
-          mosques.push({
-            id: d.id,
-            kind: "mosquee",
-            nom: data?.nom || data?.name || "Mosquée",
-            ville: data?.ville ?? null,
-            code_postal: data?.code_postal ?? null,
-            adresse: data?.adresse ?? null,
-            pays: data?.pays ?? "France",
-          });
-        } catch (e) {
-          console.error("Erreur parsing mosquee (refresh):", d.id, e);
-        }
-      });
-
-      const restaurants: MissingPlace[] = [];
-      restSnap.forEach((d) => {
-        try {
-          const data = d.data() as any;
-          const lat = data?.latitude;
-          const lng = data?.longitude;
-          if (typeof lat === "number" && typeof lng === "number") return;
-          restaurants.push({
-            id: d.id,
-            kind: "restaurant",
-            nom: data?.nom || data?.name || "Restaurant",
-            ville: data?.ville ?? null,
-            code_postal: data?.code_postal ?? null,
-            adresse: data?.adresse ?? null,
-            pays: data?.pays ?? "France",
-          });
-        } catch (e) {
-          console.error("Erreur parsing restaurant (refresh):", d.id, e);
-        }
-      });
-
-      setMosquesMissing(mosques);
-      setRestaurantsMissing(restaurants);
+      await loadMissingPlaces();
     } catch (e) {
       console.error("Erreur run geocoding:", e);
       setReport("Erreur durant le géocodage.");
@@ -351,15 +299,14 @@ export default function AdminGeocodeLatLng() {
                 Lieux sans coordonnées trouvés : {totalMissing}
               </Text>
               <Text style={styles.summarySubText}>
-                Mosquées : {mosquesMissing.length} — Restaurants :{" "}
-                {restaurantsMissing.length}
+                Mosquées : {mosquesMissing.length} — Restaurants : {restaurantsMissing.length}
               </Text>
             </>
           )}
         </View>
 
         <TouchableOpacity
-          style={[styles.runButton, running && styles.runButtonDisabled]}
+          style={[styles.runButton, (running || loading || totalMissing === 0) && styles.runButtonDisabled]}
           disabled={running || loading || totalMissing === 0}
           onPress={runGeocoding}
         >
@@ -377,7 +324,7 @@ export default function AdminGeocodeLatLng() {
           {mosquesMissing.map((item) => (
             <View key={`m-${item.id}`} style={styles.itemCard}>
               <Text style={styles.itemName}>{item.nom}</Text>
-              <Text style={styles.itemMeta}>{buildAddress(item)}</Text>
+              <Text style={styles.itemMeta}>{buildAddress(item) || "Adresse introuvable"}</Text>
               <Text style={styles.itemMeta}>ID : {item.id}</Text>
             </View>
           ))}
@@ -390,7 +337,7 @@ export default function AdminGeocodeLatLng() {
           {restaurantsMissing.map((item) => (
             <View key={`r-${item.id}`} style={styles.itemCard}>
               <Text style={styles.itemName}>{item.nom}</Text>
-              <Text style={styles.itemMeta}>{buildAddress(item)}</Text>
+              <Text style={styles.itemMeta}>{buildAddress(item) || "Adresse introuvable"}</Text>
               <Text style={styles.itemMeta}>ID : {item.id}</Text>
             </View>
           ))}

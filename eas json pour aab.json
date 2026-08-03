@@ -7,18 +7,27 @@
       "developmentClient": true,
       "distribution": "internal",
       "env": {
-        "ANDROID_GOOGLE_SERVICES_FILE": "@androidGoogleServicesFile"
+        "ANDROID_GOOGLE_SERVICES_FILE": "@androidGoogleServicesFile",
+        "GOOGLE_MAPS_API_KEY": "AIzaSyBKq5DdmbMfe5XKsXTGPGhRGrMs8McvDkU"
       }
     },
     "preview": {
+      "android": {
+        "buildType": "apk"
+      },
       "env": {
-        "ANDROID_GOOGLE_SERVICES_FILE": "@androidGoogleServicesFile"
+        "ANDROID_GOOGLE_SERVICES_FILE": "@androidGoogleServicesFile",
+        "GOOGLE_MAPS_API_KEY": "AIzaSyBKq5DdmbMfe5XKsXTGPGhRGrMs8McvDkU"
       }
     },
     "production": {
+      "android": {
+        "buildType": "app-bundle"
+      },
       "autoIncrement": true,
       "env": {
-        "ANDROID_GOOGLE_SERVICES_FILE": "@androidGoogleServicesFile"
+        "ANDROID_GOOGLE_SERVICES_FILE": "@androidGoogleServicesFile",
+        "GOOGLE_MAPS_API_KEY": "AIzaSyBKq5DdmbMfe5XKsXTGPGhRGrMs8McvDkU"
       }
     }
   },

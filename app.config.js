@@ -4,9 +4,7 @@ export default {
     slug: "halal-finder-eu",
     scheme: "halalvibe",
 
-    // Version marketing (visible sur les stores)
-    // ↑ à mettre à la nouvelle version visible sur App Store / Play Store
-    version: "1.2.9",
+    version: "1.3.0",
 
     orientation: "portrait",
     platforms: ["ios", "android", "web"],
@@ -24,8 +22,7 @@ export default {
       supportsTablet: true,
       googleServicesFile: "./GoogleService-Info.plist",
       bundleIdentifier: "com.kbeghri.halalfinder",
-      // Numéro de build iOS incrémenté (string, doit augmenter)
-      buildNumber: "31",
+      buildNumber: "32",
       sound: true,
       infoPlist: {
         NSLocationWhenInUseUsageDescription:
@@ -36,14 +33,18 @@ export default {
 
     android: {
       package: "com.kbeghri.halalfinder.android",
-      // versionCode incrémenté (entier, doit toujours augmenter)
-      versionCode: 48,
+      versionCode: 49,
       adaptiveIcon: {
         foregroundImage: "./app/logo.jpg",
         backgroundColor: "#FFE082",
       },
       permissions: ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"],
       softwareKeyboardLayoutMode: "pan",
+      config: {
+        googleMaps: {
+          apiKey: "AIzaSyBKq5DdmbMfe5XKsXTGPGhRGrMs8McvDkU",
+        },
+      },
     },
 
     web: {

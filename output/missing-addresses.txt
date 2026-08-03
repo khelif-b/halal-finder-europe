@@ -1,0 +1,11 @@
+=== LIEUX AVEC ADRESSE INCOMPLETE ===
+
+MOSQUÉES
+Aucune mosquée avec adresse incomplète.
+
+RESTAURANTS
+Aucun restaurant avec adresse incomplète.
+
+=== RÉSUMÉ ===
+Mosquées: total=2451, déjà géocodées=2451, adresse vide=0, mises à jour=0, échecs=0
+Restaurants: total=3862, déjà géocodés=3860, adresse vide=0, mises à jour=2, échecs=0

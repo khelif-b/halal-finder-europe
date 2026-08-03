@@ -13,7 +13,7 @@
     "isolatedModules": true,
     "noEmit": true,
     "jsx": "react-native",
-    "types": ["react", "react-native"],
+    "types": ["react", "react-native", "node"],
     "ignoreDeprecations": "6.0",
     "paths": {
       "@/components/*": ["./app/components/*"],
