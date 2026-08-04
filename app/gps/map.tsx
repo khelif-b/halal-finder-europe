@@ -224,11 +224,7 @@ export default function GpsMapScreen() {
             <Text style={styles.backText}>◀ Retour</Text>
           </TouchableOpacity>
           <Text style={styles.title}>Navigation GPS</Text>
-          <TouchableOpacity
-            onPress={() => setShowRefreshPanel((v) => !v)}
-            style={styles.topRight}
-            activeOpacity={0.8}
-          >
+          <TouchableOpacity onPress={() => setShowRefreshPanel((v) => !v)} style={styles.topRight} activeOpacity={0.8}>
             <Text style={styles.topRightText}>↺</Text>
           </TouchableOpacity>
         </View>
@@ -303,11 +299,7 @@ export default function GpsMapScreen() {
           </TouchableOpacity>
 
           <View style={styles.refreshWrap}>
-            <TouchableOpacity
-              style={styles.refreshBtn}
-              onPress={() => fetchRoute()}
-              activeOpacity={0.85}
-            >
+            <TouchableOpacity style={styles.refreshBtn} onPress={() => fetchRoute()} activeOpacity={0.85}>
               <Text style={styles.refreshIcon}>{showRefreshPanel ? "✖" : "↺"}</Text>
             </TouchableOpacity>
           </View>
@@ -329,17 +321,12 @@ export default function GpsMapScreen() {
                     onPress={() => askSwitchDestination(poi)}
                     activeOpacity={0.85}
                   >
-                    <Image
-                      source={poi.type === "restaurant" ? restaurantIcon : mosqueIcon}
-                      style={styles.nearbyIcon}
-                    />
+                    <Image source={poi.type === "restaurant" ? restaurantIcon : mosqueIcon} style={styles.nearbyIcon} />
                     <View style={styles.nearbyTextContainer}>
                       <Text style={styles.nearbyName} numberOfLines={1}>
                         {poi.name}
                       </Text>
-                      <Text style={styles.nearbyDistance}>
-                        {poi.distance?.toFixed(1)} km
-                      </Text>
+                      <Text style={styles.nearbyDistance}>{poi.distance?.toFixed(1)} km</Text>
                     </View>
                   </TouchableOpacity>
                 ))}
@@ -392,16 +379,8 @@ const styles = StyleSheet.create({
     fontWeight: "900",
     transform: [{ translateY: -1 }],
   },
-  mosqueImg: {
-    width: 34,
-    height: 34,
-    resizeMode: "contain",
-  },
-  restaurantImg: {
-    width: 34,
-    height: 34,
-    resizeMode: "contain",
-  },
+  mosqueImg: { width: 34, height: 34, resizeMode: "contain" },
+  restaurantImg: { width: 34, height: 34, resizeMode: "contain" },
   recenterBtn: {
     position: "absolute",
     top: 14,

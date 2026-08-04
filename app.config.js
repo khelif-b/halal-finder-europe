@@ -1,10 +1,12 @@
+import "dotenv/config";
+
 export default {
   expo: {
     name: "Halal Vibe",
     slug: "halal-finder-eu",
     scheme: "halalvibe",
 
-    version: "1.3.0",
+    version: "1.3.1",
 
     orientation: "portrait",
     platforms: ["ios", "android", "web"],
@@ -22,7 +24,7 @@ export default {
       supportsTablet: true,
       googleServicesFile: "./GoogleService-Info.plist",
       bundleIdentifier: "com.kbeghri.halalfinder",
-      buildNumber: "32",
+      buildNumber: "33",
       sound: true,
       infoPlist: {
         NSLocationWhenInUseUsageDescription:
@@ -33,7 +35,7 @@ export default {
 
     android: {
       package: "com.kbeghri.halalfinder.android",
-      versionCode: 49,
+      versionCode: 50,
       adaptiveIcon: {
         foregroundImage: "./app/logo.jpg",
         backgroundColor: "#FFE082",
@@ -42,22 +44,21 @@ export default {
       softwareKeyboardLayoutMode: "pan",
       config: {
         googleMaps: {
-          apiKey: "AIzaSyBKq5DdmbMfe5XKsXTGPGhRGrMs8McvDkU",
+          apiKey: process.env.EXPO_PUBLIC_GOOGLE_MAPS_API_KEY_ANDROID,
         },
       },
     },
 
     web: {
       favicon: "./app/logo.jpg",
-      firebase: {
-        vapidKey: "brUytN3NYf-fGeuwqzSkJOIzRar8rrDE3EWcp53Ms2E",
-      },
     },
 
     extra: {
       eas: {
         projectId: "dad7eb5a-194c-4707-8a1c-a65b67a27a75",
       },
+      googleMapsApiKeyIos: process.env.EXPO_PUBLIC_GOOGLE_MAPS_API_KEY,
+      googleMapsApiKeyAndroid: process.env.EXPO_PUBLIC_GOOGLE_MAPS_API_KEY_ANDROID,
     },
 
     owner: "khelif",
