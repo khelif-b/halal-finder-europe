@@ -76,7 +76,10 @@ export default function GpsSetupScreen() {
               longitude: typeof x.longitude === "number" ? x.longitude : undefined,
             } as OptionItem;
           })
-          .filter((x): x is OptionItem => Boolean(x.latitude) && Boolean(x.longitude));
+          .filter(
+            (x): x is OptionItem =>
+              typeof x.latitude === "number" && typeof x.longitude === "number"
+          );
 
         const restos = rSnap.docs
           .map((d) => {
@@ -89,7 +92,10 @@ export default function GpsSetupScreen() {
               longitude: typeof x.longitude === "number" ? x.longitude : undefined,
             } as OptionItem;
           })
-          .filter((x): x is OptionItem => Boolean(x.latitude) && Boolean(x.longitude));
+          .filter(
+            (x): x is OptionItem =>
+              typeof x.latitude === "number" && typeof x.longitude === "number"
+          );
 
         const merged = [...mosques, ...restos];
         setFirebaseOptions(merged);

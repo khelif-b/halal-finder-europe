@@ -7,8 +7,9 @@ import {
   Image,
   TouchableOpacity,
   ScrollView,
+  Platform,
 } from "react-native";
-import MapView, { Marker, Region } from "react-native-maps";
+import MapView, { Marker, Region, PROVIDER_GOOGLE } from "react-native-maps";
 import * as Location from "expo-location";
 import { collection, getDocs } from "firebase/firestore";
 import { db } from "@/firebaseConfig";
@@ -97,7 +98,9 @@ export default function CarteRestosMosqueesScreen() {
         .sort((a, b) => (a.distance ?? 0) - (b.distance ?? 0))
         .slice(0, maxPerType);
 
-      setNearbyPois([...restos, ...mosques].sort((a, b) => (a.distance ?? 0) - (b.distance ?? 0)));
+      setNearbyPois(
+        [...restos, ...mosques].sort((a, b) => (a.distance ?? 0) - (b.distance ?? 0))
+      );
     },
     []
   );
@@ -321,6 +324,7 @@ export default function CarteRestosMosqueesScreen() {
           <MapView
             ref={mapRef}
             style={styles.map}
+            provider={Platform.OS === "android" ? PROVIDER_GOOGLE : undefined}
             initialRegion={initialRegion}
             onMapReady={() => setMapReady(true)}
             onRegionChangeComplete={handleRegionChangeComplete}
@@ -349,8 +353,12 @@ export default function CarteRestosMosqueesScreen() {
                   const baseParams = {
                     fromLat: String(currentRegion?.latitude ?? initialRegion.latitude),
                     fromLng: String(currentRegion?.longitude ?? initialRegion.longitude),
-                    fromLatDelta: String(currentRegion?.latitudeDelta ?? initialRegion.latitudeDelta),
-                    fromLngDelta: String(currentRegion?.longitudeDelta ?? initialRegion.longitudeDelta),
+                    fromLatDelta: String(
+                      currentRegion?.latitudeDelta ?? initialRegion.latitudeDelta
+                    ),
+                    fromLngDelta: String(
+                      currentRegion?.longitudeDelta ?? initialRegion.longitudeDelta
+                    ),
                   };
 
                   if (poi.type === "restaurant") {
@@ -392,8 +400,12 @@ export default function CarteRestosMosqueesScreen() {
                       const baseParams = {
                         fromLat: String(currentRegion?.latitude ?? initialRegion.latitude),
                         fromLng: String(currentRegion?.longitude ?? initialRegion.longitude),
-                        fromLatDelta: String(currentRegion?.latitudeDelta ?? initialRegion.latitudeDelta),
-                        fromLngDelta: String(currentRegion?.longitudeDelta ?? initialRegion.longitudeDelta),
+                        fromLatDelta: String(
+                          currentRegion?.latitudeDelta ?? initialRegion.latitudeDelta
+                        ),
+                        fromLngDelta: String(
+                          currentRegion?.longitudeDelta ?? initialRegion.longitudeDelta
+                        ),
                       };
 
                       router.push({
