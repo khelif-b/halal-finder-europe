@@ -6,7 +6,7 @@ export default {
     slug: "halal-finder-eu",
     scheme: "halalvibe",
 
-    version: "1.3.1",
+    version: "1.3.2",
 
     orientation: "portrait",
     platforms: ["ios", "android", "web"],
@@ -24,7 +24,7 @@ export default {
       supportsTablet: true,
       googleServicesFile: "./GoogleService-Info.plist",
       bundleIdentifier: "com.kbeghri.halalfinder",
-      buildNumber: "33",
+      buildNumber: "34",
       sound: true,
       infoPlist: {
         NSLocationWhenInUseUsageDescription:
@@ -35,7 +35,7 @@ export default {
 
     android: {
       package: "com.kbeghri.halalfinder.android",
-      versionCode: 50,
+      versionCode: 51,
       adaptiveIcon: {
         foregroundImage: "./app/logo.jpg",
         backgroundColor: "#FFE082",
@@ -85,10 +85,7 @@ export default {
       [
         "expo-notifications",
         {
-          sounds: [
-            "./assets/sounds/adhan.mp3",
-            "./assets/sounds/bip.mp3",
-          ],
+          sounds: ["./assets/sounds/adhan.mp3", "./assets/sounds/bip.mp3"],
         },
       ],
     ],
