@@ -5,9 +5,9 @@ import { Redirect } from "expo-router";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { collection, query, where, getDocs, limit } from "firebase/firestore";
 import { db } from "@/firebaseConfig";
+import { loadAllPois } from "../scripts/poisCache";
 
 const USER_EMAIL_KEY = "user_email";
-// Nouveau flag central
 const HAS_ACCOUNT_KEY = "@hf_has_account";
 
 export default function IndexRedirect() {
@@ -23,19 +23,15 @@ export default function IndexRedirect() {
         const hasAccount = await AsyncStorage.getItem(HAS_ACCOUNT_KEY);
 
         if (hasAccount === "true") {
-          // L'app sait qu'un compte ou un profil existe sur ce téléphone
-          // On laisse l'utilisateur aller à /accueil, mais on peut raffiner avec Firestore ensuite
           const storedEmail = await AsyncStorage.getItem(USER_EMAIL_KEY);
 
           if (!storedEmail || !storedEmail.trim()) {
-            // Il a peut-être choisi "Continuer sans compte" ou compte sans email
             setTarget("/accueil");
             return;
           }
 
           const emailNorm = storedEmail.trim().toLowerCase();
 
-          // Vérification Firestore uniquement pour les comptes avec email
           try {
             const usersRef = collection(db, "users");
             const q = query(
@@ -46,8 +42,6 @@ export default function IndexRedirect() {
             const snap = await getDocs(q);
 
             if (snap.empty) {
-              // L'utilisateur a été supprimé côté admin : on efface l'email,
-              // mais on laisse quand même accéder à l'app
               await AsyncStorage.removeItem(USER_EMAIL_KEY);
               setTarget("/accueil");
               return;
@@ -55,19 +49,16 @@ export default function IndexRedirect() {
 
             const userDoc = snap.docs[0];
             const data = userDoc.data() as any;
-            const status = data.status || "pending"; // "pending" | "approved" | "rejected"
+            const status = data.status || "pending";
 
             if (status === "rejected") {
-              // Refusé → on efface l'email local, mais on ne renvoie pas vers l'inscription
               await AsyncStorage.removeItem(USER_EMAIL_KEY);
               setTarget("/accueil");
             } else {
-              // pending ou approved → accès autorisé à l'app
               setTarget("/accueil");
             }
-          } catch (e) {
+          } catch (e: unknown) {
             console.log("Erreur checkUser Firestore (hasAccount=true):", e);
-            // En cas d'erreur réseau, on laisse l'utilisateur accéder à l'app
             setTarget("/accueil");
           }
 
@@ -77,14 +68,12 @@ export default function IndexRedirect() {
         // 2) Si pas de flag HAS_ACCOUNT_KEY => comportement "première fois"
         const storedEmail = await AsyncStorage.getItem(USER_EMAIL_KEY);
         if (!storedEmail || !storedEmail.trim()) {
-          // Jamais inscrit sur cet appareil
           setTarget("/user-signup");
           return;
         }
 
         const emailNorm = storedEmail.trim().toLowerCase();
 
-        // On vérifie le statut de l'utilisateur dans Firestore
         const usersRef = collection(db, "users");
         const q = query(
           usersRef,
@@ -94,7 +83,6 @@ export default function IndexRedirect() {
         const snap = await getDocs(q);
 
         if (snap.empty) {
-          // Utilisateur supprimé côté admin → on efface aussi côté app
           await AsyncStorage.removeItem(USER_EMAIL_KEY);
           setTarget("/user-signup");
           return;
@@ -105,18 +93,14 @@ export default function IndexRedirect() {
         const status = data.status || "pending";
 
         if (status === "rejected") {
-          // Refusé → on efface l'email local et on renvoie vers inscription
           await AsyncStorage.removeItem(USER_EMAIL_KEY);
           setTarget("/user-signup");
         } else {
-          // pending ou approved → accès autorisé à l'app
-          // On pose aussi le flag HAS_ACCOUNT_KEY pour les prochaines fois
           await AsyncStorage.setItem(HAS_ACCOUNT_KEY, "true");
           setTarget("/accueil");
         }
-      } catch (e) {
+      } catch (e: unknown) {
         console.log("Erreur checkUser index:", e);
-        // En cas d'erreur, on laisse l'utilisateur aller à l'accueil pour ne pas le bloquer
         setTarget("/accueil");
       } finally {
         setInitializing(false);
@@ -124,6 +108,11 @@ export default function IndexRedirect() {
     };
 
     checkUser();
+
+    // Préchargement des POIs en parallèle (ne bloque pas le redirect)
+    loadAllPois().catch((e: unknown) => {
+      console.log("Erreur préchargement POIs:", e);
+    });
   }, []);
 
   if (initializing) {

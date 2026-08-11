@@ -1,7 +1,0 @@
-=== ERREURS DE GEOCODAGE ===
-
-MOSQUÉES
-Aucune erreur.
-
-RESTAURANTS
-Aucune erreur.

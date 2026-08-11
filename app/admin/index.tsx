@@ -26,8 +26,6 @@ import {
 import { db } from "@/firebaseConfig";
 import { isCurrentUserAdmin } from "@scripts/adminAccess";
 
-
-
 import {
   getTodayShiaGregorianEvent,
 } from "../../data/getTodayShiaGregorianEvent";
@@ -653,17 +651,6 @@ export default function AdminHome() {
             Calendriers
           </Text>
         </TouchableOpacity>
-
-        {/* NOUVELLE LIGNE : Geocoding lat/lng */}
-        <TouchableOpacity
-          style={styles.adminButton}
-          onPress={() => router.push("/admin/geocode-latlng")}
-        >
-          <Text style={styles.adminButtonText}>
-            Mettre latitude et longitude aux mosquées et restaurants
-          </Text>
-        </TouchableOpacity>
-        {/* FIN nouvelle ligne */}
 
         <TouchableOpacity
           style={[styles.adminButton, styles.backButton]}

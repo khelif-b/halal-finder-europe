@@ -1,4 +1,6 @@
-import React, { useEffect, useRef, useState, useCallback } from "react";
+// app/gps/carte.tsx
+
+import React, { useEffect, useRef, useState, useCallback, memo } from "react";
 import {
   View,
   Text,
@@ -9,26 +11,38 @@ import {
   ScrollView,
   Platform,
 } from "react-native";
-import MapView, { Marker, Region, PROVIDER_GOOGLE } from "react-native-maps";
+import MapView, { Marker, Region } from "react-native-maps";
 import * as Location from "expo-location";
-import { collection, getDocs } from "firebase/firestore";
-import { db } from "@/firebaseConfig";
 import { useRouter, useLocalSearchParams } from "expo-router";
 import { SafeAreaView, useSafeAreaInsets } from "react-native-safe-area-context";
 import { Ionicons } from "@expo/vector-icons";
+import { loadAllPois, getAllPoisSync, type Poi } from "../../scripts/poisCache";
 
 type LatLng = { latitude: number; longitude: number };
-type Poi = {
-  id: string;
-  name: string;
-  type: "mosque" | "restaurant";
-  latitude: number;
-  longitude: number;
-  distance?: number;
-};
+type PoiWithDistance = Poi & { distance: number };
 
 const mosqueIcon = require("../../assets/marker-mosquee.png");
 const restaurantIcon = require("../../assets/marker-restaurant-halal.png");
+
+const MAX_DISTANCE_KM = 50;
+
+const MapMarker = memo(({ poi, onPress }: { poi: PoiWithDistance; onPress: (p: PoiWithDistance) => void }) => {
+  return (
+    <Marker
+      key={poi.id}
+      coordinate={{ latitude: poi.latitude, longitude: poi.longitude }}
+      onPress={() => onPress(poi)}
+    >
+      <Image
+        source={poi.type === "restaurant" ? restaurantIcon : mosqueIcon}
+        style={styles.poiIcon}
+        resizeMode="contain"
+      />
+    </Marker>
+  );
+});
+
+MapMarker.displayName = "MapMarker";
 
 export default function CarteRestosMosqueesScreen() {
   const router = useRouter();
@@ -40,23 +54,24 @@ export default function CarteRestosMosqueesScreen() {
   const [initialRegion, setInitialRegion] = useState<Region>({
     latitude: 45.764,
     longitude: 4.8357,
-    latitudeDelta: 0.015,
-    longitudeDelta: 0.012,
+    latitudeDelta: Platform.OS === "android" ? 0.05 : 0.015,
+    longitudeDelta: Platform.OS === "android" ? 0.04 : 0.012,
   });
 
   const [currentRegion, setCurrentRegion] = useState<Region | null>(null);
-  const [allPois, setAllPois] = useState<Poi[]>([]);
-  const [nearbyPois, setNearbyPois] = useState<Poi[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [mapReady, setMapReady] = useState(false);
+  const [displayedPois, setDisplayedPois] = useState<PoiWithDistance[]>([]);
+  const [loadingPois, setLoadingPois] = useState(true);
+  const [loadingLoc, setLoadingLoc] = useState(true);
   const [hasCenteredOnce, setHasCenteredOnce] = useState(false);
+  const [hasLoadedPois, setHasLoadedPois] = useState(false);
+  const [refreshing, setRefreshing] = useState(false);
 
   const calculateDistance = (
     lat1: number,
     lon1: number,
     lat2: number,
     lon2: number
-  ) => {
+  ): number => {
     const R = 6371;
     const dLat = ((lat2 - lat1) * Math.PI) / 180;
     const dLon = ((lon2 - lon1) * Math.PI) / 180;
@@ -68,43 +83,39 @@ export default function CarteRestosMosqueesScreen() {
     return R * (2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a)));
   };
 
-  const computeNearbyPois = useCallback(
-    (center: LatLng, all: Poi[], maxPerType: number = 20) => {
-      const restos = all
-        .filter((p) => p.type === "restaurant")
-        .map((p) => ({
-          ...p,
-          distance: calculateDistance(
-            center.latitude,
-            center.longitude,
-            p.latitude,
-            p.longitude
-          ),
-        }))
-        .sort((a, b) => (a.distance ?? 0) - (b.distance ?? 0))
-        .slice(0, maxPerType);
+  const processPois = useCallback((allPois: Poi[], center: LatLng) => {
+    const restos = allPois
+      .filter((p) => p.type === "restaurant")
+      .map((p) => ({
+        ...p,
+        distance: calculateDistance(
+          center.latitude,
+          center.longitude,
+          p.latitude,
+          p.longitude
+        ),
+      }))
+      .filter((p) => p.distance <= MAX_DISTANCE_KM)
+      .sort((a, b) => a.distance - b.distance);
 
-      const mosques = all
-        .filter((p) => p.type === "mosque")
-        .map((p) => ({
-          ...p,
-          distance: calculateDistance(
-            center.latitude,
-            center.longitude,
-            p.latitude,
-            p.longitude
-          ),
-        }))
-        .sort((a, b) => (a.distance ?? 0) - (b.distance ?? 0))
-        .slice(0, maxPerType);
+    const mosques = allPois
+      .filter((p) => p.type === "mosque")
+      .map((p) => ({
+        ...p,
+        distance: calculateDistance(
+          center.latitude,
+          center.longitude,
+          p.latitude,
+          p.longitude
+        ),
+      }))
+      .filter((p) => p.distance <= MAX_DISTANCE_KM)
+      .sort((a, b) => a.distance - b.distance);
 
-      setNearbyPois(
-        [...restos, ...mosques].sort((a, b) => (a.distance ?? 0) - (b.distance ?? 0))
-      );
-    },
-    []
-  );
+    setDisplayedPois([...restos, ...mosques].sort((a, b) => a.distance - b.distance));
+  }, []);
 
+  // 1) Région de retour
   useEffect(() => {
     const restoreLat = Number(params.restoreLat);
     const restoreLng = Number(params.restoreLng);
@@ -120,72 +131,58 @@ export default function CarteRestosMosqueesScreen() {
       const r: Region = {
         latitude: restoreLat,
         longitude: restoreLng,
-        latitudeDelta: restoreLatDelta,
-        longitudeDelta: restoreLngDelta,
+        latitudeDelta: Platform.OS === "android" ? 0.05 : 0.015,
+        longitudeDelta: Platform.OS === "android" ? 0.04 : 0.012,
       };
       setInitialRegion(r);
       setCurrentRegion(r);
       setHasCenteredOnce(true);
-      setTimeout(() => {
-        if (mapReady) {
-          mapRef.current?.animateToRegion(r, 0);
-        }
-      }, 150);
     }
-  }, [params, mapReady]);
+  }, [params]);
 
+  // 2) Localisation
   useEffect(() => {
     let mounted = true;
-
     const timeout = setTimeout(() => {
       if (!mounted) return;
-      setLoading(false);
+      setLoadingLoc(false);
     }, 10000);
 
     (async () => {
       try {
         const { status } = await Location.requestForegroundPermissionsAsync();
         if (!mounted) return;
-
         if (status !== "granted") {
           clearTimeout(timeout);
-          setLoading(false);
+          setLoadingLoc(false);
           return;
         }
-
         const pos = await Location.getCurrentPositionAsync({
           accuracy: Location.Accuracy.Balanced,
         });
-
         if (!mounted) return;
-
         const p: LatLng = {
           latitude: pos.coords.latitude,
           longitude: pos.coords.longitude,
         };
         setUserPos(p);
-
         const reg: Region = {
           latitude: p.latitude,
           longitude: p.longitude,
-          latitudeDelta: 0.015,
-          longitudeDelta: 0.012,
+          latitudeDelta: Platform.OS === "android" ? 0.05 : 0.015,
+          longitudeDelta: Platform.OS === "android" ? 0.04 : 0.012,
         };
-
         if (!hasCenteredOnce) {
           setInitialRegion(reg);
           setCurrentRegion(reg);
           setHasCenteredOnce(true);
-          if (mapReady) {
-            mapRef.current?.animateToRegion(reg, 700);
-          }
         }
-      } catch (e) {
-        console.log("Erreur localisation carte:", e);
+      } catch (err) {
+        console.log("Erreur localisation:", err);
       } finally {
         if (mounted) {
           clearTimeout(timeout);
-          setLoading(false);
+          setLoadingLoc(false);
         }
       }
     })();
@@ -194,89 +191,130 @@ export default function CarteRestosMosqueesScreen() {
       mounted = false;
       clearTimeout(timeout);
     };
-  }, [hasCenteredOnce, mapReady]);
+  }, [hasCenteredOnce]);
 
+  // 3) Chargement POIs
   useEffect(() => {
+    if (hasLoadedPois || !userPos) return;
     let mounted = true;
 
-    (async () => {
-      try {
-        const snapMosques = await getDocs(collection(db, "mosquees"));
-        const snapRestos = await getDocs(collection(db, "restaurants"));
-
-        const mosques: Poi[] = snapMosques.docs
-          .map((d) => {
-            const x: any = d.data();
-            if (typeof x.latitude !== "number" || typeof x.longitude !== "number") return null;
-            return {
-              id: d.id,
-              name: x.name || x.nom || "Mosquée",
-              type: "mosque",
-              latitude: x.latitude,
-              longitude: x.longitude,
-            } as Poi;
-          })
-          .filter(Boolean) as Poi[];
-
-        const restos: Poi[] = snapRestos.docs
-          .map((d) => {
-            const x: any = d.data();
-            if (typeof x.latitude !== "number" || typeof x.longitude !== "number") return null;
-            return {
-              id: d.id,
-              name: x.name || x.nom || "Restaurant halal",
-              type: "restaurant",
-              latitude: x.latitude,
-              longitude: x.longitude,
-            } as Poi;
-          })
-          .filter(Boolean) as Poi[];
-
-        if (!mounted) return;
-        setAllPois([...mosques, ...restos]);
-      } catch (e) {
-        console.log("Erreur chargement POIs carte:", e);
-      } finally {
-        if (mounted) setLoading(false);
+    const loadAndProcess = async () => {
+      const cached = getAllPoisSync();
+      if (cached && cached.length > 0) {
+        if (mounted) {
+          processPois(cached, userPos);
+          setLoadingPois(false);
+          setHasLoadedPois(true);
+        }
+        return;
       }
-    })();
+
+      try {
+        const pois = await loadAllPois();
+        if (!mounted) return;
+        if (pois && pois.length > 0) {
+          processPois(pois, userPos);
+          setHasLoadedPois(true);
+        }
+      } catch (err) {
+        console.log("Erreur chargement POIs:", err);
+        setDisplayedPois([]);
+        setHasLoadedPois(true);
+      } finally {
+        if (mounted) setLoadingPois(false);
+      }
+    };
+
+    loadAndProcess();
 
     return () => {
       mounted = false;
     };
-  }, []);
+  }, [userPos, hasLoadedPois]);
 
-  useEffect(() => {
-    if (!userPos || allPois.length === 0) return;
-    if (hasCenteredOnce) {
-      computeNearbyPois(userPos, allPois, 20);
+  // 4) Rafraîchir
+  const handleRefresh = async () => {
+    if (!userPos) return;
+    setRefreshing(true);
+    try {
+      const allPois = getAllPoisSync() || await loadAllPois();
+      if (allPois && allPois.length > 0) {
+        processPois(allPois, userPos);
+      }
+    } catch (err) {
+      console.log("Erreur refresh:", err);
+    } finally {
+      setRefreshing(false);
     }
-  }, [userPos, allPois, hasCenteredOnce, computeNearbyPois]);
+  };
 
   const handleRegionChangeComplete = (newRegion: Region) => {
     setCurrentRegion(newRegion);
-
-    if (allPois.length === 0) return;
-
-    computeNearbyPois(
-      {
-        latitude: newRegion.latitude,
-        longitude: newRegion.longitude,
-      },
-      allPois,
-      20
-    );
   };
 
-  const topRestaurants = nearbyPois
+  const handleMarkerPress = (poi: PoiWithDistance) => {
+    const regionToRestore = currentRegion ?? initialRegion;
+    if (!regionToRestore) return;
+    const baseParams = {
+      fromLat: String(regionToRestore.latitude),
+      fromLng: String(regionToRestore.longitude),
+      fromLatDelta: String(regionToRestore.latitudeDelta),
+      fromLngDelta: String(regionToRestore.longitudeDelta),
+    };
+    if (poi.type === "restaurant") {
+      router.push({
+        pathname: `/restaurants/${poi.id}`,
+        params: baseParams,
+      } as any);
+    } else {
+      router.push({
+        pathname: `/mosquees/${poi.id}`,
+        params: baseParams,
+      } as any);
+    }
+  };
+
+  const centerForProps = currentRegion || initialRegion;
+  const centerLatLng: LatLng = {
+    latitude: centerForProps.latitude,
+    longitude: centerForProps.longitude,
+  };
+
+  const topRestaurants = displayedPois
     .filter((p) => p.type === "restaurant")
+    .map((p) => ({
+      ...p,
+      distance: calculateDistance(
+        centerLatLng.latitude,
+        centerLatLng.longitude,
+        p.latitude,
+        p.longitude
+      ),
+    }))
+    .sort((a, b) => a.distance - b.distance)
     .slice(0, 2);
 
-  if (loading && !userPos && allPois.length === 0) {
+  const topMosques = displayedPois
+    .filter((p) => p.type === "mosque")
+    .map((p) => ({
+      ...p,
+      distance: calculateDistance(
+        centerLatLng.latitude,
+        centerLatLng.longitude,
+        p.latitude,
+        p.longitude
+      ),
+    }))
+    .sort((a, b) => a.distance - b.distance)
+    .slice(0, 2);
+
+  const isLoading = loadingLoc || loadingPois;
+
+  if (isLoading) {
     return (
       <View style={styles.loading}>
         <ActivityIndicator size="large" color="#379e66" />
-        <Text style={styles.loadingText}>Chargement de la carte…</Text>
+        <Text style={styles.loadingText}>Chargement…</Text>
       </View>
     );
   }
@@ -292,9 +330,7 @@ export default function CarteRestosMosqueesScreen() {
           >
             <Text style={styles.backText}>◀ Retour</Text>
           </TouchableOpacity>
-
-          <Text style={styles.title}>Carte halal</Text>
-
+          <View style={{ flex: 1 }} />
           <View style={{ flexDirection: "row", gap: 6 }}>
             <TouchableOpacity
               style={styles.recenterBtnTop}
@@ -303,19 +339,29 @@ export default function CarteRestosMosqueesScreen() {
                   const r: Region = {
                     latitude: userPos.latitude,
                     longitude: userPos.longitude,
-                    latitudeDelta: 0.015,
-                    longitudeDelta: 0.012,
+                    latitudeDelta: Platform.OS === "android" ? 0.05 : 0.015,
+                    longitudeDelta: Platform.OS === "android" ? 0.04 : 0.012,
                   };
                   setInitialRegion(r);
                   setCurrentRegion(r);
-                  if (mapReady) {
-                    mapRef.current?.animateToRegion(r, 700);
+                  if (mapRef.current) {
+                    mapRef.current.animateToRegion(r, 700);
                   }
                 }
               }}
               activeOpacity={0.85}
             >
               <Text style={styles.recenterText}>Ma position</Text>
+            </TouchableOpacity>
+            <TouchableOpacity
+              style={[styles.recenterBtnTop, refreshing && { opacity: 0.6 }]}
+              onPress={handleRefresh}
+              disabled={refreshing}
+              activeOpacity={0.85}
+            >
+              <Text style={styles.recenterText}>
+                {refreshing ? "…" : "⟳ Rafraîchir"}
+              </Text>
             </TouchableOpacity>
           </View>
         </View>
@@ -324,62 +370,13 @@ export default function CarteRestosMosqueesScreen() {
           <MapView
             ref={mapRef}
             style={styles.map}
-            provider={Platform.OS === "android" ? PROVIDER_GOOGLE : undefined}
             initialRegion={initialRegion}
-            onMapReady={() => setMapReady(true)}
             onRegionChangeComplete={handleRegionChangeComplete}
-            showsUserLocation={false}
+            showsUserLocation={true}
             showsMyLocationButton={false}
           >
-            {userPos && (
-              <Marker coordinate={userPos} anchor={{ x: 0.5, y: 0.5 }}>
-                <View style={styles.userMarkerContainer}>
-                  <View style={styles.userMarkerPulse} />
-                  <View style={styles.userMarkerInner}>
-                    <Ionicons name="person" size={20} color="#fff" />
-                  </View>
-                </View>
-              </Marker>
-            )}
-
-            {nearbyPois.map((poi) => (
-              <Marker
-                key={poi.id}
-                coordinate={{
-                  latitude: poi.latitude,
-                  longitude: poi.longitude,
-                }}
-                onPress={() => {
-                  const baseParams = {
-                    fromLat: String(currentRegion?.latitude ?? initialRegion.latitude),
-                    fromLng: String(currentRegion?.longitude ?? initialRegion.longitude),
-                    fromLatDelta: String(
-                      currentRegion?.latitudeDelta ?? initialRegion.latitudeDelta
-                    ),
-                    fromLngDelta: String(
-                      currentRegion?.longitudeDelta ?? initialRegion.longitudeDelta
-                    ),
-                  };
-
-                  if (poi.type === "restaurant") {
-                    router.push({
-                      pathname: `/restaurants/${poi.id}`,
-                      params: baseParams,
-                    } as any);
-                  } else {
-                    router.push({
-                      pathname: `/mosquees/${poi.id}`,
-                      params: baseParams,
-                    } as any);
-                  }
-                }}
-                tracksViewChanges={false}
-              >
-                <Image
-                  source={poi.type === "restaurant" ? restaurantIcon : mosqueIcon}
-                  style={styles.poiIcon}
-                />
-              </Marker>
+            {displayedPois.map((poi) => (
+              <MapMarker key={poi.id} poi={poi} onPress={handleMarkerPress} />
             ))}
           </MapView>
 
@@ -390,24 +387,21 @@ export default function CarteRestosMosqueesScreen() {
                 { bottom: (insets.bottom || 10) + 10 },
               ]}
             >
-              <Text style={styles.nearbyTitle}>Propositions restos</Text>
+              <Text style={styles.nearbyTitle}>Restaurants proches</Text>
               <ScrollView horizontal showsHorizontalScrollIndicator={false}>
                 {topRestaurants.map((poi) => (
                   <TouchableOpacity
-                    key={`proposal-${poi.id}`}
+                    key={`resto-${poi.id}`}
                     style={styles.proposalCard}
                     onPress={() => {
+                      const regionToRestore = currentRegion ?? initialRegion;
+                      if (!regionToRestore) return;
                       const baseParams = {
-                        fromLat: String(currentRegion?.latitude ?? initialRegion.latitude),
-                        fromLng: String(currentRegion?.longitude ?? initialRegion.longitude),
-                        fromLatDelta: String(
-                          currentRegion?.latitudeDelta ?? initialRegion.latitudeDelta
-                        ),
-                        fromLngDelta: String(
-                          currentRegion?.longitudeDelta ?? initialRegion.longitudeDelta
-                        ),
+                        fromLat: String(regionToRestore.latitude),
+                        fromLng: String(regionToRestore.longitude),
+                        fromLatDelta: String(regionToRestore.latitudeDelta),
+                        fromLngDelta: String(regionToRestore.longitudeDelta),
                       };
-
                       router.push({
                         pathname: `/restaurants/${poi.id}`,
                         params: baseParams,
@@ -418,15 +412,54 @@ export default function CarteRestosMosqueesScreen() {
                     <Image source={restaurantIcon} style={styles.proposalIcon} />
                     <View style={styles.proposalTextWrap}>
                       <Text style={styles.proposalName} numberOfLines={2}>
-                        {poi.name}
+                        {poi.name ?? "Restaurant halal"}
                       </Text>
                       <Text style={styles.proposalLabel}>
-                        {poi.distance ? `${poi.distance.toFixed(1)} km` : "Restaurant halal"}
+                        {poi.distance ? `${poi.distance.toFixed(1)} km` : ""}
                       </Text>
                     </View>
                   </TouchableOpacity>
                 ))}
               </ScrollView>
+
+              {topMosques.length > 0 && (
+                <>
+                  <Text style={[styles.nearbyTitle, { marginTop: 10 }]}>Mosquées proches</Text>
+                  <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+                    {topMosques.map((poi) => (
+                      <TouchableOpacity
+                        key={`mosque-${poi.id}`}
+                        style={styles.proposalCard}
+                        onPress={() => {
+                          const regionToRestore = currentRegion ?? initialRegion;
+                          if (!regionToRestore) return;
+                          const baseParams = {
+                            fromLat: String(regionToRestore.latitude),
+                            fromLng: String(regionToRestore.longitude),
+                            fromLatDelta: String(regionToRestore.latitudeDelta),
+                            fromLngDelta: String(regionToRestore.longitudeDelta),
+                          };
+                          router.push({
+                            pathname: `/mosquees/${poi.id}`,
+                            params: baseParams,
+                          } as any);
+                        }}
+                        activeOpacity={0.85}
+                      >
+                        <Image source={mosqueIcon} style={styles.proposalIcon} />
+                        <View style={styles.proposalTextWrap}>
+                          <Text style={styles.proposalName} numberOfLines={2}>
+                            {poi.name ?? "Mosquée"}
+                          </Text>
+                          <Text style={styles.proposalLabel}>
+                            {poi.distance ? `${poi.distance.toFixed(1)} km` : ""}
+                          </Text>
+                        </View>
+                      </TouchableOpacity>
+                    ))}
+                  </ScrollView>
+                </>
+              )}
             </View>
           )}
         </View>
@@ -436,14 +469,8 @@ export default function CarteRestosMosqueesScreen() {
 }
 
 const styles = StyleSheet.create({
-  safe: {
-    flex: 1,
-    backgroundColor: "#fff",
-  },
-  root: {
-    flex: 1,
-    backgroundColor: "#fff",
-  },
+  safe: { flex: 1, backgroundColor: "#fff" },
+  root: { flex: 1, backgroundColor: "#fff" },
   topBar: {
     flexDirection: "row",
     alignItems: "center",
@@ -454,23 +481,8 @@ const styles = StyleSheet.create({
     backgroundColor: "#fff",
     zIndex: 20,
   },
-  backBtn: {
-    paddingVertical: 6,
-    paddingHorizontal: 2,
-    width: 80,
-  },
-  backText: {
-    fontSize: 13,
-    fontWeight: "600",
-    color: "#00796B",
-  },
-  title: {
-    flex: 1,
-    textAlign: "center",
-    fontSize: 18,
-    fontWeight: "800",
-    color: "#111827",
-  },
+  backBtn: { paddingVertical: 6, paddingHorizontal: 2, width: 80 },
+  backText: { fontSize: 13, fontWeight: "600", color: "#00796B" },
   recenterBtnTop: {
     backgroundColor: "#fff",
     borderRadius: 14,
@@ -478,45 +490,12 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
     borderWidth: 1,
     borderColor: "#379e66",
+    marginLeft: 6,
   },
-  recenterText: {
-    fontSize: 12,
-    fontWeight: "700",
-    color: "#379e66",
-  },
-  mapWrap: {
-    flex: 1,
-    position: "relative",
-  },
-  map: {
-    flex: 1,
-  },
-  userMarkerContainer: {
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  userMarkerPulse: {
-    position: "absolute",
-    width: 54,
-    height: 54,
-    borderRadius: 27,
-    backgroundColor: "rgba(16, 185, 129, 0.25)",
-  },
-  userMarkerInner: {
-    width: 34,
-    height: 34,
-    borderRadius: 17,
-    backgroundColor: "#10b981",
-    alignItems: "center",
-    justifyContent: "center",
-    borderWidth: 2,
-    borderColor: "#ffffff",
-  },
-  poiIcon: {
-    width: 34,
-    height: 34,
-    resizeMode: "contain",
-  },
+  recenterText: { fontSize: 12, fontWeight: "700", color: "#379e66" },
+  mapWrap: { flex: 1, position: "relative" },
+  map: { flex: 1 },
+  poiIcon: { width: 28, height: 28, resizeMode: "contain" },
   proposalsPanel: {
     position: "absolute",
     left: 12,
@@ -540,41 +519,13 @@ const styles = StyleSheet.create({
     padding: 12,
     marginRight: 10,
     elevation: 3,
+    marginTop: 6,
   },
-  proposalIcon: {
-    width: 34,
-    height: 34,
-    resizeMode: "contain",
-    marginRight: 10,
-  },
-  proposalTextWrap: {
-    flex: 1,
-  },
-  proposalName: {
-    fontSize: 13,
-    fontWeight: "800",
-    color: "#14532D",
-  },
-  proposalLabel: {
-    fontSize: 11,
-    color: "#166534",
-    marginTop: 3,
-  },
-  nearbyTitle: {
-    fontSize: 13,
-    fontWeight: "800",
-    color: "#111827",
-    marginBottom: 8,
-  },
-  loading: {
-    flex: 1,
-    justifyContent: "center",
-    alignItems: "center",
-    backgroundColor: "#FFFFFF",
-  },
-  loadingText: {
-    marginTop: 10,
-    fontSize: 15,
-    color: "#374151",
-  },
+  proposalIcon: { width: 28, height: 28, resizeMode: "contain", marginRight: 10 },
+  proposalTextWrap: { flex: 1 },
+  proposalName: { fontSize: 13, fontWeight: "800", color: "#14532D" },
+  proposalLabel: { fontSize: 11, color: "#166534", marginTop: 3 },
+  nearbyTitle: { fontSize: 13, fontWeight: "800", color: "#111827", marginBottom: 6 },
+  loading: { flex: 1, justifyContent: "center", alignItems: "center", backgroundColor: "#FFFFFF" },
+  loadingText: { marginTop: 10, fontSize: 15, color: "#374151" },
 });

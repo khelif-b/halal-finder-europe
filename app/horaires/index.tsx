@@ -1,6 +1,6 @@
 // app/horaires/index.tsx
+
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { Picker } from "@react-native-picker/picker";
 import * as Location from "expo-location";
 import * as Notifications from "expo-notifications";
 import { useRouter } from "expo-router";
@@ -10,6 +10,7 @@ import {
   ActivityIndicator,
   Alert,
   Linking,
+  Modal,
   Platform,
   ScrollView,
   StyleSheet,
@@ -22,9 +23,7 @@ import {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useAds } from "../../context/AdsContext";
 
-
 // ================== types ==================
-
 
 interface PrayerTimes {
   Fajr: string;
@@ -34,9 +33,7 @@ interface PrayerTimes {
   Isha: string;
 }
 
-
-type PrayerSoundType = "none" | "adhan" | "bip";
-
+type PrayerSoundType = "none" | "bip";
 
 type PrayerSoundPrefs = {
   Fajr: PrayerSoundType;
@@ -46,21 +43,16 @@ type PrayerSoundPrefs = {
   Isha: PrayerSoundType;
 };
 
-
 const PRAYER_SOUND_PREFS_KEY = "prayer_sound_prefs";
-
 
 // localisation globale (partagée avec signup / restaurants / mosquées)
 const LOCATION_CITY_KEY = "@hf_city";
 const LOCATION_COORDS_KEY = "@hf_coords";
 
-
 // ================== qibla ==================
-
 
 const MECCA_LAT = 21.4225;
 const MECCA_LON = 39.8262;
-
 
 function calculateQiblaAngle(lat1: number, lon1: number): number {
   const toRad = (deg: number) => (deg * Math.PI) / 180;
@@ -78,9 +70,7 @@ function calculateQiblaAngle(lat1: number, lon1: number): number {
   return (brng + 360) % 360;
 }
 
-
 // ================== méthodes ==================
-
 
 type MethodeId =
   | "isna"
@@ -97,7 +87,6 @@ type MethodeId =
   | "moonsighting"
   | "dubai"
   | "jordan";
-
 
 const methodeToAladhanId: Record<MethodeId, number> = {
   isna: 2,
@@ -116,14 +105,28 @@ const methodeToAladhanId: Record<MethodeId, number> = {
   jordan: 6,
 };
 
-
 const PRAYER_METHOD_KEY = "prayer_calc_method";
 const PRAYER_CITY_KEY = "prayer_city_input";
 const PRAYER_COUNTRY_KEY = "prayer_country_input";
 
+const METHODE_OPTIONS: Array<{ label: string; value: MethodeId }> = [
+  { label: "ISNA (Amérique du Nord)", value: "isna" },
+  { label: "Université de Téhéran (Chiite)", value: "jafarite" },
+  { label: "Ligue du Monde Musulman (MWL)", value: "mwl" },
+  { label: "Autorité Egyptienne", value: "egypt" },
+  { label: "Université de Karachi", value: "karachi" },
+  { label: "Umm al-Qura (Mecque)", value: "mecque" },
+  { label: "Pays du Golfe", value: "gulf" },
+  { label: "Koweït", value: "kuwait" },
+  { label: "Qatar", value: "qatar" },
+  { label: "Singapour", value: "singapore" },
+  { label: "Turquie (Diyanet)", value: "turkey" },
+  { label: "Moonsighting Committee Worldwide", value: "moonsighting" },
+  { label: "Dubaï (EAU)", value: "dubai" },
+  { label: "Jordanie", value: "jordan" },
+];
 
 // ================== Notifications helpers ==================
-
 
 Notifications.setNotificationHandler({
   handleNotification: async () => ({
@@ -135,7 +138,6 @@ Notifications.setNotificationHandler({
   }),
 });
 
-
 async function askNotificationPermission() {
   const { status } = await Notifications.getPermissionsAsync();
   if (status !== "granted") {
@@ -144,7 +146,6 @@ async function askNotificationPermission() {
   }
   return true;
 }
-
 
 function timeStringToDateToday(time: string): Date | null {
   const clean = time.split(" ")[0];
@@ -155,7 +156,6 @@ function timeStringToDateToday(time: string): Date | null {
   return d;
 }
 
-
 function todayDateForTimeIfFuture(time: string): Date | null {
   const base = timeStringToDateToday(time);
   if (!base) return null;
@@ -164,14 +164,12 @@ function todayDateForTimeIfFuture(time: string): Date | null {
   return base;
 }
 
-
 async function schedulePrayerNotifications(
   horaires: PrayerTimes,
   prefs: PrayerSoundPrefs
 ) {
   const granted = await askNotificationPermission();
   if (!granted) return;
-
 
   const entries: Array<keyof PrayerTimes> = [
     "Fajr",
@@ -181,40 +179,29 @@ async function schedulePrayerNotifications(
     "Isha",
   ];
 
-
   for (const key of entries) {
     const pref = prefs[key];
     if (pref === "none") continue;
 
-
     const date = todayDateForTimeIfFuture(horaires[key]);
     if (!date) continue;
 
-
     let soundName: string | undefined = undefined;
 
-
     if (Platform.OS === "ios") {
-      // iOS : garder les sons personnalisés
-      if (pref === "adhan") {
-        soundName = "adhan.mp3";
-      } else if (pref === "bip") {
+      if (pref === "bip") {
         soundName = "bip.mp3";
       } else {
         soundName = "default";
       }
     } else {
-      // Android : utiliser le son système de notification (bip système)
-      // quel que soit le choix adhan / bip
       soundName = undefined;
     }
-
 
     const channelId =
       Platform.OS === "android"
         ? "default"
         : undefined;
-
 
     await Notifications.scheduleNotificationAsync({
       content: {
@@ -231,9 +218,7 @@ async function schedulePrayerNotifications(
   }
 }
 
-
 // ================== Composant principal ==================
-
 
 export default function HorairePriereScreen() {
   const router = useRouter();
@@ -242,9 +227,7 @@ export default function HorairePriereScreen() {
   const { width: screenWidth } = useWindowDimensions();
   const { setAdsEnabled } = useAds();
 
-
   const isTablet = screenWidth >= 768;
-
 
   const [horaires, setHoraires] = useState<PrayerTimes | null>(null);
   const [erreur, setErreur] = useState("");
@@ -258,14 +241,11 @@ export default function HorairePriereScreen() {
   const [loadingLocation, setLoadingLocation] = useState(true);
   const [loadingTimes, setLoadingTimes] = useState(false);
 
-
   const [cityInput, setCityInput] = useState<string>("");
   const [countryInput, setCountryInput] = useState<string>("");
 
-
   const [prefsLoaded, setPrefsLoaded] = useState(false);
   const [locationDenied, setLocationDenied] = useState(false);
-
 
   const [soundPrefs, setSoundPrefs] = useState<PrayerSoundPrefs>({
     Fajr: "none",
@@ -275,11 +255,12 @@ export default function HorairePriereScreen() {
     Isha: "none",
   });
 
+  const [methodeLocked, setMethodeLocked] = useState(false);
+  const [showMethodeModal, setShowMethodeModal] = useState(false);
 
   useEffect(() => {
     setAdsEnabled(false);
   }, [setAdsEnabled]);
-
 
   // charger prefs (méthode, ville, pays, sons + ville/coords globales si dispo)
   useEffect(() => {
@@ -301,15 +282,16 @@ export default function HorairePriereScreen() {
           AsyncStorage.getItem(LOCATION_COORDS_KEY),
         ]);
 
-
-        if (storedMethod) setMethode(storedMethod as MethodeId);
+        if (storedMethod) {
+          setMethode(storedMethod as MethodeId);
+          setMethodeLocked(true);
+        }
         if (storedCity) {
           setCityInput(storedCity);
         } else if (globalCity) {
           setCityInput(globalCity);
         }
         if (storedCountry) setCountryInput(storedCountry);
-
 
         if (storedSoundPrefs) {
           try {
@@ -319,7 +301,6 @@ export default function HorairePriereScreen() {
             console.warn("Erreur parse prefs son prière", e);
           }
         }
-
 
         if (globalCoords) {
           try {
@@ -352,7 +333,6 @@ export default function HorairePriereScreen() {
     loadStoredPrefs();
   }, []);
 
-
   const setPrayerSound = async (
     key: keyof PrayerSoundPrefs,
     value: PrayerSoundType
@@ -369,13 +349,11 @@ export default function HorairePriereScreen() {
     }
   };
 
-
   const fetchLocation = async () => {
     try {
       setLoadingLocation(true);
       setLocationDenied(false);
       setErreur("");
-
 
       if (Platform.OS === "web") {
         setErreur(
@@ -386,7 +364,6 @@ export default function HorairePriereScreen() {
         );
         return;
       }
-
 
       const storedCoords = await AsyncStorage.getItem(LOCATION_COORDS_KEY);
       if (storedCoords) {
@@ -410,12 +387,10 @@ export default function HorairePriereScreen() {
             );
             setQiblaAngle(angle);
 
-
             const globalCity = await AsyncStorage.getItem(LOCATION_CITY_KEY);
             if (globalCity && !cityInput) {
               setCityInput(globalCity);
             }
-
 
             return;
           }
@@ -424,10 +399,8 @@ export default function HorairePriereScreen() {
         }
       }
 
-
       const { status, canAskAgain } =
         await Location.requestForegroundPermissionsAsync();
-
 
       if (status !== "granted") {
         setLocationDenied(!canAskAgain);
@@ -438,7 +411,6 @@ export default function HorairePriereScreen() {
         return;
       }
 
-
       const loc = await Location.getCurrentPositionAsync({});
       const coords = {
         latitude: loc.coords.latitude,
@@ -446,16 +418,13 @@ export default function HorairePriereScreen() {
       };
       setLocation(coords);
 
-
       const angle = calculateQiblaAngle(coords.latitude, coords.longitude);
       setQiblaAngle(angle);
-
 
       const addresses = await Location.reverseGeocodeAsync({
         latitude: coords.latitude,
         longitude: coords.longitude,
       });
-
 
       if (addresses && addresses.length > 0) {
         const addr = addresses[0];
@@ -463,9 +432,7 @@ export default function HorairePriereScreen() {
           addr.city || addr.subregion || addr.region || "";
         const detectedCountry = addr.country || "";
 
-
         setCity(detectedCity || null);
-
 
         if (!cityInput && detectedCity) {
           setCityInput(detectedCity);
@@ -497,10 +464,8 @@ export default function HorairePriereScreen() {
     }
   };
 
-
   useEffect(() => {
     if (!prefsLoaded) return;
-
 
     if (!location) {
       fetchLocation();
@@ -509,16 +474,24 @@ export default function HorairePriereScreen() {
     }
   }, [prefsLoaded, t]);
 
-
   const handleChangeMethode = async (val: MethodeId) => {
     try {
       setMethode(val);
       await AsyncStorage.setItem(PRAYER_METHOD_KEY, val);
+      setMethodeLocked(true);
+      setShowMethodeModal(false);
     } catch (e) {
       console.warn("Erreur sauvegarde méthode prière", e);
     }
   };
 
+  const handleUnlockMethode = () => {
+    setShowMethodeModal(true);
+  };
+
+  const handleCancelMethode = () => {
+    setShowMethodeModal(false);
+  };
 
   const handleChangeCity = async (value: string) => {
     setCityInput(value);
@@ -529,7 +502,6 @@ export default function HorairePriereScreen() {
     }
   };
 
-
   const handleChangeCountry = async (value: string) => {
     setCountryInput(value);
     try {
@@ -539,26 +511,20 @@ export default function HorairePriereScreen() {
     }
   };
 
-
   async function getHoraires() {
     setErreur("");
     setHoraires(null);
 
-
     const methodId = methodeToAladhanId[methode];
-
 
     try {
       setLoadingTimes(true);
 
-
       let url: string;
-
 
       if (cityInput.trim().length > 0) {
         const cityParam = encodeURIComponent(cityInput.trim());
         const countryParam = encodeURIComponent(countryInput.trim());
-
 
         if (countryParam) {
           url = `https://api.aladhan.com/v1/timingsByCity?city=${cityParam}&country=${countryParam}&method=${methodId}`;
@@ -576,24 +542,19 @@ export default function HorairePriereScreen() {
           return;
         }
 
-
         url = `https://api.aladhan.com/v1/timings?latitude=${location.latitude}&longitude=${location.longitude}&method=${methodId}`;
       }
 
-
       const response = await fetch(url);
       const data = await response.json();
-
 
       if (data.code !== 200 || !data.data?.timings) {
         setErreur(t("prayer.error_not_found"));
         return;
       }
 
-
       const timings = data.data.timings as PrayerTimes;
       setHoraires(timings);
-
 
       await schedulePrayerNotifications(timings, soundPrefs);
     } catch (e) {
@@ -604,14 +565,12 @@ export default function HorairePriereScreen() {
     }
   }
 
-
   useEffect(() => {
     if (!prefsLoaded) return;
     if (loadingLocation) return;
     if (loadingTimes) return;
     if (horaires) return;
     if (erreur) return;
-
 
     if (cityInput.trim().length > 0 || location) {
       getHoraires();
@@ -625,7 +584,6 @@ export default function HorairePriereScreen() {
     horaires,
     erreur,
   ]);
-
 
   const handleRetryLocation = async () => {
     if (locationDenied) {
@@ -651,6 +609,10 @@ export default function HorairePriereScreen() {
     }
   };
 
+  const getMethodeLabel = (val: MethodeId): string => {
+    const found = METHODE_OPTIONS.find((opt) => opt.value === val);
+    return found ? found.label : val;
+  };
 
   return (
     <View style={styles.pageContainer}>
@@ -673,7 +635,6 @@ export default function HorairePriereScreen() {
         </TouchableOpacity>
       </View>
 
-
       <ScrollView
         contentContainerStyle={[
           styles.container,
@@ -687,7 +648,6 @@ export default function HorairePriereScreen() {
       >
         <View style={{ height: 20 }} />
         <Text style={styles.titre}>{t("prayer.title")}</Text>
-
 
         {/* Bouton Activer la localisation */}
         <View style={styles.locationActivatorBlock}>
@@ -765,7 +725,6 @@ export default function HorairePriereScreen() {
           </TouchableOpacity>
         </View>
 
-
         {loadingLocation ? (
           <View style={styles.locationRow}>
             <ActivityIndicator color="#379e66" />
@@ -807,7 +766,6 @@ export default function HorairePriereScreen() {
           </>
         )}
 
-
         <View style={{ marginTop: 8, marginBottom: 6 }}>
           <Text style={styles.locationText}>
             {t(
@@ -835,41 +793,31 @@ export default function HorairePriereScreen() {
           />
         </View>
 
-
-        <View style={styles.pickerWrapper}>
-          <Picker
-            selectedValue={methode}
-            onValueChange={(val) => handleChangeMethode(val as MethodeId)}
-            style={styles.picker}
-            dropdownIconColor="#FFD700"
-            itemStyle={styles.pickerItem}
-          >
-            <Picker.Item label="ISNA (Amérique du Nord)" value="isna" />
-            <Picker.Item
-              label="Université de Téhéran (Chiite)"
-              value="jafarite"
-            />
-            <Picker.Item
-              label="Ligue du Monde Musulman (MWL)"
-              value="mwl"
-            />
-            <Picker.Item label="Autorité Egyptienne" value="egypt" />
-            <Picker.Item label="Université de Karachi" value="karachi" />
-            <Picker.Item label="Umm al-Qura (Mecque)" value="mecque" />
-            <Picker.Item label="Pays du Golfe" value="gulf" />
-            <Picker.Item label="Koweït" value="kuwait" />
-            <Picker.Item label="Qatar" value="qatar" />
-            <Picker.Item label="Singapour" value="singapore" />
-            <Picker.Item label="Turquie (Diyanet)" value="turkey" />
-            <Picker.Item
-              label="Moonsighting Committee Worldwide"
-              value="moonsighting"
-            />
-            <Picker.Item label="Dubaï (EAU)" value="dubai" />
-            <Picker.Item label="Jordanie" value="jordan" />
-          </Picker>
+        {/* Méthode de calcul - verrouillée ou modifiable */}
+        <View style={styles.methodeBlock}>
+          {methodeLocked ? (
+            <>
+              <Text style={styles.methodeLabel}>
+                {t("prayer.method", "Méthode de calcul")} :{" "}
+                <Text style={styles.methodeValue}>{getMethodeLabel(methode)}</Text>
+              </Text>
+              <TouchableOpacity
+                style={styles.changeMethodeBtn}
+                onPress={handleUnlockMethode}
+                activeOpacity={0.7}
+              >
+                <Text style={styles.changeMethodeBtnText}>
+                  {t("prayer.change_method", "Changer la méthode")}
+                </Text>
+              </TouchableOpacity>
+            </>
+          ) : (
+            <Text style={styles.methodeLabel}>
+              {t("prayer.method", "Méthode de calcul")} :{" "}
+              <Text style={styles.methodeValue}>{getMethodeLabel(methode)}</Text>
+            </Text>
+          )}
         </View>
-
 
         <View style={{ marginVertical: 6 }}>
           <TouchableOpacity
@@ -886,9 +834,7 @@ export default function HorairePriereScreen() {
           </TouchableOpacity>
         </View>
 
-
         {erreur ? <Text style={styles.error}>{erreur}</Text> : null}
-
 
         {horaires && (
           <>
@@ -909,7 +855,6 @@ export default function HorairePriereScreen() {
                       {(
                         [
                           { val: "none" as PrayerSoundType, label: "Ø" },
-                          { val: "adhan" as PrayerSoundType, label: "Adhan" },
                           { val: "bip" as PrayerSoundType, label: "Bip" },
                         ] as const
                       ).map((opt) => {
@@ -943,7 +888,6 @@ export default function HorairePriereScreen() {
               )}
             </View>
 
-
             <View style={{ marginTop: 6 }}>
               <TouchableOpacity
                 style={styles.boussoleBtn}
@@ -956,7 +900,6 @@ export default function HorairePriereScreen() {
               </TouchableOpacity>
             </View>
 
-
             {qiblaAngle !== null && (
               <Text style={styles.qiblaText}>
                 {t("prayer.qibla_angle", "Angle de la Qibla")} :{" "}
@@ -966,10 +909,56 @@ export default function HorairePriereScreen() {
           </>
         )}
       </ScrollView>
+
+      {/* Modal pour choisir la méthode */}
+      <Modal
+        visible={showMethodeModal}
+        transparent
+        animationType="slide"
+        onRequestClose={handleCancelMethode}
+      >
+        <View style={styles.modalOverlay}>
+          <View style={styles.modalContent}>
+            <Text style={styles.modalTitle}>
+              {t("prayer.method", "Méthode de calcul")}
+            </Text>
+            <ScrollView style={styles.methodeScrollView}>
+              {METHODE_OPTIONS.map((opt) => (
+                <TouchableOpacity
+                  key={opt.value}
+                  style={[
+                    styles.methodeOption,
+                    methode === opt.value && styles.methodeOptionSelected,
+                  ]}
+                  onPress={() => handleChangeMethode(opt.value)}
+                  activeOpacity={0.7}
+                >
+                  <Text
+                    style={[
+                      styles.methodeOptionText,
+                      methode === opt.value && styles.methodeOptionTextSelected,
+                    ]}
+                  >
+                    {opt.label}
+                  </Text>
+                </TouchableOpacity>
+              ))}
+            </ScrollView>
+            <TouchableOpacity
+              style={styles.modalCancelBtn}
+              onPress={handleCancelMethode}
+              activeOpacity={0.7}
+            >
+              <Text style={styles.modalCancelBtnText}>
+                {t("common.cancel", "Annuler")}
+              </Text>
+            </TouchableOpacity>
+          </View>
+        </View>
+      </Modal>
     </View>
   );
 }
-
 
 const styles = StyleSheet.create({
   pageContainer: {
@@ -1017,22 +1006,6 @@ const styles = StyleSheet.create({
     fontSize: 14,
     color: "#181c24",
     marginBottom: 6,
-  },
-  pickerWrapper: {
-    borderWidth: 1,
-    borderColor: "#379e66",
-    borderRadius: 8,
-    backgroundColor: "#fff",
-    marginBottom: 6,
-    overflow: "hidden",
-  },
-  picker: {
-    color: "#181c24",
-    width: "100%",
-    paddingHorizontal: 8,
-  },
-  pickerItem: {
-    fontSize: 16,
   },
   input: {
     borderWidth: 1,
@@ -1106,5 +1079,83 @@ const styles = StyleSheet.create({
     fontSize: 14,
     color: "#181c24",
     fontWeight: "bold",
+  },
+  methodeBlock: {
+    marginVertical: 8,
+    alignItems: "center",
+  },
+  methodeLabel: {
+    fontSize: 16,
+    color: "#181c24",
+    marginBottom: 8,
+    fontWeight: "500",
+  },
+  methodeValue: {
+    color: "#379e66",
+    fontWeight: "bold",
+  },
+  changeMethodeBtn: {
+    backgroundColor: "#379e66",
+    borderRadius: 18,
+    paddingVertical: 10,
+    paddingHorizontal: 16,
+  },
+  changeMethodeBtnText: {
+    color: "#fff",
+    fontSize: 14,
+    fontWeight: "600",
+  },
+  modalOverlay: {
+    flex: 1,
+    backgroundColor: "rgba(0, 0, 0, 0.5)",
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  modalContent: {
+    backgroundColor: "#fff",
+    borderRadius: 12,
+    padding: 20,
+    width: "85%",
+    maxHeight: "70%",
+  },
+  modalTitle: {
+    fontSize: 18,
+    fontWeight: "bold",
+    color: "#181c24",
+    textAlign: "center",
+    marginBottom: 16,
+  },
+  methodeScrollView: {
+    maxHeight: 300,
+  },
+  methodeOption: {
+    paddingVertical: 12,
+    paddingHorizontal: 16,
+    borderBottomWidth: 1,
+    borderBottomColor: "#eee",
+  },
+  methodeOptionSelected: {
+    backgroundColor: "#379e66",
+    borderRadius: 8,
+  },
+  methodeOptionText: {
+    fontSize: 15,
+    color: "#181c24",
+  },
+  methodeOptionTextSelected: {
+    color: "#fff",
+    fontWeight: "600",
+  },
+  modalCancelBtn: {
+    backgroundColor: "#555",
+    borderRadius: 18,
+    paddingVertical: 12,
+    marginTop: 16,
+    alignItems: "center",
+  },
+  modalCancelBtnText: {
+    color: "#fff",
+    fontSize: 16,
+    fontWeight: "600",
   },
 });

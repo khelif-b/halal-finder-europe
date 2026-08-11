@@ -1,0 +1,1698 @@
+collection,id,nom,adresse,code_postal,ville,pays,status,error_message
+mosquees,1HrhdDlioF25eMQ1tFyp,Salle de prière foyer,,,,France,RUNTIME_ERROR,s.trim is not a function
+mosquees,9jw5tbAPn6PqIRQ0uek4,Mosquée,,,,France,RUNTIME_ERROR,s.trim is not a function
+mosquees,bzdjSyZLNHzswZOD6mnY,Mosquée,,,,France,NO_ADDRESS,Pas d'adresse
+restaurants,0ApxdUpVVLM14Z1a0er6,Doner burger,,,Mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,0D6qFXNJxbC0rdzQPA32,Matine Kebab,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,0GCWqeikRbwJFp0bdoLn,Le Djerba,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,0GVE1aoWDhAXYuvMXMaL,Istanbul Grill,,,cannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,0GXfJ4FJhv1FtOST1ccN,Best,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,0IL3969Qb4uDXwfkeZpk,Alloa pizza,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,0IPDwfkj9gMimnVAdhme,La belle d’orient,,,vaulx-en-velin,France,NO_ADDRESS,Pas d'adresse
+restaurants,0JIg1pet24bzSFFXuDAJ,Nur Kebab,,,saint-etienne,France,NO_ADDRESS,Pas d'adresse
+restaurants,0K5fghzzIZKEecw7tsFl,246 pasta pizza,,,creteil,France,NO_ADDRESS,Pas d'adresse
+restaurants,0KYnWP0h4EHSwCDtT5lq,GreenZen Poké,unit 2 Canada Water Station,,London,Angleterre,ENRICH_FAILED,Enrichissement impossible
+restaurants,0M0JnWvz0BO6z3SqNqPh,Euro pizza,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,0PDVGyK0leczQPWN30Wp,Peking Garden,47 Bahnhofstrasse,,Dübendorf,Suisse,ENRICH_FAILED,Enrichissement impossible
+restaurants,0RJgdaaSvs5Gr5BIbEoI,Ô baroque,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,0SM8tkV3vnqP8QgdHnLn,Best Burger,,,Nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,0SbUDEAuKBR1x86nYm6E,Bodrum kebap,,,bethune,France,NO_ADDRESS,Pas d'adresse
+restaurants,0Xszg7wVYOVH3oUKdh6S,Chez Refik,,,pau,France,NO_ADDRESS,Pas d'adresse
+restaurants,0c8obbblRWrhh7gRcpGI,Sahara,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,0e6MjiEBgQRyoSu7HirV,McLunchy,,,lens,France,NO_ADDRESS,Pas d'adresse
+restaurants,0jCZ8ZxVTT8GPc0KPCy0,Chich Kebab,,,annecy,France,NO_ADDRESS,Pas d'adresse
+restaurants,0kuEac4kV1xkgf5dKeDQ,Snack L’oasis,,,arles,France,NO_ADDRESS,Pas d'adresse
+restaurants,0lwuUhOuSGn7UeGdlVj1,Snack kebbab,,,saint-raphael,France,NO_ADDRESS,Pas d'adresse
+restaurants,0qcLw32LbvpcckvpBssf,Kebab sainte anne,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,0t5DADDhPrLd1BIK4gKW,Auberge du Kebab,,,niort,France,NO_ADDRESS,Pas d'adresse
+restaurants,0tjcb3oqmoYNhLzHrOC6,Mexicano pizza,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,0vtFOjpcVuytFTOKGxST,Bursa Kebab,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,0xL6nuqQr8Je11nlHKOm,Snack adana kebab,,,tourcoing,France,NO_ADDRESS,Pas d'adresse
+restaurants,0zHOPb4fEpeD2fNQNwFv,Food Brother,Kesselsgracht,,Würselen,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,0zmNRZ7g8PxNDvG5vJ1P,Ambiance pizza,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,10h1AE9v7dmDMmnCLQ7Y,Kebab et compagny,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,141JOzo5BsAwjaSJBZpI,Le Délice,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,15UJx9g0KppPy7yFjvvF,La pelle à gâteau,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,17rPr17dFpdSbHzaQvr0,Atmosphère,,,aulnay-sous-bois,France,NO_ADDRESS,Pas d'adresse
+restaurants,18WrRr2DhhRdHP0NuZaT,Le Rapido,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,1AB2rQV353dh8HspMuWv,Green Mosaic,18a Broadway Shopping Centre,,Londre,Royaume uni,ENRICH_FAILED,Enrichissement impossible
+restaurants,1CBnWKzgSIZpzygAHJPu,Le Mac Dil,,,le-puy-en-velay,France,NO_ADDRESS,Pas d'adresse
+restaurants,1EEv7UTrkuYPjHShmUd2,Namaste,40 Osborne Road,,Southsea,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,1JiuQ9wUeGxS7HvAu9h7,Street Kebab,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,1LANk2fk87y3MjeaQ7SA,Mille Délices Food & Drinks,242 Abdijstraat,,Antwerpen,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,1NDXuOctWyi30mX3h8N6,Monsieur le Kébabier,42 Rue Saint-Rémi,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,1OK68PiSqIVgbFe197Is,Shalimar 2,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,1OoQHjd8cBd237JTP5hn,Mac Kebab,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,1PIMcRJATWRnhMQlUudV,L’Eclipse,,,aix-en-provence,France,NO_ADDRESS,Pas d'adresse
+restaurants,1SQBVmqAWd1SUJxSJuoK,Le Pamukkale Kebab,,,narbonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,1V8wgmjTtBhPMOjFbhQ4,Chez Coco,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,1VBC2ADe2zOE3f0OtH7t,Snack du Brun Pain,,,tourcoing,France,NO_ADDRESS,Pas d'adresse
+restaurants,1WNZOlGnf6zoSMrJgJeN,Pizza kebap murat,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,1fHllHkow2DtwZAvrdyE,Kebab Le Nora,,,annecy,France,NO_ADDRESS,Pas d'adresse
+restaurants,1g9FJMw0xxwwA3R4ZOvj,Antep doner kebab,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,1lYcSHVekrx3sggLpGdS,Ayach Pilla,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,1mqPQa1FeOiDfqVpZ00g,Chamas Tacos® Toulouse,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,1pnRQu0FRydSvuDuYIo0,Nabab Kebab,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,1rxICxpfOa06H5WSSKwA,Snack des 4 chemins,,,carcassonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,1rxkfoo65NDsx4nBt1iW,La Posada,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,1sqZCoKjY25CTFdxafLa,Kebab Haus,35 Vohwinkeler Straße,,Wuppertal,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,1zCJbDwwhEKAZWkpeb71,O’Kebap,,,thionville,France,NO_ADDRESS,Pas d'adresse
+restaurants,24VLthNcVxtvmbb7ejtg,Régal Kébab,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,2556ncmoOhthoUVwLkdR,Palmyre Express,,,blois,France,NO_ADDRESS,Pas d'adresse
+restaurants,26YIybPNl966HyTtwZ3y,Chicken Royal,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,28jtFpsHTgZenxQLvnh1,Zagora,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,2ALXHbNy3JobUhaNLG5z,Harput Kebab,139 Oxford Road,,Reading,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,2AM5zHOdzdCeefvKIUMp,Emilio pizza,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,2DvTe42WTWuCqvrV86aH,Toscana,71 Hauptstraße,,Lichtenau,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,2E2DCSE4FXRODNkwGAjM,Kernek,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,2FovGtvAlWM9BwQM4cmf,Kebab 2000,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,2KusnVIr9uZZVNnoVFcA,Restaurant Anatolie,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,2SMoKmY3ux3tn5dKB1Hy,Le grec,,,annemasse,France,NO_ADDRESS,Pas d'adresse
+restaurants,2VVMTTIB67jGvTHwaT1G,Alanya,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,2XHdxoH6TzRHBGgYKmIw,Le Kapadoce,,,verdun,France,NO_ADDRESS,Pas d'adresse
+restaurants,2aCefvfrUoFibRnoyIzI,Eventa Grillhaus,128 Gemarkenstraße,,Essen,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,2cRtW07WPOeENc1jlT9h,Antalya kebap,,,avignon,France,NO_ADDRESS,Pas d'adresse
+restaurants,2csDaK5J6s3kXzYnDkTl,Le Bus,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,2dFZG1p922fuM0UlEkTq,Planete pizza,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,2gYcfZqrbqrwv1GjTRFY,Royal,181A Langestraat,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,2gk7WuKoR5TugtfEKp2n,Kebab Cleunay,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,2gmh1IW0G3MFcxjj1TmT,Fast n good,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,2iY2FWHHpHa7cRxU4GyO,Subito pizza,,,creteil,France,NO_ADDRESS,Pas d'adresse
+restaurants,2iZ8QmaeuIC5RxIJFaar,Restaurant au soleil d’Istambul,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,2mrW7utJOwjZGL1WYIeV,Planete Chicken,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,2n6wQaUWaKixYcWqhHPB,McDonald's,3 Faudistraße,,Stadtallendorf,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,2ooT2IHYDNUH81MzOyxg,Globe Trotter,,,vannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,2pMyn4TQ2eoG4HksWsVA,Restaurant Cyrus,,,saint-etienne,France,NO_ADDRESS,Pas d'adresse
+restaurants,2qzhQiAcFvWd6P7SoWvd,Döner XXL Pizza,39 Bismarckring,,Wiesbaden,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,2t6Vtqw41RxRrOw3R8nF,La patate,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,2tNkWaIrGkoeOFGifkbK,Kiwa,148 Rue Montmartre,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,2uAnBBHehwqTV7PrIuII,Al Madina,71 Falcon Road,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,2yQz0SgEpCDBtYctQMlw,Aya Sofia,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,2zs2PE4OJ0puSSKNeVFW,Tat Gemusekebab,11 Friedrich-Wilhelm-Platz,,Aachen,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,308Zfh5rI4q6wlnmAHcc,Istamboul kebab,,,roanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,353jYaqoW0r7Xr4OslRZ,Le new,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,3AFmatt8HbxVwxjRu13V,L’Anatolie,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,3AfKlEXo7clsOQHkJt8J,Lens Frites,,,lens,France,NO_ADDRESS,Pas d'adresse
+restaurants,3BTGokUoe8oha5fLNoUM,Little Curry,4 Köllikerstrasse,,Oberentfelden,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,3DdVMybzlM4WTRotMUZI,Speed rabbit pizza (argenteuil),,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,3MvvQpMfPFEBVDg6POZ1,Spicy tandoori,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,3Nvfl9g4ReL8XbhN8KNA,Loulan Food,41 Kaiserstraße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,3VcGEFheBmK6ZgjeEv4f,Le Sahara,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,3Vfn2qjV0ocXtQe404p4,Gazikebab,,,cholet,France,NO_ADDRESS,Pas d'adresse
+restaurants,3Vtg2VfdDdCEz9oja8fm,Omega Burger,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,3WI6B2PLm6J6ur8BmbDx,Chamas Tacos® Valence – Centre-ville,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,3WJYKJZAUUyYsypNu4RJ,Le Socrate,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,3WRLxpvaoCscIqXJxLfZ,Chez pizz’ami,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,3XzNAlnA5zYQlU44n5Ea,Resto Reis,,,saint-chamond,France,NO_ADDRESS,Pas d'adresse
+restaurants,3YlzFW5xVDArEVzqHUyi,Le New Funk,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,3ZPlk511Dl5a7nmJl5jO,L’Oscar,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,3duaESTKitgtHutZlf2q,I love asie,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,3eDWMUtL3Ipsm8kYnjnn,Champa Valence,67 Rue Madier de Montjau,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,3j53DUiMmJzhzK6QTPqK,Mésopotamie,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,3qGRsjcMxcnxOX0CIh8i,Kif Kif Snack,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,3qLkAYrJ1fZ627tqFUHU,Restaurant Marmaris,,54000,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,3rQLlgx3nFuXiImnnSzJ,Orient Express,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,3rm6EN3hqRTWJzkgF3GF,Le Pacha de Bosphore,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,3rs3A7yZ4EDiLrpgHCtc,Imperial Kebab 2,,,narbonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,3un1M2Wv5BgWJGQHHZWf,Le Star,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,3wuB4W6jdelSyMddOEGF,Royal Kebab,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,3xSLQ2osINfFQsHMniQG,La Rose,,,melun,France,NO_ADDRESS,Pas d'adresse
+restaurants,40rYQcDqixxCuDJbc82R,La Döneria,4 Liesbet-Dill-Straße,,Saarbrücken,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,44olffpoMHYYGijwlfsC,A l’observatoire,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,49tJ2m2BwMojPL037t9e,Lotus,108 Ostwall,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,4AIF1Ff6yIgq7DVUrqs9,Ummy,19c Via Luigi Girardi,,Legnano,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,4KEOSxSxMg7Xn8VYBYQj,Fresh Burritos Strasbourg Rivetoile,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,4KxcUJs5cVb6JT3WD8Rg,Akdeniz Kebab,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,4QQlHTmDDPu0Xm42c2pi,Speed rabbit pizza (la plaine saint denis),,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,4QRfo22a4ybknLZHqqUX,Pizza Party,21 Via Amilcare Bietti,,Caravaggio,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,4V5IQg5MnVvsl6n7BahN,Sandwicherie Delille,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,4WKl5ZRiFnoB53qdt2B9,Snack Dilek,,,selestat,France,NO_ADDRESS,Pas d'adresse
+restaurants,4c0zFX3PCqa6fpvS11hm,traiteur wing wah,,,le-havre,France,NO_ADDRESS,Pas d'adresse
+restaurants,4cRwiVsBXIcileOqmsVJ,Firat,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,4cUvrJIIofT27KW1FKF7,Kebab emile zola,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,4csBFImgrdGD6dXWFBaJ,Grenz Bistro,3 Seestraße,,Hörbranz,Autriche,ENRICH_FAILED,Enrichissement impossible
+restaurants,4eBpyE8zISsGNQ0bHZDT,Fontaine Kebab,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,4eoviSJBw1oWXoec5PXu,Avanos kebab,,,macon,France,NO_ADDRESS,Pas d'adresse
+restaurants,4gW54Mohbbc1p2EXb9rh,Semazen,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,4jdntYwXTcmETjSTYHO8,Le Sindibed,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,4nHVOCsDjApIP8wj8QMs,Turquoise Kebab,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,4qZ5xiKnFJB8K9thp6tX,Fac Food,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,4qssYsJSx5hMLGxEnB5b,Pizza & Kebab House,208 Deptford High Street,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,4skPrGquZ1dJ4SkJYro3,Assos Kebap,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,4wcJ7baO3zqRVE6Y8yWP,Chicken Oriental,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,4ywE7tUp0ArhPryQQRe6,Basak,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,522c1kSDSgnJHehbB9OZ,Tandoori Express,,,bourges,France,NO_ADDRESS,Pas d'adresse
+restaurants,52klziQfPS7YgNM0UwGd,Burgerland,2a Bäuminghausstraße,,Essen,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,53UpX0WVqLHSqrMFKbQd,Ercan Kebap,,,tourcoing,France,NO_ADDRESS,Pas d'adresse
+restaurants,57bmzzkdD3mvQ7B1gMff,Babylon Grill,25 Hindemithstraße,,Mainz,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,58LyMQMpp4aW2RKrtr80,Inter Kebab,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,59FRbWbJDhxyLNAdw1sr,Kebab Minute,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,59at7lGQ0mg8bUDdtThL,Kose Siho,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,5A9e9mdGKhPLeLd9jyIX,O’Mimosas,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,5CrJXD0PFsk0Pqiysyte,Safary west,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,5EIvbMce6Tr4OBjntezB,L’Orient Express,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,5G9CZomijUgiy5vDGyoW,Snack Akdeniz,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,5J2EMoLZ0PcQG503sHsL,Les milles et une nuit,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,5JlRvFQNZ8qnlKiSUdHY,Le Bon Coin,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,5PyRbOIebmvlVEStMUBu,Le Mistral,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,5RvmMpKQAU71EREKLF63,Coriandre,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,5RwVgGIarwDh7wCVIe0j,Domino's,73 Rue de Lille,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,5WIdaBTT313yuegNnjjQ,Istanbul Kebab,,,saint-chamond,France,NO_ADDRESS,Pas d'adresse
+restaurants,5Wpsv2AHl3N3AbyOmJAe,Funny Boy,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,5g4L7a6jIo85gKVBHqIZ,Tour Saray,,,charleville-mezieres,France,NO_ADDRESS,Pas d'adresse
+restaurants,5hNXC2doqHnn1gZjQKyc,Happy Times,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,5knShgNVfKNq3Q9Rqs9P,Pizza ino,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,5l30MtYCd6NiF9nWGjr0,Pizza Go Kebab,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,5obM0fJbiCymTL2ma7rg,Pacha kebab,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,5y1hPvH2CTbxU4UgsV1g,Deli’snack,,,poitiers,France,NO_ADDRESS,Pas d'adresse
+restaurants,5yrtoOPpnZHxdyIcI8RB,Restaurant izmir,,,macon,France,NO_ADDRESS,Pas d'adresse
+restaurants,5zsGBbptYB0vJRvHYko8,Chamas Tacos® Montpellier,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,60WfUtjny7P6ywKlrO8W,Murat Kebab,,,laval,France,NO_ADDRESS,Pas d'adresse
+restaurants,62X7NOWaUnd5rjoEHqWt,Au four et au moulin,,,vaulx-en-velin,France,NO_ADDRESS,Pas d'adresse
+restaurants,62XDJunifBHdkoSXKCG2,Ashford Pizza & Kebab House,25-27 Tufton Street,,Ashford,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,62azjQ3ZFYOprgqRWJk2,NACHOS,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,68ezwnnmx8s7NDdx6NqE,L’Oasis des Saveurs du Maghreb,,,poitiers,France,NO_ADDRESS,Pas d'adresse
+restaurants,6BK3d2b0JcYYiYhcud5o,Le paris kébab,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,6BSgQabH7zY05RBtfSCY,Malzeville Kebab,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,6Br45ZnQc6H7MVP9cCzQ,GROOVY Monkey,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,6DpuHGkceVRHPruFv8Oc,Kaschmir-Tandoori,59 Rohrbacher Straße,,Heidelberg,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,6EurjIwZ3m6p8C61iSch,Europe kebab,,,nevers,France,NO_ADDRESS,Pas d'adresse
+restaurants,6GekWlx9vaukBuSy7S9k,Pizza Bordeneuve,Chemin de Bordeneuve,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,6Henub9OjeZhhqrpNuQv,Nizam kebab,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,6I9Ne04nYrlU3AiRmd6E,Le kebab,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,6J0O1QjRo9rnxnHYeDjg,Pamukkale Döner & Pizza,94 Fischerstraße,,Duisburg,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,6MosRFBpKviyO7Zi4G0G,Le manga,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,6Os4WWb6EZmJSEsn4YRv,Volkan,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,6PMCwGrObiMDDvjIpsyu,Fresh Burritos Nantes Centre,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,6RN7G2zIgzVXmbE1n0oS,Oxford Grill,30 Oxford Street,,Bristol,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,6Se1MpIiAqTZz35fKzLb,Habibi Grill,9 Insterburger Straße,,Frankfurt am Main,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,6TTN2sm1PpCHJLb1JHMT,Hallal kebab,,,poitiers,France,NO_ADDRESS,Pas d'adresse
+restaurants,6Udob7a4eQGwJUVvuOsQ,Amel kebab sarl,,,cognac,France,NO_ADDRESS,Pas d'adresse
+restaurants,6Vc3UY5quapx3OH6QWTJ,Le Bosfore,,,carcassonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,6WgpiEZCVe2jCX2OGDPq,Smiley’z,135 Rue du Pont Neuf,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,6ZUqBWeGqgNLJIOutwPN,Brequigny kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,6bGUhxdULVXdjuLIsSI3,Salama kebab,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,6fgFeU8GXFFzgDMiTow7,Snack Les 2 Muriers,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,6flpJJVC6xTT5akilrBG,Palu Grill Haus,32 Leipziger Straße,,Frankfurt am Main,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,6fxuawgEEH2FoNBlZgaC,La Soumame Grec Gourmand,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,6gvzs0OW2pjklsdUUwmA,Kars Bosphore Kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,6hZuOxVaN3fVfYUt22a1,Sandwicherie Le Camille Jullian,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,6i0es9erFufVWNWICrAU,Mer Caspienne,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,6maxHAiT4zrPzOg1sT1q,Kayanes,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,6uF3dnR5XEvg3411Et6L,Just to eat,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,6xbxHjyj6C0a4IfiykJ8,Sitamrat,55 Talstraße,,Homburg,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,6xn8AYbOv8coyvwYtZBG,Dino’s Pizza,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,74KZcrBgDz1SxDioEnVw,Kebap 98 Pizza,57b Nieder-Ramstädter Straße,,Darmstadt,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,7DV9BTK8ibpHNLhGg0Dl,La Colombe,,,gap,France,NO_ADDRESS,Pas d'adresse
+restaurants,7Eg6ZQEMQu5e3CBb8dVR,Le spécial sandwicherie,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,7F1rl4wm1IeXayq5S7ky,Le City,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,7FdGqqeQplA1MUASmpr4,Beytna,44 Theaterstraße,,Aachen,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,7HMmbs5ojkbZKEqsgXdZ,Olivia,149 Breisacher Straße,,Freiburg im Breisgau,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,7JLrwmRwakIwqgue6pX4,Le Bahut d’Ali baba,,,montlucon,France,NO_ADDRESS,Pas d'adresse
+restaurants,7LSt17MDMx3P4WU2KTpt,La Casbah Poitevine,,,poitiers,France,NO_ADDRESS,Pas d'adresse
+restaurants,7M36KhmVxbxsjE6o83Io,Ristorante Da Pino,3 Altmarkt,,Schwelm,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,7OidCya78vLn5Uy131R1,Montreuil Express,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,7OkcqCtuklSK0aY0z6u8,Saray,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,7Pf2lYshN67DhN7fUhjt,Le Morfal,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,7PpPo9FiFALOIsZsowwM,Dogan Grill Restaurant Offenbach,2a Ottersheimer Straße,,Offenbach an der Queich,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,7QhPL5UPjl2TFIvYcd5y,Le Régal d’Orient,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,7SCmnolI1GSZQt7U4UPG,Maison Didon,166 Rue Saint-Charles,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,7WZykpggmGYviRSSVPzZ,Spitz,8 Sterntorbrücke,,Bonn,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,7WmQfyjqO9kHiJjrCBk3,Orient,18-20 Adalbertsteinweg,,Aachen,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,7ZMRBbbr5P9CSxEXdQ25,Star kebab 2,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,7cJTV3GHjxivTqWKHzQM,Délices Du Bosphore,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,7iUxel6Vdw5XRh9LlRRG,Chez Oim,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,7orfS3Tx35TpAd2UXFJp,Chicken Spot,2 Rue Jean Corringer,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,7rj4uY2j8wRA7vBEJDvo,Sandwicherie La Route 66,,,macon,France,NO_ADDRESS,Pas d'adresse
+restaurants,7w0DeIg22VI80wjXHerJ,Kebab dabray,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,833LH4yM10464rEVTVYB,Restaurant Alanya,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,83xJWndxJ99wpKs4NLS6,Le régal,,,vichy,France,NO_ADDRESS,Pas d'adresse
+restaurants,87QF2T1iyNy7lYrrD1Wp,Mer Egee Chez Apo,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,88DoW8W6KssyJNTq8kIi,Samsun,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,8CrDt7Hxk6HaXUaSPfZa,Yerevan Kebab,,,gap,France,NO_ADDRESS,Pas d'adresse
+restaurants,8Ebcxft0JLk6uIi9mBGk,O Basilic,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,8FfU2dtD3kRdOFQWoMsJ,Snack istambul,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,8GXTJmMm6kNL3WOPeh8O,Chiko's Grill,7 Ludwigstraße,,Aschaffenburg,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,8NPaAIBLfJpASe4R0eEc,Les délices de Tunis,,,palavas-les-flots,France,NO_ADDRESS,Pas d'adresse
+restaurants,8Qh9ryqP08AbmFMz5XoS,La Haubette,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,8QuB5omxAhgdsOgUzcNP,Erkan's Kebap,167 Hauptstraße,,Hemer,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,8SMAiC54T6yckhtVM39S,Ceru,7-9 Bute Street,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,8T8D0epllsrqzgjNdcte,El Manar,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,8VBJhEpxD934oSWs8r1r,Royal Mahal Norbury,1538-1540 London Road,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,8ZURFGUkXerovpBqeSlg,Restaurant Ephese Yusuf,,,sete,France,NO_ADDRESS,Pas d'adresse
+restaurants,8ZfFLz6EIoZfIQIuIhri,Piou! Piou!,229 Rue Saint-Denis,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,8b7sGDaDAdevTuxH7616,Le Snack Berbère,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,8cd1ETtCvsiSLs2DHvvA,Pizza uno,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,8cjE8oTvj9PCmu1jhMhc,Funky Burger,,,le-puy-en-velay,France,NO_ADDRESS,Pas d'adresse
+restaurants,8dZSJux7t5kHcNY6qIwJ,Top Burger,,,carcassonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,8gDSi6ObZLCGdMawvOyv,Hey Jerry Sandwich & Co,133-134 Goldsteinstraße,,Frankfurt am Main,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,8gbgFPio7YHR66XRIAYc,Ozdengiz Serdar,,,saint-quentin,France,NO_ADDRESS,Pas d'adresse
+restaurants,8kN2kioXVTMITCMhfoUM,La Petite braise,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,8lW9yC8nwt3FfegiWAgU,La petite pause,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,8nlFH57NzrpsR3euq2Q9,La Corne d’or,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,8pHmZbwCqmepnlu6bZDU,La Rose du Sahara,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,8rvlSo9dEJDnspr3KFUJ,Chicken Alpes,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,8vXmpdQiUM3CmAFvGv4r,doen doen planted kebap,8 Josef-Hirn-Platz,,Stuttgart,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,8y64KZGm69fsbrZNdSp7,Zürich Fried Chicken,41 Niederdorfstrasse,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,8yXB12FA5OUeRFEczMEO,Dilan Kebab,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,94d7ThqY37rU1acijtOq,Le Spécial Koudou,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,958LbKakNwD5ZlQWdOg4,Big kebab,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,99A8FIPC58ZV2JF0sYyt,Istanbul Grill,394 Avenue de la République,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,9MCtOcu2hRzNogjD3NB8,Senia kebab,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,9N9Y12uKk2O1ZYIxk3Cd,S.o.s pizza,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,9O70Z6idfnQk7FqUfNXd,Pachamama,,,saint-etienne,France,NO_ADDRESS,Pas d'adresse
+restaurants,9OkGBQkCEy1ydy96KkrH,Baskent,231 A Bevrijdingslaan,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,9Uke8NHzXalcmjVhpT0t,Le mirage,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,9bKs08eND1UyverP4sln,Sandwicherie Valmy,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,9bMpphP6s9aWes2Thamu,Multifood,,,saint-fons,France,NO_ADDRESS,Pas d'adresse
+restaurants,9gG0ctOZYtkf8Jna47y9,Doner kebab etoile girondine,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,9q4S8Je9KI5g8air4RpQ,Factory & Co Faidherbe,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,9rolx7tMykpopfADR8kE,Le Golbasi,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,9tVAmADT4KDMjuz11JEZ,Gaziantep Ocakbasi,96 Holländische Straße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,9wZZynm02cI4QIj43X7U,L’Express Kebab,,,vannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,9z7miNclU4SXQEYryhrb,Favourable,58a Bellegrove Road,,Welling,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,A1IjytAnF9ZXwMzErTtT,Food Room,49 Heggerstraße,,Hattingen,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,A48h5xhCeGGbLm5xDT73,La Strada,24 Place Beauvoisine,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,ACWMqhKf4DYtUq4Q385c,L’oasis,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,AF4HFp0f1l70WJyg9wgb,City-Kebap,15 Marktplatz,,Furtwangen im Schwarzwald,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,AGMIMqNni3WzM40OAVUc,Au Bon Goût,,,montlucon,France,NO_ADDRESS,Pas d'adresse
+restaurants,AKR15LinwI0PmpLMlYBM,Le soleil de djerba,,,vichy,France,NO_ADDRESS,Pas d'adresse
+restaurants,AM3RusemYpIf7Jxgfx31,Salsa,,,creteil,France,NO_ADDRESS,Pas d'adresse
+restaurants,ANYSZMUYaLmRHyScEwwY,O Gourmand,,,hyeres,France,NO_ADDRESS,Pas d'adresse
+restaurants,AQV67bg7LKRKGDRpHuGU,Take Out Burger,61 Königsplatz,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,ARfLcDV78Oj9VChUQlge,Carre Rouge Kebab,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,AToBfHtm84dTSAZtrk5W,Rania,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,AUBOXmJMfNVEaPHJ8kTc,Istanbul Kebab,3 Rue du Bercail,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,AUhoawv1q1YRVZejBUF9,Bodrum Grill,12 Avenue d'Andromède,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,AVpLUUkguudZubyVY7lc,Eurokebab,,,narbonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,AXBpqGxBW0zXwzBF5dXB,Authenic Grill,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,AZkBKYdFZTqr2d6xrCui,Le Tacos,,,saint-etienne,France,NO_ADDRESS,Pas d'adresse
+restaurants,AaIhKLgNTFyy94MNePoF,Maxi Tacos,10 Avenue Marie Reynoard,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,AiI2u8WbOYewYRVhKP0a,The Sultan Of Pizza Kebab,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,AkXYE9B6cKB8Uo3cA1Lq,A l’an k,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,AmiuxU7gp3oLIuuyNUKk,Topkapi doner kebab,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,AowuoWquMytTxVGz0gMz,Tacaps,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,Aq01XtQcmIMEeazwTmfT,Lokanta,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,Aq4sjHFjnGpb6hYk1LzP,Greimerather Forst,53 Hauptstraße,,Greimerath,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,AsRoMdW4Iye2zkgFQn6m,Ciros,,,valenciennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,AtfinGw66JLjPrqqrQ4Z,FOOD BROTHER,12 Hamborner Altmarkt,,Duisburg,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,AtzdZTQYkO4yUEBMd8Rc,Kebab du cassin. Chez ALI,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,AxSWbNfIY7EilPoyYsP8,Allo pat’a pizza,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,B172SmnGUHdhBQZWmYYc,Haval Kebab,,,annecy,France,NO_ADDRESS,Pas d'adresse
+restaurants,B3PrMcasuwPVcckmGMHT,Le rapide du galatasaray,,,arras,France,NO_ADDRESS,Pas d'adresse
+restaurants,B504uGmRr322fIwWBq80,Anatolia,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,B7p79Ef8Wwme9qobl2K8,Chamas Tacos ® Belfort,,,belfort,France,NO_ADDRESS,Pas d'adresse
+restaurants,B89VI5ulZjo8umNRnt5v,Premier Kebap Monaco,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,B9p9oWCWblXIwBlfNiXK,Ankara kebab,,,narbonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,BEXcHvZ2qXVYgQlWKuh0,Awa Grill,36/1 Am Elzdamm,,Emmendingen,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,BGta76XKZIGJ9PuNd4yS,Le Rendez Vous,,,laval,France,NO_ADDRESS,Pas d'adresse
+restaurants,BLBq5uceC3hKUPHZyOWk,Restaurant Cappadoce,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,BMOLrfGD8Jn5uFbKsEw8,Chez Deniz,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,BMOUQR2bmYbO9nusH3Gd,Chicken Shop,79-81 Putney High Street,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,BMPS5a0az7XjM1qUWWVY,Kohcora,2 Cours des Érables,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,BMykFiNKg0f2zQbQJB3r,L’antalya Kebab,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,BO4EcFyY0IyrNqbxDZom,Paradise,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,BQLN2zOAasEK5EdLYCk0,Gjakova Imbiss,9 Parkstrasse,,Goldau,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,BUFvfE4XDpQQR8Sh40Dy,Galice Burger Grill,106 Rue Saint-Denis,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,BWpSsY5gFDIEepWTKFlV,Mykonoss Victoria,No: 63 Wilton Road,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,BYD6jM1t6nQVlmlEim6V,Chez Meto,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,BYPcHeLjgF4LOLF1NZlb,Turquoise Kebab,12 Rue Jean Ligonnet,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,BZtLY3sMAw2qljC6fuFl,Popeyes,43 George Street,,Croydon,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Bav7996HXmxpVKHo9bZA,Marechal kebab,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,BfNHX9gV4Ldg8b46K3bz,Ranya,41 Fife Road,,Kingston upon Thames,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,BpixJbk9k23u66PNDrSc,Chawarma Restaurant,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,ByOufupnV6pVDnLALPrQ,Edessa Burger,,,cholet,France,NO_ADDRESS,Pas d'adresse
+restaurants,C0Xh3KGMVFntF1bfAyZr,Anadolou restaurant kebab,,,charleville-mezieres,France,NO_ADDRESS,Pas d'adresse
+restaurants,C0vIx3vGd85vpHtUoZz7,Rapido K’Bab,,,meaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,C1y2ZhsyrXM8zS7BCAgl,Mahi Pizza,,,carcassonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,C5W9CdLgn96omr7kVWkG,Mac doner,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,C5tlmQWw9HIuQxxatI0r,Celik Kebab,,,avignon,France,NO_ADDRESS,Pas d'adresse
+restaurants,C6ozCRJMjWiviUWfe8l6,Auberge du kébab,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,CDRhpfZHcBZ1BH8YnuU8,Le 626,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,CI9NxhGXuXlvoHLbbXiV,L’oriental kebab,,,vichy,France,NO_ADDRESS,Pas d'adresse
+restaurants,CJoePycN4v8f6mqerA67,Chez Tonton,,,saint-chamond,France,NO_ADDRESS,Pas d'adresse
+restaurants,CL6hAXvOckEecWWLzy6N,Gunduz kebab,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,CLu6G34wWKL2FqUPlbwD,Mac kebab,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,CMVrIhghIsK3TQSsUf4u,Alexandrie,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,COhGfdMg5aJCUtMer5ZJ,Star kebab,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,CPcgqJsaWxIJnsmhm5yo,Konya kebab,,,saint-fons,France,NO_ADDRESS,Pas d'adresse
+restaurants,CSRHcMOM7Z4mvGXct5gq,quesarito,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,CVSvDQvQFowCWL9NCFP7,Quai 55,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,CZFvcZXsc3JKZBxYkHwL,Keko kebab,,,annemasse,France,NO_ADDRESS,Pas d'adresse
+restaurants,CadCJUYrFJ2uANzbuDvl,Star Kebab,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,CcLClDOWMiKHLjmH7F0c,Kiss kebab,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,CeqEfqZbXQkxONPm2nFg,Fun kebab,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,CgNPqAY6IBCIsutY3ByX,La récré,,,pau,France,NO_ADDRESS,Pas d'adresse
+restaurants,Cpcy4RHrzGEa5BKsDhMv,Kebab sainte claire,,,annecy,France,NO_ADDRESS,Pas d'adresse
+restaurants,CrnLy37Iv3n9txGGIQjc,Lalqila,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,CsY8wOG3OjmDQWDCoaBV,Pizza salam,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,Cscppi7uyHd55CObzJb2,ISTANBUL Grill,11 Vohwinkeler Straße,,Wuppertal,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,CulyFzQrcNHg7CZmnATj,Battaloglu kebab,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,CyDOHZGJWrMUlEdvroRO,Chamas Tacos® Grenoble,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,D1aPzNeItowLfoT6oCMv,Le ney,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,D2kF9b6wEBBFRuDsItIF,Chez Ali,,,valenciennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,D3Bhie2jr6TIb1jpDEPc,Le Soleil d’Istanbul,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,D5gfKWuxeQRml6j45ktD,Le Clem,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,D74Bh8xk9osaKXKZWuaD,Istanbul Kebab House,11 Pevensey Road,,Eastbourne,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,D7bCGTlw8cxGWxK2lzYJ,Shai wam,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,DCjDwUsHjX0RCeiptoyP,Tele-Pizza,6-12 Fritz-Vomfelde-Straße,,Düsseldorf,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,DEzBzdqTWvoANeFpHRPf,Mevlana Restaurant,51 Wichlinghauser Straße,,Wuppertal,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,DFqOmCUSRbh54cLOsTDs,Talha,85 Boulevard Saint-Symphorien,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,DIjoIzJFeLgR2R1XdC45,J’aime Montpellier,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,DJvUEERh2D1ai5ACJrBZ,Genas Kebab,,,bron,France,NO_ADDRESS,Pas d'adresse
+restaurants,DKRDJ7qUrgo3SOUppVGD,Izmir,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,DLEQlJ8lqspETg97OUSt,Chez Ahmed,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,DMnWryFIgMAToyTigQgl,Le Delta du Strauss,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,DRJK8nxSfQgmfsaO5B15,Saladin,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,DTDFJEnXSHwnEaDxf9w3,Dersim,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,DWFJOQnrCL67OuNfPHOu,Kebab tour de l’Europe,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,DaniSrkLs7baqdHDHBkc,Le Grec,,,saintes,France,NO_ADDRESS,Pas d'adresse
+restaurants,DcZkSMeIyQnCqRamn0uN,Beef & Co.,43 Friedrich-Ebert-Straße,,Wuppertal,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,Dei1kXs1g1r9MtO2yo0L,Döner House,119 Heerstraße,,Bonn,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,DhGWksGYUuoWGAsyPlHW,Golbasi,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,Di5WfGFy8Xin6U0wTl0z,Select Food,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,DjKHxi92klbFHkFMeuYg,Lezzet Istanbul,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,DnRtQCkOrKLFMcuGOzDP,Chamas Tacos Grenoble 2,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,DnTWrrjEtjC7EALKgga0,L’Escal’Orientale,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,Dr3GA2ZLDobSkLKw35kK,Istanbul Döner,16 Lindenstraße,,Ennepetal,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,DtU6rUVNUhuOipJgXHZn,Bossfor,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,DuVZEpuo4mCFa3rBLQVB,Le QG,,,sens,France,NO_ADDRESS,Pas d'adresse
+restaurants,Dx61mDlIodv8M7eMYTju,Orcun Kebab Distribution,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,E12bB1zAS4VwFy6S2yRl,Papagahoo,,,aulnay-sous-bois,France,NO_ADDRESS,Pas d'adresse
+restaurants,E403iLjtr0WxiDUcjEET,Popular Pizza,50 Smedenstraat,,Rugge,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,E89ep5psPtCFgxFw12tr,Ramen,11a Via Melchiorre Gioia,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,E8b4hPV6RkxNr9IqztXo,Royale pizza,,,vaulx-en-velin,France,NO_ADDRESS,Pas d'adresse
+restaurants,EBXuawRHd1J6gXhUbTpC,Restaurant Ciftlik,,,givors,France,NO_ADDRESS,Pas d'adresse
+restaurants,EDd1wZ7ruTHkyhiFa1QI,Les jardins de Marrakech,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,EGhJEkv1ahgu3jbv0CtE,Piz up,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,EKBzCjLMsJ7nG5QgOMIc,Bigoss,,,vichy,France,NO_ADDRESS,Pas d'adresse
+restaurants,EM2VZuxu5aila9H2RPsy,Le bosphore,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,EPOepfkkkHh6A2RPQB7a,Chahra-zed,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,EQbypHZ5abZ6RKCtfzlh,Cem Kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,ES1xfBrrE17bPmXtOp2C,Arkadia,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,ETRHRli7XBR0NEmy6sI0,Niss’tanbul,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,ETyE70URlUFPK8SPJsBy,Tavolo,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,EUaCiABM8u5dJ0I29ibW,Habibi - Syrische Küche,22 Nieder-Ramstädter Straße,,Darmstadt,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,EXkI4TgxEdDp4LQmwHzS,Snack Club,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,EXuJqLsPCmiRQJzq55PY,Gunal Kebab,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,EaAO31U9ND8pHROsIbWr,Kebab Des Alpes,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,EcBkdGWFp4s3ZxlC31Ua,LB Gom Gom,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,EcyVTWBhsLdsKAysnesp,Le marrakech,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,ElFMLZlurVblJnSKqOaX,Big Burger,57 Avenue de la Libération,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,ElgAATQkjJ2RP8GrJdXi,Espace express pizza,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,EmiZWxIFSN665g3tNwEI,Le Républic,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,Eotr4gUhJrpWNhQSmcBi,L’INEDIT,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,ErPpXSYuy1wHAdz0YsTI,L’ oscar oriental,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,EvYN7AuXKQlST7U0QW2H,Shalimar junior,8 Place Saint-Jean,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Ew05xphEeFtuRQpo2to5,Le Naama,23 Cours de la Marne,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,EzEeaUovcu7FQyrvdoCO,Sezer,,,senlis,France,NO_ADDRESS,Pas d'adresse
+restaurants,F1a6hbCQcqGbkPnlnZJI,Delicio pizza,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,F3p6HrF7jPfVhCH3lgIE,chicken SAJ,179 Berliner Straße,,Wuppertal,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,F5nALrurC9onSOigdU53,Snack Firat,,,thionville,France,NO_ADDRESS,Pas d'adresse
+restaurants,F6wHSSC1GuSWaL2zD3Aa,Burger King,2 Saint Honoré,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,FASEYcryZxm1nI5P6cEZ,Istambul,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,FBwmhxIQ3hHn5FYVcDJY,Alkan kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,FC5Y0VlTvFJKrbz1iYj4,Sunset,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,FErpM6L5WpUuRzrOfYnw,Au sushi,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,FFFUY4EEB2SjEefQp9To,Snack Les Freres,,,thionville,France,NO_ADDRESS,Pas d'adresse
+restaurants,FFzmTv3Kdv6qYCJIfZdi,Kebab Melissa,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,FGI12TW1SUO2wOMLpBYR,O’dwish,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,FIHSeDIyVNpYefb8lsYD,Modena Pizza,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,FJAFlKe68utuNRx9GnDp,Nour Kebab,,,blois,France,NO_ADDRESS,Pas d'adresse
+restaurants,FJjrDOl6beQhpdnefEB4,Chez Christian Pino,4 Rue Jean Joseph Génissieu,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,FKnaypcKFYL4aXV6wEfu,Hé! pâtes moi,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,FMrZjWogeIlHKuWKIvHp,Le Florian,,,ales,France,NO_ADDRESS,Pas d'adresse
+restaurants,FNQUGucWBiZsAK0Jy7FX,Aux délices,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,FObddK9VrKNH1mzBeDkA,El Mendil,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,FPJnvnnjaMnmhsRGlZVE,Tricolor,8 Cours de la Somme,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,FRfgHjYHFRdP22K5K5fu,Donya kebab,,,montlucon,France,NO_ADDRESS,Pas d'adresse
+restaurants,FUlBNYrYafcTbJnN8CdA,La Goulette,,,meaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,FV0I6f0PzOkfphfDaNqg,Kebab numero 1,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,FVAwjRbBU6gjPhYQNulJ,Snack Mevlana,,,saint-chamond,France,NO_ADDRESS,Pas d'adresse
+restaurants,FZmKVLX0dnDNHaZwdHSH,Mosaique pizza-kebab,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,FaBF3YjIagZT9kXhpWr7,Abi's Luzern Kebab,13 Theaterstrasse,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Fb623icPxBda7CAqg3qz,Kebab Annabi,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,Fbww8L1PGpSHFRarBZSg,Chamas Tacos,46 Rue de Paris,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Fgl8kGOM0qj3QvjeNNf9,Hot Kebab,,,blois,France,NO_ADDRESS,Pas d'adresse
+restaurants,FhfA690XUKAEmjkh1bId,Oriental tacos’n chicken,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,FilMDsWthMF9Oo5NfnCK,Bizim Kebab,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,FkLIwmr8u4mzvdVVQY5j,Le Bap’s,,,annecy,France,NO_ADDRESS,Pas d'adresse
+restaurants,FzM07CJYk37jUbs9DW9p,Five Pizza,162 Rue Saint-Denis,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,G1Da7rrJ6amUNDv2Kp4I,Bosfor,,,verdun,France,NO_ADDRESS,Pas d'adresse
+restaurants,G2STcZZKgDrKDOrg1pJb,Les Délices de la Tour,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,G7Ghh7aMPhOwGCbeqqzc,Restaurant Akdeniz,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,GAvJhavRJkJXbQiFEdTY,L'Angelina,61 Avenue de France,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,GIvH0HXf0U8xrMNdtk6e,Le Battant,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,GMl8ZGzQ2z7Dw0PbutaF,Fast pizza,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,GOARLordkbLck2QrorBH,Nono kebab,,,vichy,France,NO_ADDRESS,Pas d'adresse
+restaurants,GRpk37A0l15LyqSzl6Jr,Lil’ sushi,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,GT3CHRQkUV50jyHBQ7IT,Plaza kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,GVMGGZEfjNOAk7sePTM3,Munzur Kebab,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,GWeIIlozN5tZ2dYS3lLt,Antep Grill by Adem,90 Hauptstraße,,Overath,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,GXVuNdTEJmjHe4ggdkyT,Le Kebab,14 Rue Perrin,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,GZslIZcfLD4hen5AwjyW,Le Kebab,,,aurillac,France,NO_ADDRESS,Pas d'adresse
+restaurants,GaaL5FSwDvQUUqNzuxtI,Mac Time,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,GqYpxUViLzz5NgKbZbbp,Au P’tit Kebab,,,cannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,GrhtsmnP5KoABnYhAUX4,L’Anatoliane,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,Gtig6H1EsW7rNz0ppEBW,Istanbul,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,GvIg5rk2BsDKZ0REuwvT,Le Sultan,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,Gw49wQ1XH7qmHoFh1uLW,City kebab,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,Gynm0COyTGyavPGqrEr6,Green Mosaic,18a Broadway Shopping Centre,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,GztjUQhdL78tcRwjhvl6,Sur le Pouce,,,montlucon,France,NO_ADDRESS,Pas d'adresse
+restaurants,H0wfGwrTJjVvNdn0cp3E,Cappadoce,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,H3Ju1MeHseNv2PM4LLvy,HFC,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,H9TYv7b9VWgaESfQLv1n,Fresh Burritos Bercy Village,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,HAhtw8rH25pwal8d26lm,Maxi tacos,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,HCunVKL9FuWxokpdUpUY,Bosphore,,,le-puy-en-velay,France,NO_ADDRESS,Pas d'adresse
+restaurants,HDMYhT8QTUSWIwAWo66u,KAROOT,77 Phoenixstraat,,Gent,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,HDYol9PZQKqFBlHv4TsN,Le Fast,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,HEA93acC3Lw4Qf0kK2re,Restaurant Snack Medya,,,thionville,France,NO_ADDRESS,Pas d'adresse
+restaurants,HHA9Efd79PoJpyC3Zcvx,Anisse,,,vichy,France,NO_ADDRESS,Pas d'adresse
+restaurants,HHTxSV8l1dWqzEhINSNO,Le Saint-Augustin,1 Rue Jeanne d'Arc,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,HHerqNs0O7a94jXQXUYG,La petite fringale,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,HM1opERXif6zPcwCmxRh,Mairig kebab,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,HO2uoBfNvGXLHODr17kN,Stadium pizza,,,aulnay-sous-bois,France,NO_ADDRESS,Pas d'adresse
+restaurants,HP7Dv6A9Vvru9srmmJuS,Kebab le turquoise,,,roanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,HPFhWPnDCytJGbnDBXlS,Mestizo,392 King's Road,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,HPT680nV73iooxSi1l9x,Snack avenue,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,HQfKUp0OUTzzGHkzJWrm,Chillies Grill,7B-7C St Georges Circus,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,HSWCtzITx1dj4cygAeEy,Kebab Istanbul Pau,,,pau,France,NO_ADDRESS,Pas d'adresse
+restaurants,HTkCCDuaDlyiRP4EHt1Q,Maxim Grill,2 Bahnhofsplatz,,Iserlohn,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,HVplXO8sUcXWQBEE2VeW,La Petite Turquie,,,thionville,France,NO_ADDRESS,Pas d'adresse
+restaurants,HZvFvwfmXqQgveP2gNQ1,Le Corail,,,saint-etienne,France,NO_ADDRESS,Pas d'adresse
+restaurants,Ham8zJvOtR1QtvVMIVrx,Dok Koon,15 Kammerstraat,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Hc4wWeee6oW4xQslHADN,Sultane Kebab,,,vannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,HcWFIJ1WdNYYw1GGLgjP,Eldorado,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,HfYYuCpmwJesnHTLQQkS,Kebab Plus,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,HkNQgUAwzUwQml2H82Fb,Broadway pizza,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,Hlt1DhozTGMMBFSuJFJ7,Un voyage à Damas,13 Quai de Marans,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Hm4PWKnZIJrfGWexcmse,Today’s Burger & Chicken,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,HoMEZlwFLLCoiCo8NDyG,Ezzahra,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,HojgJJsFxT2XsYa34ih4,Bodrum,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,HrHHkRsaRTJWN8mtcSLh,Snack Saint Roch,,,saint-etienne,France,NO_ADDRESS,Pas d'adresse
+restaurants,HslbPhQnaGUaaDQiXxp0,Bienvenue chez deya,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,HtOWeU5mDEe0mJcv6JD6,Chamas Tacos® Villeurbanne,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,Hu0bzE9KX08Xh4iE1eEx,As du kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,HuFwGVvY2PxWmQlsiS2N,Le king kebab,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,HxyVFrgpFVA01c7dDb3Z,Kroran,93 Boulevard de Sébastopol,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,I3Ggm1ueXKMfB9aIYsUL,Restaurant Saray,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,I4NKGL9m4qIfUAHPkQqF,Zozane,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,I8OMD20Mxpw3vJ7pLPwa,Sofra,162 Via Nicola Antonio Porpora,,Milano,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,IJWlsLS06wcCgI7o9SVW,Fries & Friends,210 Koolmijnlaan,,Beringen-Mijn,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,INX5Evf2KGLouW7yjIYm,Le Bled,,,vannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,IONmdsFJ9XHVBcslBK67,Ana's,37 Hauptstraße,,Friedrichshafen,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,IQ5U6JkDIlWjVihYJkKj,Miam Miam Kebab,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,IRZ0hFVmOrervMwdMqnP,Le Metropole Kebab,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,IS6smUD3gJIGiIumMRo4,Restaurant Efes chez hasan,,,meaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,ITGMA42BRBDTGR6tNJPo,Desi Khana,84 Tooting High Street,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,IWygAZGMWtSSIPWy8xd5,L’Encas Kebab,,,vannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,IZoVZlgpXL3fYAiNguaT,Omusubi Gonbei,27 Rue des Petits Champs,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Ibx1VulKSgeYYVYzvbXs,Pause kebab,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,IrzfgAn4Ydr6yZkiVNgR,Campus kebab,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,J09pi5vTAjl7is1Cw0gd,Best Grill,16 Marktstraat,,Ninove,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,J0uXRlCIqLbJ5y0hZtuD,Les Sables D'Or,223 Rue Sainte-Catherine,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,J39z6eIx9BkAzR3YsZjt,Schloss Restaurant,58 Friedrich-Ebert-Straße,,Wuppertal,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,J3wguXmh0CXZjpABGS38,Turab,,,saint-chamond,France,NO_ADDRESS,Pas d'adresse
+restaurants,J44BYXzamIwokl7pujI9,Maidstone Road Fish Bar,210 Maidstone Road,,Rochester,Royaume-Uni,ENRICH_FAILED,Enrichissement impossible
+restaurants,J48T9o9CxCNcTWAQ3pHT,Pacha Bar Kebab,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,J4RdFmEzQuHjedRHfXxq,Grill Istanbul,,,saint-quentin,France,NO_ADDRESS,Pas d'adresse
+restaurants,J82Jpm8zhoVAb8mcYHBw,Linda,,,meaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,J9UScxTlUD3WCMMpGIoN,Mister kebab,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,JBDnmz6qYft72z0GYDJ5,Isparta kebab,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,JFb6DQFO9590fdeaEs63,Anadolu,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,JHyOz02QAKJS0FTESqJC,Tarboush,14 Rue de la Cossonnerie,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,JOyZmewNV6LIhR6cxyx6,L’Indien,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,JStf45RkrcOKv71is0th,Le lunch,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,JVR0Mftx9GoLhWkMN0On,Le Royal Kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,JVbYXbpWXDjNJ7AU2NvL,Ada Kebab,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,JWogj6fggM2cz1Q1VS7u,Saveurs kebab,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,JWrui8OUfzsAYedVODzm,Urfa Kebab,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,JZHQ2aIyjx8ewa5hE2J4,Le Bosphore,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,JbsCrmkD9blhqgTdP9PB,Le zmen,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,JdOwILxUzd0vD4nC2Bgb,Istambul Kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,JgpFKwfDyYsfS6AKx48R,Le Jasmin de Tunis,,,versailles,France,NO_ADDRESS,Pas d'adresse
+restaurants,JlWOLBZ6pLOPhC7PS0Ir,Petalina,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,JllNRvfVXWpr0jovNfdj,Mao Saveurs d’Asie,,,creteil,France,NO_ADDRESS,Pas d'adresse
+restaurants,JmxoCtt6jNAmcpz5kcWn,Le Palmyre,,,moulins,France,NO_ADDRESS,Pas d'adresse
+restaurants,Jy75eofuDtFMkHZlgXxq,Habib.s,,,dax,France,NO_ADDRESS,Pas d'adresse
+restaurants,K294E8gVXTUqdu7zTlpQ,L'Anatolie,30 Rue Lecourbe,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,K3NaNMII1vktmhWy9fv4,Efe's Kebap Haus,11 Rather Kreuzweg,,Düsseldorf,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,K53zdYarZprSPHFw1l5L,Baraka Kebab,,,laval,France,NO_ADDRESS,Pas d'adresse
+restaurants,K6u3SyBeUwxnkS6XodsZ,Coupe Faim,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,K7l1Ngubmo0di97muRBf,Le peshawar,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,KAfkonngo5K8V3IIjkHN,Chiche Kebab,41 Rue de la Poudrette,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,KGPGApsIFSOpKUteerdH,Snack kebab de la Gare,,,avignon,France,NO_ADDRESS,Pas d'adresse
+restaurants,KGfDNapjJMVIl8L1DN2A,Le palmier d’or,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,KHtyotc9k287eh6YXG9E,La Pastanet,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,KKlpUORZNwOV8a4h0FYS,Kaany,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,KMRzVAptDd1fAylKTLVp,La Fancy,117 Cours de la Marne,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,KQZTYPDsyEE0dt8fbcBU,Doktor's Döner,74 Dotzheimer Straße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,KR7dFqwBCnXDdoYJaams,Boucicaut kebab,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,KUUODklqVyAo88H7twUd,L’Eden,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,KVlt9xB4Ru79wbVVkCOA,Nabab,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,KVvZCBgQWocRmT4meLRC,Snack Konya,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,Kc4zQ8Vu78DyLcCXg1US,Bugaz Süd,19 Hamborner Altmarkt,,Duisburg,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,KciaRJN3yqDzuk2UnyTW,Kebab de la place Fontbarlettes,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,KeV0skhyvvfueaKLRHMA,Zak kebab,,,lens,France,NO_ADDRESS,Pas d'adresse
+restaurants,Kf7h8lwaZGoha4TME59l,Chicken spot,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,KiWzZyi7ubNb332LkGTD,Castor Pizza,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,Kjs0fAiP8UP0SdbrGfph,Olympus Kebab,,,macon,France,NO_ADDRESS,Pas d'adresse
+restaurants,KklBnHVzA1L1sYYc1Unq,Le Grain de Blé,,,aix-en-provence,France,NO_ADDRESS,Pas d'adresse
+restaurants,Kq90NkJXVedzQtujOIgV,Aliyans kebab,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,KqbQ82aDpdBnA1ZuSOui,O’malo,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,KuDKIQHr6KmSJJIZDFR8,Westgate Fish Bar,5 St. Dunstan's Street,,Canterbury,Royaume-Uni,ENRICH_FAILED,Enrichissement impossible
+restaurants,L1RFWQlFYUbfVPQljFsr,La Fontaine au Frites,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,L1rADGTSFhcYTLo457rC,Restaurant anadolu,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,L5rh4h8u9tc2dL4RldOb,LOVE CENTRALE,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,L9zWgTXNrpA61L2LvqLi,Kardelen Kebab,,,macon,France,NO_ADDRESS,Pas d'adresse
+restaurants,LBKXWAsLAlBYrGrkzeXa,Snack la Moselle,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,LH0BwomU3lt3u9WP0MRt,Fresh Burritos Nice,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,LPBnFdwv2akDJBg5UfQB,Best Sandwich,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,LSIvP3xvBGoLQlvQ2aXz,Le Hoggar,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,LTRhAYZcSXWEBT0s9yei,Le cargo méditerranéen,,,creteil,France,NO_ADDRESS,Pas d'adresse
+restaurants,LVZJx8JZtZogwStd7cCJ,La Pyramide,,,tourcoing,France,NO_ADDRESS,Pas d'adresse
+restaurants,LYV8bj6LOdKN5ysd9vUJ,Restaurant Iris,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,LZlXbP5zM0VgSssHXXW6,Kebab Comédie,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,LbCHAPLTRqMfhaenGvI2,Sandwich 24h,,,aulnay-sous-bois,France,NO_ADDRESS,Pas d'adresse
+restaurants,LbehFUt0mQGSecvU6hk9,La Maréchale,,,ales,France,NO_ADDRESS,Pas d'adresse
+restaurants,LblQaPDHYwpzfwSvFOJg,Grill de Lens,,,lens,France,NO_ADDRESS,Pas d'adresse
+restaurants,LgCRePNnTbmlzETrkmCp,Le casablanca,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,LgPyV0Sw2f9WZn9Vc8mA,Le Sésame,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,LhKuBoifeUwjN2bv8x31,Truck In Restaurant,15 Kruichling,,Kirchheim unter Teck,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,LhLdT25cWr99rvgOfjVw,Bulma Cooks,3 Rue de la Bourbre,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,LhoPhI6pf0Uyhf6tr7Gh,Kazdal,,,arras,France,NO_ADDRESS,Pas d'adresse
+restaurants,LjCm6U0xbOpSVyF5GYF4,O’miams Resto-Rap,,,pau,France,NO_ADDRESS,Pas d'adresse
+restaurants,LjVSS10sacK21eCUmAia,Two Pizzas,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,LpP8E77oIrY86hrhQmKn,Nazar,100 Kölnstraße,,Bonn,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Lt2NuuHQoJouvRM5wfvX,Hayat,,,vaulx-en-velin,France,NO_ADDRESS,Pas d'adresse
+restaurants,Lu3zR1NXK4NzgvoVzX9P,Le spécial pizzeria,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,LvUy9BqTtDvt2VahTI7c,Peninsula,"141,143 Greenwich South Street",,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,LwrulNT5fN54SKIBOpnZ,Yokozuna Japanese Steakhouse,"Hilton London Gatwick, Horley",,Gatwick,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,LzvlA5AoRC9gplK2LIxK,Au Bonheur D’anis,,,pau,France,NO_ADDRESS,Pas d'adresse
+restaurants,M0fQqOlatsvUVS9vKvDU,La Baraka,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,M12eYwPGLdmrNZRCRju0,Chamas Tacos® Toulon,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,M17t9gM60fWibQTzbqx0,Restaurant Firat,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,M2ECUalsLpANj3YtKw5B,Les deux rives,,,creteil,France,NO_ADDRESS,Pas d'adresse
+restaurants,M2eqGMSo90erDwL9ojl8,Or Kebab,27 Rue Maréchal Leclerc,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,M5T4cizUc3hN11dDMuPs,Pamukkale,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,M5dhk08vX5JJXAZgFL4q,Edessa Kebab,,,bourg-en-bresse,France,NO_ADDRESS,Pas d'adresse
+restaurants,M6u5ZICqmpyBkhRdKO2a,La Fringale,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,M7Out15T9PVmvMvnB8xW,Kebab De Paris,,,vichy,France,NO_ADDRESS,Pas d'adresse
+restaurants,M7ZZxSENHrOxNtLQbPb2,Planet Food,,,versailles,France,NO_ADDRESS,Pas d'adresse
+restaurants,M9Y0Y6kQrzoVqEy4ydJ9,L’Homme Bleu,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,MAfhWzFh16fV0otZBqj4,Aux délices de Saint Anne,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,MBZwssOee5kgF674bgW0,Karadeniz sener,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,MFTtGC2C0Inq0DOiSedt,La Strada,,,saint-quentin,France,NO_ADDRESS,Pas d'adresse
+restaurants,MH9I5tLJg26jGywDrbOX,Dallas Chicken & Pizza,46 Canterbury Street,,Gillingham,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,MK9BfThKU3uZRg9ePlJj,Paris Kebap,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,MMLMxqfzQtPa6TWzry27,Istanbul kebab,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,MOctcXpSFWH8b56MiQvN,Zentralmensa,15 Staudingerweg,,Mainz,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,MPtMTpI4nRlv0FP60Atz,Tel pizza,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,MRlKugDzOcsA99yr1rSd,Doner kebab Ibo,,,bourg-en-bresse,France,NO_ADDRESS,Pas d'adresse
+restaurants,MSHsLHfmyqveFRwi7Otx,Le 107,,,laval,France,NO_ADDRESS,Pas d'adresse
+restaurants,MSdA63mRjMmLMhgH4T1l,Colak kébab,,,oullins,France,NO_ADDRESS,Pas d'adresse
+restaurants,MUfIEzH5GBOHAChWqUPf,Les 5 continents,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,MZYeCItXUA0B93CO56ii,O'Tacos,24 Boulevard Général de Gaulle,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Md84f5lPV6bfwvu0Ls3v,PSK,72 Rue de la Bourgeonnière,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,MexzY3yrikD6DPqXVWS5,Otantik,17 Am Wollhaus,,Heilbronn,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,MfnLjusB77OGRjyaS5n6,HomeMax / ApéroMax,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,MnkRH2tEDmWfRWvsDntl,Le King Kebab,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,MoRUWAnvWhP4T3ug84ML,Fletcher Davis,28 Malteserstraße,,Aachen,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Mt6Wv8H884kgPOWFDUbm,Oomji,5 Rue de Candale,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,MuPrJ1gUKWUHmxYDuWw7,Kaz a Kebab,,,bourges,France,NO_ADDRESS,Pas d'adresse
+restaurants,MuzTI77YGybROygpLTZA,Le Bursa,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,Mv45e1sDsUVGwCCWA5gN,HFC express,54 Cours de la Marne,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,MveNh5LRTHcusQBYL4RS,Au Bon Coin,,,aix-en-provence,France,NO_ADDRESS,Pas d'adresse
+restaurants,MvptK5V1uBrKtN7pIATh,Tasty,50 Brixton Road,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,MwT4WPzxtMit86OrxekZ,Coq Minute,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,Mx2wYSB0wJQOqp1isnLy,Zozane Kebab,,,montlucon,France,NO_ADDRESS,Pas d'adresse
+restaurants,N0YZiQcHlwkkVWGVbohD,Le pacha,,,poitiers,France,NO_ADDRESS,Pas d'adresse
+restaurants,N2eftGAPr7Go96ILGJml,Le bonheur de se régaler,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,N2mMcikN2ojavnYR9QTG,2 fast 2 good,,,valenciennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,N3eeuD7GHOTZ4Lnp0Ccv,Monsieur pizza,,,bron,France,NO_ADDRESS,Pas d'adresse
+restaurants,N4ABI1ay4IdIYl3okPyw,Nino,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,N637PQC27r4PE1P7hB5s,Kebab House,,,saint-etienne,France,NO_ADDRESS,Pas d'adresse
+restaurants,N6VDnvk3pJThREvWUNft,Snack de la Fontaine,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,NIGiJWF1fQKL6JsooO2F,Snack Gur,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,NIw44EVhRB2kELtquh9c,Elbistan kebab,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,NKWzahs6XOTxKtpnc6lG,Döneria Ikram,1 Rather Kreuzweg,,Düsseldorf,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,NObRasDd75H0pAlH912q,Delice Oriental,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,NWnO57OlHiw97Hr9AeOZ,BENS & BAHARS,122a Bräukerweg,,Menden (Sauerland),France,ENRICH_FAILED,Enrichissement impossible
+restaurants,NZHmIvnS8rRipNf7THRM,Chez Azizounette,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,NZJZfSrooXmbRhUz2hxA,Kashmir,21 Rue de la Couronne,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,NePlXXjVB64qjgDMlpae,Snack Le Pacha,,,aix-en-provence,France,NO_ADDRESS,Pas d'adresse
+restaurants,NgYNniRKCoszp8PC9NOk,Mac Burger Hallal,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,NgqVbnvDtv7IPNCYyy9z,Sushi Room,52 Rue Vacon,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,NjPF59JInKtq2SUTHoTA,Da Vinci,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,NjwqKHvr8UlLJ1Xz261K,K-Town,174 Boulevard Voltaire,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Nn2SavXuE4qI6uNewnR4,Pronto pizzas,,,meaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,NnDxjtntWL5ZF1oCD3xm,Le cappadoce kebab,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,Nns7qObcA6g77RVM9yVA,Royaume d’Anatolie,,,versailles,France,NO_ADDRESS,Pas d'adresse
+restaurants,NpMFcoeiPsk3Git7aNRX,Alard,28 Antwerpsesteenweg,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,NqN6X4OG4n6PcUWInS7O,Les Andalouses,,,thionville,France,NO_ADDRESS,Pas d'adresse
+restaurants,NskM0otkN2RlmcCv9Ot2,Istanbul Kebap,,,avignon,France,NO_ADDRESS,Pas d'adresse
+restaurants,NuzVDrdXsUCGeJfZAzhD,Ekin kebab,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,NxhbYXhWqnEWkukjvG7B,Snack Sofra Kebab,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,NztP1pBMvAZxj6rm9EAg,Dedem Kebab,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,O30dTeoKZai44xWdsQs4,Selim kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,O6ESyeIUTC6cmHbjF9an,King Dom,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,O94LSK5Y7oWg9lr7z24V,Lahore Karahi,1 Tooting High Street,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,O9CT5ernskI4GmRMevro,Kebab De La Gare,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,O9VDKVBtqgBoBjQ0tO7d,Trantranzai,23 Rue du Faubourg Saint-Denis,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,OAc5bmkfCa4Tu4srg1bt,Speed Kebab,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,OAlgVLZ0aAA52vzxBMZE,Damasca,4 Entenanger,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,OCr6yNLAnq2MQFriCcVV,Kebab fait Maison,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,OEZMJL5s8T2REmJCtdAF,Hooyo's,5 Ölmühlenweg,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,OFfeTl2Pnx6I40hNgCOH,Snack le relais du chateau,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,OMZ6ib8wFzulCKO3CxYf,Steak House,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,ONTld7gySqD190C4VXlr,Delice Burger,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,OPTFI91oCr0yqXmbRysr,Pita Tacos,64 Rue Saint-Denis,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,OQxSK3fQMZCHTJrpe3DJ,Bizim kebab ad,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,ObaplfGGZzRSq3gw2Lx2,Mam´s Food,2 Kaiserplatz,,Aachen,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,ObxFPyX2Df8MyIaCFyhZ,Mr Pasta,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,OcCWvDlE6heCUWRglR2E,Snack Aydin,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,Of8UIGIHCMNhvTuz9H5m,Mersin,,,grande-synthe,France,NO_ADDRESS,Pas d'adresse
+restaurants,OhIiKMhIDl7JD6To7vrS,Espace royal,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,OnKZGtDsqkKyNgwXuuft,Snack Le Bosphore,,,saint-chamond,France,NO_ADDRESS,Pas d'adresse
+restaurants,OnPw2MYrE7kVyFNH9kXO,O Dwich,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,OpD4VNdh1RbIUcLZyTSP,UN MEXICAIN À MARSEILLE,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,OqYzzeikqRhOa5eoxFVH,La Belle Etoile,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,Oqcf9i7IMu8FH8YZpjta,La Maison des Sandwichs,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,Or8WkTCyjVHlcOVykaum,Le kebab du battant,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,Ov6YHC6QkbgyJ9xaH0zM,La Villa H,,,rouen,France,NO_ADDRESS,Pas d'adresse
+restaurants,OwZmaqBmYUNguBEw6M9a,Wok and go,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,OyFjsmkrs4GeZdLVfKtt,Le Cèdre Bleu,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,P08JEFkimhtt66tapj1L,Yemma,2 Rue Saint-Sauveur,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,P0saQp0GlC8vMmjtn2mi,Chez Aldo,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,P1f5R86X3F3S3H2p7rIB,Izmir kebab,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,P8ZeF7GidaPs8UAnKgBC,Aux 3 Merveilles,,,saint-quentin,France,NO_ADDRESS,Pas d'adresse
+restaurants,P92i0hqwLFdQVwIVxqlr,Island Grill,16 Broad Street,,Barry,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,PDam6lAEfud5nB5trJ2l,Mangez-moi,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,PIaCOlPs1eywZMxy8A5e,Bey pacha,,,saint-fons,France,NO_ADDRESS,Pas d'adresse
+restaurants,PLqILO3jud86TEKdPaHv,Antalya,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,POKv950h2lEeBJoOKtRT,Istanbul Saronno,140/A Via Varese,,Saronno,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,POunXu3vJbokmbhAqSXk,2.4.6,,,creteil,France,NO_ADDRESS,Pas d'adresse
+restaurants,PRQ5FgFkjFM0MS3clkrZ,Seos,,,macon,France,NO_ADDRESS,Pas d'adresse
+restaurants,PTBgpognM8TJaIcgR2cc,L’etoile kebab,,,valenciennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,PTeR4whgcIa5LQXQvHtg,Croq kebab resto,,,dunkerque,France,NO_ADDRESS,Pas d'adresse
+restaurants,PUzNtHvHZmevR0FRFB6O,Le Kebab du Drapeau,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,Pc1F2w0nKV4T5qSzGXMk,Restaurant grillade La Ptite Maison,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,PcpQWWEzBA8pbJ1wg1ds,Ali Baba,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,PfcyoDji4IhaCHYVOFKk,Amnagor,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,Phi9hFw1Ra3Yf7LcxdKU,Agadi,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,PjSD9Mr0EXypktBt6Ku6,Le Welcome,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,PkLgeKvJsy44tfYTYegY,Le Zelal,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,Pndv4YUNtIMVFxfyRyeR,Didim Doner,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,PpFJVXtdK8KDI15yc4qN,Allo pizza service,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,Pq7WEwtAcnFsKUttibcq,Syphax 2,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,Pu5xfd6JYvI4hopmllCf,Taksim Istanbul,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,Pv2acN1X1jowNmCnfQl6,Mangal Kebap Haus,3 - 5 Fuldaer Straße,,Neuhof,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Pv4dVOczjpuCV70E0kE5,Arbil Restaurant,2 Rohrbacher Straße,,Heidelberg,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,PvwXnj2EDlqM2wFGqK8W,Bosphore Kebab,29 Avenue Jean Jaurès,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,PzRVHthDFsNPw1FlhdPj,Magic pizza,,,dunkerque,France,NO_ADDRESS,Pas d'adresse
+restaurants,Q4NVEED2CVyOLInoiwXl,Restaurant Le Rhodos,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,Q6JjWKKtkxSns72hrrLK,Ahmads Gemüse Kebap,72 Untere Königsstraße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Q6vlcPpkpjCAodxnkUly,Karadeniz Kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,Q7mQmOTcJ1hQKecrO1si,Pizzeria per Fratelli,98 Bahnhofstraße,,Neu-Isenburg,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,Q8B1cChcA1vJU7S1caB3,Saveurs d’Orient,,,nevers,France,NO_ADDRESS,Pas d'adresse
+restaurants,QBKdgbjrFABcGrE36Sip,Le Ryad,,,saint-quentin,France,NO_ADDRESS,Pas d'adresse
+restaurants,QBS0vU5Vn5QwkjBvUz0X,Ege Kebab,,,moulins,France,NO_ADDRESS,Pas d'adresse
+restaurants,QBz0daIN7t9EixKv6G4a,Bäckerei & Imbiss Keban,16 Im Burgacker,,Bonn,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,QDH06gG0pknwf7HvQbyN,Le cube,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,QDSfXPNlPheRyh4spffq,Pizza118,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,QGLSk5lWP4rlzCfOb8pv,Chez Hassen,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,QJW2amQjgttwvPIMLfzI,Grill King,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,QJwnuqa57HW8GEp10i3O,Pizz amigo,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,QLbrNJFNsNqZObypYTyp,Le soufi,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,QPreRYnWkakTCtf9zL2F,Fried Chicken and Tacos,89 Rue du Faubourg Bonnefoy,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,QSRG8TlDmtGAtTEx6HXT,Chicken City,388 Richmond Road,,Twickenham,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,QSrql1lIfWNB2B0VL9dS,La kebab’o logis le grillad’in,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,QWAvjVywfXswxrMR2t4o,La Minute Food,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,QZQWaXWOnPM2r2DEvDu9,Eat Salad,8 Cours d'Albret,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,QZVQtPDnoVTU61056rDG,First coffee,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,QdOdx3mNdKqP1l45yonm,Kalkan kebab,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,QjcA7MSkeEjaQpkVMcO8,Chez L’oranais,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,QkhUxCr1aICswnl2PVLm,King Burger,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,Qoo0lIlDcsEY14mNMoF3,Kebab istanbul,,,annecy,France,NO_ADDRESS,Pas d'adresse
+restaurants,Qq2PhBgfrP0P1hTkkizF,Ya Mann we smoke 'n' Grill,25 Taunusstraße,,Frankfurt am Main,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,QttEUzWTMOxLliXDsAsO,Kebab Bosphore,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,QuSey0GLVnDgwf4s2v3P,Speed tacos,,,oullins,France,NO_ADDRESS,Pas d'adresse
+restaurants,QxFhEsQszgJBFcDvh2rX,Chez Oktay,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,Qxd0dyq8lOLKaw2Q0DWe,Le délice de döner,,,bourges,France,NO_ADDRESS,Pas d'adresse
+restaurants,R0Ch4n5Nz8ocmHQtcGpi,El Daya,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,R0o6co8tiUszt2bBmq5o,L’assiette du prof,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,R2g8kAS9YO5zBkDPfWlI,Kebab l’étudiant,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,R2hv4792ZxHT0MtFL6aa,Kapadokya Kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,R2ojy9Jf7Kiazo7IRtXl,Snack L’emir,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,R6ZPxuosBhkc1c69aGSh,Istanbul Doner,,,annecy,France,NO_ADDRESS,Pas d'adresse
+restaurants,RCXmBXtmWF8qmSalNmXx,Top Döner,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,RDPhVz4diPpzIal5XG7K,Djurdjura,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,RFilKcGYpenBKuBXCGj4,Sila,,,thionville,France,NO_ADDRESS,Pas d'adresse
+restaurants,RHv2MjREEdNgMRlUEDfB,Neo Kebab,,,carcassonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,RIZFmilXX9ryhvXUjvhX,Le Cosmopolitan,,,valenciennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,RJUPgVNj0qvRZbHihl9y,Golden Food Toulouse,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,RJycAoW8mpfr24GK4Ims,Universal planet pizzeria kebab,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,RK67APdYlZtGsCp8N6K3,Best food,,,brignais,France,NO_ADDRESS,Pas d'adresse
+restaurants,RKlPqOHnwVz5Mvzjf5cd,Big Burger,,,cannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,RQHTsUA9NZZRw7CayJya,O’ campus,,,versailles,France,NO_ADDRESS,Pas d'adresse
+restaurants,RUad4v8wAISGFfpWB5Xz,Palais Istanbul,,,sens,France,NO_ADDRESS,Pas d'adresse
+restaurants,RUkEii7gQxT7hErwKNQW,Carthage,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,RX7P6KwEJ0EMMpYtsWxl,Oriental kebab,,,moulins,France,NO_ADDRESS,Pas d'adresse
+restaurants,RXKEcvkvKHAcP5hW2nFK,Le King,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,RZQNrAjVnO2XRWbcYxo5,City Kebab,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,ReRqLDoTz00FMvC1HjOS,Chamas Tacos® Chalon-sur-Saône,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,RfNZ9IIwzFY2qEU5QImL,Kusadasi,,,sete,France,NO_ADDRESS,Pas d'adresse
+restaurants,RkBWp7bT6vajvG5uu6uC,Mayo ketchup,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,Rl0wiXcm3oWvSQJOyUHV,Mix’n wok,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,RrImWJfNNuHDwR4mHU67,Akdeniz Grillhaus,8 Friedrich-Ebert-Straße,,Mannheim,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,RuBQIaUwESw4pNZw36Xd,Délice kebab,,,saint-raphael,France,NO_ADDRESS,Pas d'adresse
+restaurants,Rxq0LywIJT0NJjMiJoti,Le koudou pizzeria,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,Rxu1nJS0LiwFZm8eFyoW,Turquoise,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,RyfdZ1hEyrF5PTAjLhOw,Le Titanic,,,calais,France,NO_ADDRESS,Pas d'adresse
+restaurants,S3zRdEMLveupKwoIkoEa,Eethuis Palestina,18 Hendriklaan,,Roermond,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,S4IQSOjen1GEN4npL0fy,O’kebap,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,S6DEcN9slaqEeeXlbJvv,Byzance,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,S6GpFGuKfqLW0tPUTsTW,Starfood,27 Hauptstraße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,S8xblRwIn1PQesLi8mlY,Le Pacha 2001,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,SDOg6BXdLbG0uov0NqdS,Kebap-Treff,11 Bahnhofstraße,,Furtwangen im Schwarzwald,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,SDy4Q3uN1lKLoSVQnf8F,Aux Caprices,,,selestat,France,NO_ADDRESS,Pas d'adresse
+restaurants,SEHdlFaZqHKUjiopB5C2,KFF,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,SEQibm7KSuremjjKzZIZ,Indian Nepali Swad,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,SERmmQ7IJvBody72OMWk,Pott fritts,91 Kortumstraße,,Bochum,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,SFDe65Jm5Vv2FUaGoRE6,Amazigh,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,SHRtUx8U0LwjiIAgOE8w,Panda wok,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,SK9XEgJpr3POtbbE95Kt,Les Délices du Bosphore,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,SRzCet5JPkLzYTig2Au8,Tip-top,,,charleville-mezieres,France,NO_ADDRESS,Pas d'adresse
+restaurants,STrSB4n1GI2Kmp7Padqh,L’Emir Snack,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,SYVO2vUAMdp2jLsRci2p,Piou! Piou!,229 Rue Saint-Denis,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,SZ0LnYhr9izyRdODBIpY,Sercys,2 Schulstraße,,Großkrotzenburg,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Sb077qipjisCTzL8oGeS,Galatasaray,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,SbcvzWlKMyMFYfON5hWq,Ali Baba Kebab,,,annecy,France,NO_ADDRESS,Pas d'adresse
+restaurants,SfOTBBlDOPZcuqIQISvu,L’Île de l’oiseau,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,SgdH91kxEA9V4beqygZ3,Ege kebab,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,SjXkmX0oiCjGnoqsrPPl,Chamas Tacos ® Aix 2,,,aix-en-provence,France,NO_ADDRESS,Pas d'adresse
+restaurants,SkhGAmzTjdsJp2aFPOeZ,Mer noire,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,SmeeWbMu1RD7Z3NYh63s,Erika,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,SnzFgc1B6HQakmRXyDwD,Elbiz,,,aulnay-sous-bois,France,NO_ADDRESS,Pas d'adresse
+restaurants,SsLrOQGzwZms5fAqdFDF,L’Equinox,,,ales,France,NO_ADDRESS,Pas d'adresse
+restaurants,Sso7A6FbZTHVT8k0Gu2E,Baran Kebap,1 Robert-Koch-Straße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,T0uPSy1rftEDzTMBNZSN,Amore Mio,149 Rue Saint-Hilaire,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,T66x97aH8PJwlPERwgZY,Orientale Tendance,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,T68ekdkXNnZsG57NvCy8,Snack Nazar,,,roanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,T6AxXygK3P0xx78xy1NW,Efes Kebab,,,beaune,France,NO_ADDRESS,Pas d'adresse
+restaurants,T7c6YLP9NrBA4vicXDmc,La Pause d’Auron,,,bourges,France,NO_ADDRESS,Pas d'adresse
+restaurants,T94AH4NbO5gMFiktMPXL,Le Pintcho,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,TBGzjtAzEwakLG4AzGdx,Au Petit Creu,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,TFy3iBjXHtQzjGw8WhoE,subito pizza,,,dunkerque,France,NO_ADDRESS,Pas d'adresse
+restaurants,TH08Ki2qi1dtyTCI4wIv,Istambul Express,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,TIGz0keATScFdufilcMV,Pekin express,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,TK4af3qWqYkqKTd2ztI9,Chicken City (AVS),,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,TKADqwptbEXPj1FcXQHt,Bordeaux Istanbul,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,TKd6mITobetq76sudttb,Umut kebab,,,oullins,France,NO_ADDRESS,Pas d'adresse
+restaurants,TRWGNpjIaFai5OEdfPSy,Kebab Atlas,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,TUeAujDfRVSRrVQi5xKa,Le Dallas,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,TWfRcDMYQ0AHnDYFcZIF,Isa Kebab,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,TXp9QZAC3IyvSTE0VpZZ,Planete hollyfood,,,oullins,France,NO_ADDRESS,Pas d'adresse
+restaurants,TaWbk8e13jj60hzFcqkK,Gyros King,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,TdHxJ3i89lwYZZY2kqXF,Snack Hemza,,,palavas-les-flots,France,NO_ADDRESS,Pas d'adresse
+restaurants,TdItwJzjKMvQRM2kJZm4,Alanya Kebab,,,oullins,France,NO_ADDRESS,Pas d'adresse
+restaurants,TdS2x5CmI2qDOWcb8Hxu,Le sultan,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,TeOXhC37CxjSTvko1CIJ,O’Food,216 Boulevard Voltaire,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Thg6AJV3jMIarJRLLJJ8,Le Royal,,,gap,France,NO_ADDRESS,Pas d'adresse
+restaurants,Tj6IhisE9YoUphKxc2g7,Au P’tit Prince,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,TkhakAkKMDWLWaTZjI6P,Restaurant Sainte Sophie,,,roanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,TnGvnL1tT3fVSSUiC6IV,Kebab Etoile,,,annemasse,France,NO_ADDRESS,Pas d'adresse
+restaurants,Toqo8ZWS6eBJQJ52Ds7t,Tasty Crousty,92 Boulevard des États-Unis,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,TtsVIS0wO5OGExxKE6hE,Kowok,21 Cours Barbey,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,TyG8zo7zsAqSFCyU7fSC,German Doner Kebab,1 Park Way,,Havant,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,TzolHYy3lAWGThexkV2v,Star Imbiss,1 Bahnhofstraße,,Meckenbeuren,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,U0qXzn1AWIvkz235tqUd,Topkapy,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,U0vQgrGahqgQIVDvUp9E,Bar Restaurant le Cappadoce,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,U3HhHLS5jpuTQfqiv7dw,Royal Sandwich,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,U6pYqHHbSrH9LfmYecZA,Kardelen,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,U7hn2veS4vSU4CdGpKva,Pepe Manzo,Rue de la Liberté,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,U9SAJAOUc3HxAmkiaVFd,Dat Frittebüdche,127 Pontstraße,,Aachen,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,UAFeHaDg843mCBASW4f8,Istanbul,47 Viale Luigi Borri,,Varese,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,UDV3NieIhsJv75V8T6CM,Resto Istambul,,,carcassonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,UDc6tGyznNEQwGJfr8ZP,Las Dunas,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,UEUSDuKEqWJ5dmY0HsrL,Le Manhattan,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,UEkrUMVgKF7UhSoAkvYx,Matteo pizza,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,UG2hWYFqBc48Oshcqbcn,Le chic pitz,,,meaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,UGtXPfJuu1K42ECKLFgU,HBBBistro,13-15 Kurt-Schumacher-Platz,,Bochum,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,UHeEUn9BKuYpAGuWnkkm,King pizza,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,UJqqv62tP3MA2cFZbHjB,Chez Memet’,,,laval,France,NO_ADDRESS,Pas d'adresse
+restaurants,ULPcdv0aRd7vd7ilTeSw,Pizz’Burger,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,ULwN44ZBGJKyWlG6O9GF,Factory and Co Lillenium,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,UMqyH1sG1THxvacaoNdJ,Hochheimer Döneria,1 Alte Malzfabrik,,Hochheim am Main,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,UPfqNaehDwSR2Gl8asZ7,AlSafir,Calle Castillo de Maya,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,UQaPN60JZoK30W2VDA3W,Le squale,,,meaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,UW5MTX1uBkMXKdExAvz3,Alambra,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,UWf0n5UDIvGKpoWMzfqR,mahmoud's,47 Bergheimer Straße,,Heidelberg,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,UaC1fMhTx10aDEyn0zPp,El forno,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,UgQJNbNZ0Y4H8KFDFYt4,Fituur Waregems Posterijtje,709 Gentseweg,,Sint-Eloois-Vijve,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Uhuwu5vUD36zm0BjoJ7o,L’Arganier,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,UkFLit7QXJnKVy5s0MYP,Kebab Du Velay,,,le-puy-en-velay,France,NO_ADDRESS,Pas d'adresse
+restaurants,Ulco1F3g5ovrznMptLQE,Euro Fried Chicken,60 Boulevard de Sébastopol,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,UmcVrLB31E83gXilcN0M,Mak d’hal,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,UohiPeKwswJnCFf8G5Te,El Bocadillo,,,arcachon,France,NO_ADDRESS,Pas d'adresse
+restaurants,Uq7kEWUWf2tNfZDiEsf8,McDonald's,3-5 Große Friedberger Straße,,Frankfurt am Main,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,UqErN5tstiWLSROXT5Ed,Mac Keinzi,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,Utk9xZ02qYrhavtrRWqk,L ‘ile O Kebab,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,UtoaImYcZFRGWp4i7NbP,Izmir Kebap,,,verdun,France,NO_ADDRESS,Pas d'adresse
+restaurants,UxlTMmpKis2FVZAmSu4Q,La maison du kebab,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,UzSsHw0kU2rwgAAg3x73,Nostalgie,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,V0JTkXbIxKtT68VllB7B,Le Pacha,57 Avenue de la Division Leclerc,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,V0hD8r8uI2B1L6Fy92rW,Mis kebab,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,V3BKBMY6ohgDMwU43G70,Sur Le Pouce,2 Rue des Convalescents,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,V3x4UXZG7BA8C921Eing,Pause Kebab,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,VAEf2VDSjvl4uI7HnVJs,Smack Kebab,,,pau,France,NO_ADDRESS,Pas d'adresse
+restaurants,VBCSinuwsV1HyKfZalHo,Im Dreieck - Döner,7 Sebastianusstraße,,Stolberg (Rhld.),France,ENRICH_FAILED,Enrichissement impossible
+restaurants,VC79ZJ6QtwG13tJuCn6p,Stef’frite,,,pau,France,NO_ADDRESS,Pas d'adresse
+restaurants,VE5B1yk4VlJO90sPZ4gQ,Urban Food Concept,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,VFowynYWgkuxWbtch92w,Topkapi Kebab,88 Rue de la Benauge,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,VJ75WXFG2zvR6yUOpULt,Etoile de Tunis,,,vichy,France,NO_ADDRESS,Pas d'adresse
+restaurants,VJN9Yy2ijLzuaDdRZANA,O’Dwich,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,VJPiNZjZI9ca50seDS6W,Oujda,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,VK7ZFPY8ZHszsywhl2Rf,Le Nouveau Bosphore,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,VLUod8OHcPpbgZz9xDz2,the french tacos,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,VQ2Is0cFPabQNsRiKM7p,Pommesfreunde,Adolf-Kolping-Straße,,Mainz,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,VQZlUhqr1RkaruKSixwP,St Pierre kebab,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,VTJgW31N93Dm2su7a0mr,L’As du kebab,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,VTQe0cu8GKjV8QnvrGc5,Aladin,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,VV1q8rEkkKp9RX15IDQX,Kebab d’orient,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,VdBy0ab6IeNMSnNo9BBd,Le Resto,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,VdOI3CATTyXEXr1JNYch,Goloum kebab,,,beaune,France,NO_ADDRESS,Pas d'adresse
+restaurants,VfXPCD4pDEjNyXylE1UF,L’Adana,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,VhXarYzDzYn7livYJpxG,Cosmopolite,,,valenciennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,ViH6MHZiifOSsRHt5BXv,St jean kebab,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,Vk1Ta6mvIX01fyQXWCd9,Grill,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,VlgNVtFdnDOKaU2uWISW,Euro Kebab,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,VoQ7xocXbFAtbUc9J022,Helal Kebap Haus,13 Landgraf-Georg-Straße,,Darmstadt,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,VpIRbds9f21CGyDnaTFL,Ristorante Fornelli,34 Jakobstraße,,Trier,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,VpXl3F5rO2LqkJnmm6Ng,Win Burger,15 Rue du Berry,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,VqBFtyUA2VeuQG8zs5gS,Le Petit Crebillon,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,VzS2b9AK0g57h8AHFgPI,Le Gambetta,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,VziqZ3y7bM90aLpTe3w5,Mondial Sandwichs,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,W4zfTT2TlwlUzYKX4Ocm,Stoke & Smoke Flame Station,31c Am Lemmchen,,Mainz,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,W6ThEd62yR1ETwFni5LT,Chicken factory,70 Rue Sant-Denis,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,W9CDATxmaivqGcjjf5QM,fresh food,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,W9hd67u0nKIxkfrnb7S6,Tutti Frutti,,,arcachon,France,NO_ADDRESS,Pas d'adresse
+restaurants,WBAJj2ZnggFqSlSBbOr8,Mina's Imbiss,5 Josephstraße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,WCLKP1B5S2UUsqHwNzBu,Saveur d’asma,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,WFdMCPDy1acT9dKPCyKW,Dixy Chicken,30 Westover Road,,Bournemouth,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,WFn3iVcRPJvzD39Gmufp,Legende pizza,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,WGKcbEurnwblPIu57ggA,Croq’express,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,WL4BRq1EjVh4lbDXJnv2,Le Pacha du 77,,,meaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,WPQ9fyZLeVpCVfEBxEwI,T’chips,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,WQr8t15Jcq4fXXgH1cS6,Maki Time,114 Rue de la Béchade,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,WS0rsYGYWgSmf9AbN1nk,Asian mix,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,WSaS1cX7baZwCTIn2Yu8,Kebab Passion,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,WVFvjtsXMiryXxF73HKb,Delices O’grill,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,WWwLZo91QUlIQAHkEthi,Les Delices de L’Anatolie,,,bourg-en-bresse,France,NO_ADDRESS,Pas d'adresse
+restaurants,WcTI85lVz6fE93uG7at6,Magenta kebab,,,poitiers,France,NO_ADDRESS,Pas d'adresse
+restaurants,WdjQN1H0SNlUQs2dclnU,Desi Dhaba,44 Promenadenstraße,,Aachen,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,We7H29JAgGUD9yQaOAfv,Bilal,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,WevI3cozaeSI6iFVw5Z9,Rok – Republic Of Kebab,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,Wmpvd3OPjQ44fJGHFExJ,La brochette doree,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,Ww9UlgLf5yHn61FJFPZL,O'delys,22 Rue Saint-Corneille,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,WxnkOIi0XNQjZ31Quh4s,Miran Döner Center,Wilhelm-Leuschner-Straße,,Worms,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,WzNzykdOFNDHxes6Nwj5,Chez Degun,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,X1dsXFjcfj9mjtpvLqMI,Restaurante Turco Lal Ali,Valentin de Foronda zidorra,,Vitoria-Gasteiz,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,X286EZlcMytVYdafCpVz,Le Petit Resto 2,,,valenciennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,X54vsJ1isZTPx9vt2SMf,Croq Express,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,X73O2HScrYX6I1GcSPUT,Ege,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,X83xbUbDjQmJqMq7KY8m,Duzce Kebap,,,pau,France,NO_ADDRESS,Pas d'adresse
+restaurants,X8H0JuQnUpd0rerq89xc,L’Oasis,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,XC84HClPPZzwoxirjxl2,Burger House,,,saint-quentin,France,NO_ADDRESS,Pas d'adresse
+restaurants,XCrExWnIbnEbEVESYdUf,Turan kebab,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,XFNrIPXikdzgAhZLWaLp,Ranch Chicken,2 Rue de Rome,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,XJQXhVgKc1VC1KjKaaKw,Le Fourty Four,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,XM8zdH4M0bInyB0Yw235,Snack Elif,195 Prinses Clementinalaan,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,XNBIfwPNtyavT3hF80HE,O' Berlinois,81 Cours Aristide Briand,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,XOqxg92usegx5n3qwmmG,Maison de kebab,,,saint-quentin,France,NO_ADDRESS,Pas d'adresse
+restaurants,XPHBqQY0XJzXdyJZhdxn,Badmer Kebab,,,carcassonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,XPwrRie2icysr3QGYKpk,Chez Chris et Hélène,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,XRD1BqF4D9MnrZOV2Ves,Walili Dworp,603 Alsembergsesteenweg,,Dworp,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,XSrJPUM50glcht3tpaml,Turkar,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,XXpYHqIu9BPA1mIpdk4B,Snack kebab,,,montlucon,France,NO_ADDRESS,Pas d'adresse
+restaurants,XYSVhvHkQN4wpLpCJYlM,Royal Mahal,33-36 Upper Tooting Road,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,XZHFfntxRgYMQNFbkqdZ,Kristal Kebab House Pizza,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,Xa06qXHAWit6BmR2GDA9,Azelya,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,Xd21orzxxofg6eMXpkfV,La Gazelle,103 Avenue de la République,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,XdUUe1bjfJba6IMdIMdn,Istanbul Commercial,,,moulins,France,NO_ADDRESS,Pas d'adresse
+restaurants,Xe9yUCQaIGxbw0ElNu79,L’Exquis,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,Xg7yE478kh47Td6MJMmE,Snack de Fleming,,,carcassonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,XjZOw0tOgXuLRJaluzCX,New Kebab,,,palavas-les-flots,France,NO_ADDRESS,Pas d'adresse
+restaurants,Xkoo6M22onndUDtBspBQ,Elit Doner,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,XmN4Hoi5kYiW9R4QFQ6v,Sushi Town,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,XmfS0kTZy7fa7PH2U7OK,Stop Pizza,,,sete,France,NO_ADDRESS,Pas d'adresse
+restaurants,XmpD3Wccps6O8mwK8D2v,Havana Poke & Sushi,129 Rue Amelot,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,XoQwAPM44UOzZdLItDFV,Express Kebab,,,le-puy-en-velay,France,NO_ADDRESS,Pas d'adresse
+restaurants,XqCfWdxzRpZJN2xDyS4Q,Chicken Spot,Rue Xavier Privas,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,XrfjktxyI4WUFF9WAbVh,Istanbul Restaurant,6 Hermann-Berg-Straße,,Balingen,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,XufK0vsUvbVL1IOtYbYo,Chrono PIzza,5 Rue du Môle,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,XxeHFP46gRWgVK49E7BW,Sitafin,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,XzVrEHBNxOLq0Nv3W5Lb,Chick’N Dwich,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,Y36lqlr9JDMizJwstpDb,Kebab de l’Europe,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,Y6iodbs4VB1eKBpY5wJq,Akasya,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,Y7vwaFqpsH7eQMZ5HgAJ,King kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,Y8ju4glPGAbD4LADURBV,Dersim Kebab,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,YAUgeekgzz53gEJGMLSA,Prince of Pasta,12 Rue de la Banque,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,YEDfnanqqKWoRgCAMnwx,Au soleil d’Izmir,,,calais,France,NO_ADDRESS,Pas d'adresse
+restaurants,YFU8HoHDa8FdUT6pls2r,Snack Marhaba,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,YK7SMFcORB1gjpPTE3ho,Maxim Döner-Pizzahaus,1 Alter Stadtweg,,Saarbrücken,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,YNuZUiAmKYdWHP7VFu8R,Régal Kebab,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,YSsP1B1iJcxYHe4ZgIxW,Matiate,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,YTWFFngvuT5p7wEBFLdd,Ya Sham,22 Marienstraße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,YUmCLIBP9UkHXfir45lQ,Chicken Spot,2 Rue Jean Corringer,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,YVgwRLTPhqoar3Tsk2Hg,Enes Antalya kebab,,,laval,France,NO_ADDRESS,Pas d'adresse
+restaurants,YYPOfXwQw2YNhNdwEtjY,Osè African Cuisine,14 Rue du Rocher,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,YZHoNQ3nVQcczI2wlmzY,Altstadt Falafel,Am Frankenbad,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,Yai3wpXxpm7lefTVyQ9i,Le Martil,Avenue du Général de Gaulle,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,YamCRIcIW6HyR33ZiMwi,L’Orient Fast,,,versailles,France,NO_ADDRESS,Pas d'adresse
+restaurants,YcgLEXDtvQrlZjgsGZaK,Chamas Tacos® Dijon,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,YdMnOJwNkWQn8iOr594g,Kaiser Pizza,51 Kaiserleistraße,,Offenbach am Main,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,YfFmNiWC4Pzk6j78whNt,Restaurant anatolie,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,YpTBuBDo2lQw6GzjiTGr,Le Relais Express,,,cholet,France,NO_ADDRESS,Pas d'adresse
+restaurants,YpqlEhOTbEhNSbYsFQQ3,Chez Biagio,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,YtNKT0N2rlocbb4MAggm,Chicken,,,bourg-en-bresse,France,NO_ADDRESS,Pas d'adresse
+restaurants,YvEaDMcB4TxBRxGUKL3N,L’argane,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,YxYEpbvpSEWi4xwsdYsX,Antalya Saray Kebab,,,lens,France,NO_ADDRESS,Pas d'adresse
+restaurants,Yz5N1fhr8YIB6bIi8axa,Kebab Vauvert,,,bourges,France,NO_ADDRESS,Pas d'adresse
+restaurants,Z06ShY6IbrptyR3L5bGB,Faraya,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,Z29bDO5JW8E5ihcRAtb6,A.Bolu,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,Z2bPcS6mkZEpFDrtOLmv,Megamiam,,,cognac,France,NO_ADDRESS,Pas d'adresse
+restaurants,Z4ISlgjyfgFmd7JiPsdv,Mermoz Kebab,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,Z5tn215RapQBEZk7Yy13,Bonne Bouffe,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,Z7SO4wwLYxv3F8DpOf5N,SHAMYAT,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,Z99zgghgPAb7DpcYj6Xk,Kosmos Kebab,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZBdRkSuaGjTUQXyzKDIh,Augster Pizza- & Kebaphaus,4 Borngasse,,Eitelborn,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,ZE9gh4YdF3p3fkvYiASd,Sandwicherie Istanbul,,,agde,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZL24K2gyN1H5vXELKlKv,Ninous pizzeria,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZL31ctdGl9VuvpAJIioj,Chez Reda,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZQqxlqJHTwM5L8ndBWxy,Gandhi,93 Via Benedetto Marcello,,Milano,Italie,ENRICH_FAILED,Enrichissement impossible
+restaurants,ZQxe9S6RdbmvzVRlFcCz,Le village du sushi,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZS0baU73niOzVdB84Ttb,Le Parc Kebab,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZUmFVo6wLkOBTuwxarRm,Oriental Sandwich Kebab,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZWB15O3ch0nCXFXJTQBj,Le Jabador Kebab,,,poitiers,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZYbX7tq4uVsoo7ft5a18,Le Nour,,,arras,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZZRrJmNbJiJaME4dHnuK,Midi moins le quart,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZefBXmYvEY9vJAYPjI5I,Le selam,,,meaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,Zf820sOPg0tILCFExJjB,Maxi kebab,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZgoxhQE4pxS3pnPxxpVd,Le Paradisio,,,saint-etienne,France,NO_ADDRESS,Pas d'adresse
+restaurants,Zlq6NSKrjYDPE0xd4fv2,Kebab à cool,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZoXykgf7JiD0N48HjFKE,O’Délice,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,Zp87sSwv4wi0LJ0FTae9,L’Amitié,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZpEjJ8bkNWnIcYv9G0qK,Oasis Kebab,,,agde,France,NO_ADDRESS,Pas d'adresse
+restaurants,Zqs54ftpWqw7CtBW5MMW,Le Palais Du Kebab 2 Chez Chico,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZuwZ88dRrlheh3b96QBG,Planet food,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZvWvae76REB5uiJpHy42,Le Panam,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZyrzaHlTNOjD3KwJnWME,Les jumeaux,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,ZzIfLX1Nk9wZ7tYDj8bU,Sultan Grill,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,a1sCfHODb0UZthijPMLP,Burger-Murger,4 Kirchplatz,,Hattingen,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,a2QZTALm7rBgYimc5JgG,Topkapi,,,aix-en-provence,France,NO_ADDRESS,Pas d'adresse
+restaurants,a5nIg8TdbjNxSXQHw5J7,Di napoli pizza,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,a992YsfX6ikvXlVAGpoq,Snack la Cigale,,,saint-raphael,France,NO_ADDRESS,Pas d'adresse
+restaurants,aAXLv7WcoK6AP3B1hIjP,Snack Friterie Kebab Le Melland,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,aB8UsbxSBXyB2navKqpX,Poulet Grillé,53 Rue de Paris,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,aCfp7bfdtgpWitBs42MP,Le Palais du Kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,aDPKptdEm7EIPsX2ryHF,Mister Kebap,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,aFDI2B8psaxo4tUDwgZ6,Snack Juste à Coté,,,aix-en-provence,France,NO_ADDRESS,Pas d'adresse
+restaurants,aGtO4PXifQwraYkenNsC,La belle colombe,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,aKS9BYPJeToZVXGa4ihV,Chicken Berry,,,bourges,France,NO_ADDRESS,Pas d'adresse
+restaurants,aKs31Y3y1ENgq2rLeMjw,Ani Kebab,,,gap,France,NO_ADDRESS,Pas d'adresse
+restaurants,aMaJLM7N9WFeEjin3eLE,Darcy Kebab,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,aMnazDuWCxGvJkm2Zvs8,Express food,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,aPUIVhypQ8OBx5syBefx,Teos Kebab,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,aS5wY0oA05PNSqEoZu2i,Snack Robertsau,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,aTJAz0u407xeFJkYU7JA,Pomaria,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,aXiNxwMrs4jXJGQ0rZo2,Snack Le Zorba,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,aXwiz2dYrGymQwShKMPA,La Casafa,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,aY1jJtRo1ZyUQwgP5O8D,B,,,aix-en-provence,France,NO_ADDRESS,Pas d'adresse
+restaurants,abaYKW6Mpl518jltOaMG,Thaï Et Sushi,90 Boulevard de la Boissière,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,ac6CD4FOJdmI8HeTYPAg,Panorama,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,adlKpFJkWgO0XsqvZIKU,Sorami Kebab,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,ae4mG7LYxuH3g1iUJcU1,Volubilis Kebab,,,carcassonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,afiEvUoRiqH7qPt3Czj1,Ma Poule Grillée,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,alPA4Xa1JitlRea0EP3b,La medina,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,asMOQiAbW0RF2fODO8u1,Chez Seda,,,creteil,France,NO_ADDRESS,Pas d'adresse
+restaurants,atwajuSB2XOw3qjglGYb,Izmir Express,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,auYHsq1yAU4ZYYqBQAZz,Au bosphore,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,b0kABtTeKtfyHOyAvPW6,La grillade kebab ege,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,b0x987sW3fdkeSN2JaP0,Chicken palace,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,b3YuMpK0ncKJqGyP1j1q,Fresh Burritos Strasbourg Centre,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,b57R5WZRl95C1X0NSAMf,Kebab du Sud,,,carcassonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,b7Dbo4RHdgwZAu5RObNa,Le Sensas,,,lens,France,NO_ADDRESS,Pas d'adresse
+restaurants,b7o5W59SnPXTM2f7s2Oq,Aida Kebab,59 West Street,,Sittingbourne,Royaume-Uni,ENRICH_FAILED,Enrichissement impossible
+restaurants,b9Rfs1BcRoMezjP52iXJ,Ungut,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,b9Y5D66k3kzVFwPZoP1D,Noori’s restaurant indienne,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,bAwEeWL6qqzf2wJmrjho,Hanny kebab,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,bClczIMfMWf922POHQjB,Sindbad,10 Via Milano,,Torino,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,bCpg6H3JC34x6kQIZ6we,Lana Pizza,24 Elsassstraße,,Aachen,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,bEvjmDWRYDv6UazYUiOT,L’Escale,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,bJKhFEks1PoC0efM8klD,Family kebab,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,bPnxRzyZT1nmHdogT5bK,Le pacha d’Antalya,,,calais,France,NO_ADDRESS,Pas d'adresse
+restaurants,bWdAK6836O6WADeAUPTZ,Dido Kebab,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,bae2TDOrAGQXcdXBDXkU,Star food,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,bc6GBJRbK7PzelctTrw0,Saint-max Kebab,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,bdEPoGjtW5dfH3Jd9so9,Le Petit Creux,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,bf4mp3dKL3YyXvQiuf60,Chez Coco Kebab,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,bhA6WhhWOrkafliylP3Z,Le casse croute,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,bjn8mjB2WgjKxe30H9Yr,Babylon,4 Bergheimer Straße,,Heidelberg,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,bmc9nV6DFJMcjKvsFgJT,Bodrum Kebab,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,bpCVfxSrS547Juzj0dc5,Amphi kebab,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,bpZ2bm9vyOBPpoyXhy39,TandooRight,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,bqlMYZ6vZ6OSaZQhVf82,Soleil d’or kebab,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,braKGfZrlBjnqtdDfpVq,Le Mega Food,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,brcGSz64ZGb96xk0ZHRp,Snack Bodrum,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,btf6dhLqRCtfQncM3MB9,Adana kebab,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,c2yABngco9ywY33xPW9t,Caennais’s Keb,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,c4RmUBpYKGkN8t5kMu7H,Bât 598 - Restaurant CESFO Paris-Saclay,Rue André Rivière,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,c4gsmGqpLU7RhOEYFjVf,Los Brothers,73 Rue Saint-Denis,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,c77xRGUaQcTZnC6MeLzQ,L'africaine,2 ter Rue Claude Blondeau,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,c9EA086qBzwFxiEaxwjO,Ceylan kebab,,,saint-chamond,France,NO_ADDRESS,Pas d'adresse
+restaurants,cBFBtXugnca7LxGL3cn0,Au soleil d’Istanbul,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,cC8g8G36HVjalZ2XjuAf,Izmir Kebab,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,cCL7XSQWLzD22jHSpcL5,Kebab d’or,,,saint-etienne,France,NO_ADDRESS,Pas d'adresse
+restaurants,cGXg8vF7fIZy7Byei0ce,Alladin Grill,8 Hoffmeisterstraße,,Balve,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,cHWprPMuuUdNFEC38jyq,Sultan of kebab,,,blois,France,NO_ADDRESS,Pas d'adresse
+restaurants,cI5hvWdlGuuccddBEcOS,Dixy Chicken,188 Old Road West,,Gravesend,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,cI9dsRNVlQ61LMPsYZ7j,Grill 30,30 Ochshäuser Straße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,cJXRad0NA2JmCPIgNox0,L’ile au kebab,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,cP4H1OuKCZaPJKPZKi8a,Bosphorus,,,tourcoing,France,NO_ADDRESS,Pas d'adresse
+restaurants,cU0tcWkwdKsNSA8dYNe9,Régalez-vous,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,cY6VBnINadc0OYOq9kE9,O 2013,,,thionville,France,NO_ADDRESS,Pas d'adresse
+restaurants,cYsEQj0J4gOJE9X11r2A,FOOD BROTHER,15 Graf-von-Galen-Ring,,Hagen,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,ca3SIc1HRT8DxdC3o5QG,Chez Data Kebab,,,calais,France,NO_ADDRESS,Pas d'adresse
+restaurants,cahD8Ik6fdzvpujm9JtN,Kebab Libanais,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,cbJskGq5u6rh0g5ntYON,Point Chicken,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,cd8kW2zNC0iQFdEYN54A,Antalya Kebab,3 Am Stadtgraben,,Markdorf,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,ceAwQs05oIq8x79GK9yC,Le four pizzeria,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,cfboMRWUZwaQyALR6puK,Opti Creux,,,vannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,cfhxPcTgp8RZTOURPJbo,La Paneterie,,,le-grau-du-roi,France,NO_ADDRESS,Pas d'adresse
+restaurants,cloc4ZVHX0fA8jTX7b52,Hot Döner,12 Wilhelm-Leuschner-Straße,,Worms,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,cmIH8SAUEWUDAVZC4w6u,Chicken Queen,7 Place de l'Éperon,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,cmKJHD7xIXcEF1i8VW8T,Antalya Kebab,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,co48F98nmUJeFhOIqC0g,Boca Dios,214 Boulevard Henri Barbusse,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,crWVALy0sNCOqPYiuE0v,OFF THE HOOK - Fish and Chips,11-14 Madeira Drive,,Brighton,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,crtRw2pKuWFEvqxRpA4y,Paradise sushi,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,csDEtJ3m1QJlTsfXzbh6,La Cappadoce,,,blois,France,NO_ADDRESS,Pas d'adresse
+restaurants,cvslSQZaelKdO18K0Ykm,efes,309 North End Road,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,cxxsbYtwl49T4wdxgm4p,Kebabhaus Mels,15 Kirchstrasse,,Mels,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,czD40Hf8vXwVls39fnPQ,Chicken Box,35 bis Cours de la Marne,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,czgV1WMv3dyoqxZLJpz6,3 Maisons Kebab,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,d0rYHOGXIJpevY0cXNGG,Istanbul Ayasofia,114 Viale Monza,,Milano,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,d5FZwkHF7hW7kyylPMpF,Kebab 38 deux,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,d6HSB9DIxm72tFs6ldVa,Le bull’s,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,d7oQESjQDRiqyrMI06Gi,Butcher Square,31 Avenue du Pont Royal,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,d9ARHFrr7EAasQRqyOVq,Le Roi Kebab,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,d9hI8Udz5Kfi8V3PXxJW,Turkish Doner Kebab,4 Old Dover Road,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,dD4DefTcijOvjSsCgQCr,Marmara,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,dFMEdfo10ZbZLclIELII,Sidi Rached,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,dL2Tu7Hc9A5dA8h5mqOL,Bocateria Snack Mediterraneo,,,saint-chamond,France,NO_ADDRESS,Pas d'adresse
+restaurants,dLmWWBWNfZ9a9iBErZwO,Adana Kebap,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,dQK4mMgDBeKP0fQUnX78,Uzbek-ish,91 Bahnhofstraße,,Fellbach,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,dSHShtGcn09njBgyt2se,Best Eat,10 Cours de la Marne,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,dSNoTkkbxm6HHUaKgrZG,Little Pause,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,dTDZSk3mFjXBrhvmE6k5,Meal Saveurs,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,dTL2GgZcblykm1Ch9oDl,Pizzdelice,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,dWGla4XpfBJh1xEIpfRy,Niefern Döner,72 Hauptstraße,,Niefern-Öschelbronn,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,dZ5qrlvBIq52vNcTCv9x,Ali baba kebab,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,da6ywqTYdN32kvs8EPue,La Corniche,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,dd3rEt2XVqgSruck4etI,Efes,,,macon,France,NO_ADDRESS,Pas d'adresse
+restaurants,dfIlw3WKRPSpNpVtp5yC,Turkuaz,,,annemasse,France,NO_ADDRESS,Pas d'adresse
+restaurants,dfUEaNrMEktYmsjq9jNB,O chikka,,,melun,France,NO_ADDRESS,Pas d'adresse
+restaurants,dgNRd3Q2yxtbvUnHz2vP,Morak,12 Saaruferstraße,,Saarbrücken,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,diWpGe1WwHpkYQx6i5yY,Mix Food,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,dkFBGqXHvoOSXn4Jx1Ix,Cosmopolitan Café,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,dkkF4FkVsERfKc7R0yub,Le Paloma,7 Rue Grille,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,dkwgejniYSn9s8bmQMIo,Chick Atlas,,,pau,France,NO_ADDRESS,Pas d'adresse
+restaurants,dlgyMZIKDSHTeRc2YzAT,Weinstadt Imbiss,27/1 Bahnhofstraße,,Weinstadt,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,dwy46PGEVXufbOKOIshZ,L’Atelier sur la Braise,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,e11TH1vdezvUXhV84TG9,Frituur ‘t Patatje,21 Weggevoerdenstraat,,Poperinge,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,e1s2PYcdN8q5JQuH3bkW,3h's Burger & Chicken,1-9 Koblenzer Straße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,e21NGIfeuq6uA0kqvK5q,Chamas Tacos ® et Chamas Burger ® Amiens,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,e4gbrUP6EbuaROMsYT5u,Regal kebab,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,e8z92tb03vg9b4BVsMQG,Happy Food,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,e9vaI1IoPg9fa6QTKxni,Mak DeaL’s,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,eB0D51kn2iGnDTGveU79,Sharazade,,,blois,France,NO_ADDRESS,Pas d'adresse
+restaurants,eDdgsqkSicIp7fQRWTp3,Snack 42,,,saint-etienne,France,NO_ADDRESS,Pas d'adresse
+restaurants,eHfcErHzrsIP9jp8sd3K,Mijan,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,ePD7tD6MTs8u9vmBfR56,Adoni’s,,,cannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,eT6NpX9xhpaENF4uzGud,Mak kebab,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,eTidTmeMwGfujYnuCpVA,Good et Saveur,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,eUaJdYiZNFv7qyqDizsA,Schnitzery,28 Am Hof,,Bonn,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,eWg86xWHQjGXXoOJ2Gil,Millenium Kebab,,,narbonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,ebMNno2mY0E2254hFBi4,Au Petit Resto,,,valenciennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,ebnq7ac4BiAjDaUN5RpN,Snack Liban Vert,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,ecYgl2u6XPvtC8wGrNwS,Presto pizza,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,edE11qkpj0ARIZkK9qBK,Restaurant Capadoce,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,edmFyw0Vb5Od50zXKTWM,Cheap’kebab,,,versailles,France,NO_ADDRESS,Pas d'adresse
+restaurants,edqdFaCMHYlSlO7HVOsR,L’Orientis,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,efKwsEkHXahF9F3MdGGs,Pasha Kebab,,,cholet,France,NO_ADDRESS,Pas d'adresse
+restaurants,efPbu1PD3s9hjrSFkNfe,Alpatraa,9 Berneckstraße,,Schramberg,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,egFgtkn7ltc9JEkupDAV,La Broche Tournante,,,thionville,France,NO_ADDRESS,Pas d'adresse
+restaurants,eibyc4EgDAwo7ySOgd4K,La Panetière de l’Escaut,,,valenciennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,ejKEzmJvBOjykykzZuue,O’FERMIER,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,envsMNrKfNxUEZBMSIuo,Mak’doner,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,epQcwACEOWu6DJKOrJdS,Doner Kebab Pro Inter,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,es9ttoy0wvhH5J9PH1yq,La Corne D’or,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,etw03dIQaJgRpBfacmui,Wanafood,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,ewAXAfhn3gHaHiRIyVz5,L'Atelier Artisan Crêpier,65 Rue de Pologne,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,ewH2YpEi4WNPButWU7Ju,Pazarcik Kebab,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,exRyTiENshzYU8VQrYEq,Food Kebab,114 Rue Pierre Corneille,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,exkdHAmFr2cUi94wBPQf,Le P’tit Creux,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,f1TkjB7gzpfr4r6BwncJ,Trendy Burger,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,f4KVLNSuVlyBxzVpoSiq,Restaurant Maza,3 Ludwigstraße,,Aschaffenburg,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,f6mJbkEWyWSnMBd6Ziug,Kebab cem,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,f75QlvRaM9yWylifE8ZY,Au Relais de Constantinople,,,versailles,France,NO_ADDRESS,Pas d'adresse
+restaurants,f9WZk5q6KaIGenxMskcN,Baraka,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,fB9dr1HGFxY5lHqfBgJe,Aksaray,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,fGHpr4R7Gv6abtZW3npb,Alhambra Kebab,,,valenciennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,fMqQtvMrkCexDtHDeP2G,St Genis Kebab,,,saint-genis-laval,France,NO_ADDRESS,Pas d'adresse
+restaurants,fO1ffqlK1Bs5Ht4cT3GA,Durum Seray,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,fP0DK6DSXS5sYPy855u1,La cappadoce,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,fSBvKcqvzKO7qLPXlTcZ,Yes Kebab Connection,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,fUfEMX7cN3l2Nlfo9NHz,Habib’s,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,fZB28jne1foRWnUtRKHB,Le Summum,,,bourges,France,NO_ADDRESS,Pas d'adresse
+restaurants,fbWOacxgeCqEXQHmDbPu,Le Palais,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,fcQ33QjEFKmJarAhk03c,Le Coinvert,,,meaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,fcr1tiE3XJqAJX269SRT,Chez Ben’s,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,fd1CpbDWpOYweY9n86Rq,Le pacha kebab,,,bourg-en-bresse,France,NO_ADDRESS,Pas d'adresse
+restaurants,fdhmNuX7DawaqnXzJc9i,Instant Kebab,1 Rue de Baldersheim,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,fe4r4iUa0kw0yz0m4Bd8,Snack Kebab Chez Papa,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,fiqTb0hz2OX5CwmhIo17,La Violette,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,fkT0wWH1LFHL8b8SnCFJ,Duran's Kebap Haus,7 Untere Hauptstraße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,fqk5Xg2e5b2nwWmLo2qX,Super Pizza,18 West Street,,Sittingbourne,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,frdzbt5F6wyfkY721KJ5,Sendiana,127 Hammersmith Road,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,fwLdzfCWvhMVxi0oswJs,Kebab les Ponts Jumeau,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,fxns4tvyNneDK3DatOLa,Les Libanais,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,fzmAC2H0c8KGIfc6dBFf,L’imperial Kebab,,,vichy,France,NO_ADDRESS,Pas d'adresse
+restaurants,g9TvQY4M8MwdXi2Y9wMG,Sultan pacha,,,aulnay-sous-bois,France,NO_ADDRESS,Pas d'adresse
+restaurants,gA7UkMauKgV6hNtKw3pM,SARL Pizza Clique,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,gBY38GivMAsaoPWaP3I0,Boomerang,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,gDly4Thdf4m6UWDMJeuz,Sen Express Kebab,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,gFvEJF09IlOK0rGAuoWF,Sud kebab,,,narbonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,gGBzCCzsIfn0rtYNzA5o,Marmara Kebab,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,gJDOPHZtJXK2PZ5WzPky,Pacham kebab,,,saint-etienne,France,NO_ADDRESS,Pas d'adresse
+restaurants,gKyn98xLaPKJpGfyjuVS,Miss Millie's,95 Above Bar Street,,Southampton,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,gOICcwNr77decWrTAaES,Euro kebab,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,gSIm4GztDDzGXlkgryRZ,Desi Karahi,138-140 Stapleton Road,,Bristol,Royaume-Uni,ENRICH_FAILED,Enrichissement impossible
+restaurants,gVKfhNvcFVJZFQmwyNKn,So sweet,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,gYOHrkQ47g2ToIXP56qb,Kanki,,,vichy,France,NO_ADDRESS,Pas d'adresse
+restaurants,gYuZ3meZBgKai9wa34fn,O’swiss,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,gb2pr7aruKWYDEqth3z9,Mondial Kebab,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,gbRq7v0yMHxrjy6iwn4s,Rasna Restaurant Indien,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,gdMWvpfGveCziP8QcAne,Grill Haus,8 Am Propsthof,,Bonn,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,gde0Xno4n4op7YvUT5As,Snack express,53 Avenue du Neuhof,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,gf47wVJATWFFqq8UIYF6,Le finest,,,vaulx-en-velin,France,NO_ADDRESS,Pas d'adresse
+restaurants,gkNPeEfeHMOAYFYkxH2B,Pizza GoGo,5-5a Union Street,,Aldershot,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,gl6PIMhka0MyyMB61fBN,Mitchou la pitchou,,,cannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,gqlSn8AS6jhZHK9EQpd0,Egée kebab,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,gr316PMHtM5Fl9KMqwRO,Tip top burger,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,grS5pADStLnnvs6paIP4,L’Efes,,,calais,France,NO_ADDRESS,Pas d'adresse
+restaurants,gvXS4MhZYJhzoHHCwiaA,Brothers Smash & More,40 Rue de la Tour,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,gvow5cpICDaNTtbWe2Ia,Adana,50 Place des Capucins,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,gx90oEESM6lh0gCNzPep,Anatolie,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,gxhmg8acGhhREfID1Rmd,Som tam thai,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,gyjBFjkH32VNHLrVhaKI,Buon Gusto,111 Via Felice Orrigoni,,Varese,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,gyngBVT4n0TTbX42R7vx,Allo Pizza di Napoli,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,h19m191PUvwJxZuuXQnt,Le Mirage bleu,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,h1SYW7JS3Gkkhk1Ospbe,Bella Regia,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,h1mFDqsRPlOTiEoydKuu,Happy snack,6 Rue du Dr Veyrat,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,h6CrvfgV2zqUCuUyQGgL,Ilyas pizza,,,vichy,France,NO_ADDRESS,Pas d'adresse
+restaurants,h82aZ3mbOkBeFz5XdVLa,Les Arcades,,,aix-en-provence,France,NO_ADDRESS,Pas d'adresse
+restaurants,h9xHsbQ90sdD71PcEuZh,Oz Kebab,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,hDMOpD2n9M4KrLXFosaE,World Burger,,,cannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,hDPzAXduOvUCziG0AWBJ,O Sha,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,hIVGEvD1CZmpexTgga8S,City Döner,35 Kolpingstraße,,Menden (Sauerland),France,ENRICH_FAILED,Enrichissement impossible
+restaurants,hJkOjxy6Kvj9wA8IvTlB,Stop 4 Wings,76 College Road,,Bromley,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,hMMkrP8K5tQ34X3lQXjL,Fior di Pizza,72 Viale dei Platani,,Arese,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,hOJlkYkVJ5QTJH6XPGgY,Maxi Kebab,,,cognac,France,NO_ADDRESS,Pas d'adresse
+restaurants,hPlIMDWINxZcvRqAIU8u,Ithri,,,poitiers,France,NO_ADDRESS,Pas d'adresse
+restaurants,hQHPwBlj6iapYbl8ZZGz,Mana Kria,,,aix-en-provence,France,NO_ADDRESS,Pas d'adresse
+restaurants,hR3t3ighlZDCYMiMoNBC,Restaurant Alaturka,,,vannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,hROHbuu99WQdKISHg4jY,La petite Vitesse,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,hS6DchhoJKsocI72uRBy,Al Charq,,,cannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,hUf3B4R1WRntaXm32Drd,Kebab antalya,,,bourg-en-bresse,France,NO_ADDRESS,Pas d'adresse
+restaurants,hUrkLuE8bnKsx4Apyo3C,Le Doner,,,bourges,France,NO_ADDRESS,Pas d'adresse
+restaurants,hUzajJUVZPFJ3GXuGz8y,Kebab express,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,hVyiLsSewMwyPpU3qTYV,Snack Cappadoce,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,hYf9Ws7bsvJSotrA3FYJ,Sticky's Fried Chicken,20 Obermarkt,,Worms,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,hZBYGD9XMKOzYaejWZvs,Couleurs d’orient,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,hb6Mq6spOTY7aFeauuJz,Restaurant Efès,,,charleville-mezieres,France,NO_ADDRESS,Pas d'adresse
+restaurants,hcDSsbhjQ403vLSXzKqC,Fresh Burritos Lille Béthune,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,hl96UTximrWFlk7doeKB,Mr. Schawarma,28 Wilhelm-Leuschner-Straße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,hlytyPBCapJgIIfy7rYq,Le Tanger,,,dax,France,NO_ADDRESS,Pas d'adresse
+restaurants,hmdf6Ge3XpDSCLZmb1q4,Best Kebab,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,hoDfStGl6iXYh4cvXAyq,Les 3 Frères,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,hoqdEHgMV71J84oOGQyD,Le Petit Bellevue,,,saintes,France,NO_ADDRESS,Pas d'adresse
+restaurants,ht0D9BTO3srH7O2hl9nd,Alanya Restaurant,,,bourg-en-bresse,France,NO_ADDRESS,Pas d'adresse
+restaurants,huA7PLVipH7CEEqaNhLZ,Carthage Kebab,,,poitiers,France,NO_ADDRESS,Pas d'adresse
+restaurants,hxWt4ryuC5DHzTTdtF2q,Khebab Tess,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,i1UGC4bnugqltHHqs7R0,Au best of kebab,,,bourges,France,NO_ADDRESS,Pas d'adresse
+restaurants,i3rjm6nZf9ExoJMnr6ar,Bocadillos,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,i5Ywr2JvIy0ZqnkMcu1i,Oasis,,,niort,France,NO_ADDRESS,Pas d'adresse
+restaurants,i6NGSvH5JsTe9ER0PpL2,Cyber kebab,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,i6aMjTKShtBGjOxoZSFz,Coco kebab,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,iDusKfzvzCXLm2ivPL6b,La boulange,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,iEnOCZoCtvy8roygvIeg,MINT,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,iF0JMlfwnXQj8pGBpuoh,Bat’man Kebab,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,iF5gH3KuQee20Iu7iC4n,Kebab,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,iJKVatb2zLwY5nP4QXn2,Celine Kebab,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,iJQqIOg7piGFa7bHL23u,La Sandwicherie Du Lycée,,,sens,France,NO_ADDRESS,Pas d'adresse
+restaurants,iMa3PXsnoMVCUUcrV1le,Kebab sympa snack,,,roanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,iOsBMPnH2imdNtaRNBtL,Kebab du Soleil,,,bourg-en-bresse,France,NO_ADDRESS,Pas d'adresse
+restaurants,iQSXKIPPbYvSMWzylH3s,Gunes kebab,,,annemasse,France,NO_ADDRESS,Pas d'adresse
+restaurants,iSJCTg6oHTvk7Z7gNbMv,Euphrate Restaurant,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,iSWfdTYo2d8OennNnCYz,Grillrestaurant Payitaht,86 Stationsstraat,,Beringen,Belgique,ENRICH_FAILED,Enrichissement impossible
+restaurants,iSp8ldJS3C99IwWTSJNs,My Burger,9 Kappenstraße,,Saarbrücken,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,iTRZAfsLuPZ2HnZlHToS,Le regal du palais,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,iUMreUVQnWIEq62Za2vN,Pizza fresca,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,iV6m37x8KzwDrT3Fm7KL,Mic Mac,,,lourdes,France,NO_ADDRESS,Pas d'adresse
+restaurants,iVkqjTIrpXa7Pd4qiVBw,Le Baobab Kebab,,,saintes,France,NO_ADDRESS,Pas d'adresse
+restaurants,iX0f7LbBgHrBDocb1GFU,Rapido Kebab,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,iZSVM5xMzrJwq75cl67U,Turkish Kebap-Pizza,2 Via Lazzaro Palazzi,,Milano,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,iavh4cHKJQARKbqetWjy,Marmaris,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,ihyl91Q0vcO5PXzU6VIj,Harran Kebab,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,ii0MYKTaxpuo3OeCBwlh,Le Grillad’Or,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,iiFHAD8DrsHM4BhDZbH1,Dönerium,30 Elisabethenstraße,,Darmstadt,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,ilUmZSxQNoG3uAEU4rAY,Tarana,44-50 High Street,,Lingfield,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,ioEWVN09v9tTjXGdz4hq,Restaurant de l’Europe,,,calais,France,NO_ADDRESS,Pas d'adresse
+restaurants,ip8i7SZVkWqie4mi6zsB,Kebab Chez Tim,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,irO5PfpNQvVFUmF7pvwY,Spice Village Restaurant,121 Upper Tooting Road,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,ivoQ0W3W8Qw709Rkpese,Karadeniz Döner,15 Stengerstraße,,Aschaffenburg,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,ix43fH91fgsq6kmIwug7,Station kebab,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,j6Pu583bWFfccpJbbmQU,Euro doner,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,jBQDq3gfzI1pPditkhmZ,Snack Time,,,bourges,France,NO_ADDRESS,Pas d'adresse
+restaurants,jFKgYZf7ovkzhxKp2Qxh,Istanbul Pizza & Kebap,23 Corso Santo Ignazio da Santhià,,Santhià,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,jJqCR3Sq6oQOykH4eiXb,Snack Hakan,,,thionville,France,NO_ADDRESS,Pas d'adresse
+restaurants,jK73kO3BbK1GsYrhZxdx,GRILL-LAB,138 High Street,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,jL9ihfyfCO5O7ozuOl6y,Nack’s,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,jMayYpwcht5FYnRgc0sf,Bromley Chicken,163 Masons Hill,,Bromley,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,jOaympjcGq6H5abG8nzk,L’Athanor – Pizza Bio,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,jYKKrhGMB7NVl6sqNPOh,Grill Marmara,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,jasoCubw1wqMyl2yh7m1,Miche kebab,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,jeSbaaakAqCCZR4mqceg,Food Adict,33 Avenue du Jura,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,jfCHgFK0ZDyVtsRAVzCQ,Restaurant Galatasaray,,,montlucon,France,NO_ADDRESS,Pas d'adresse
+restaurants,jific0abdJLPc7S3Ikn2,Must Kebab,,,cannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,jnN6ATgqVlyKIWdlt6gd,Métro kebab,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,jnvrSVucusHdJBujwzSU,Ephese,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,joGmjHSUYU9YS0JhpQXT,Coq o pain fast food,,,aurillac,France,NO_ADDRESS,Pas d'adresse
+restaurants,juAvUDa2APvwL9ONdtAy,Bosphore Kebab,,,cannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,juLMlUXNS72QcKKZQsHp,Hot Stuff,28 Christchurch Road,,London,Royaume-Uni,ENRICH_FAILED,Enrichissement impossible
+restaurants,kCFnUiYApVDuVDuG4FhL,Soup and Kebab,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,kIeqdgrlQK9bYB3rbMOu,Schawarma Meister,13 Kaiserstraße,,Lahr/Schwarzwald,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,kJZDcMmO8V3JVQvT9rng,Pitta Istanbul,39 Bevrijdersstraat,,Moerbeke,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,kNsoVUUTqjIE1J1B3bBE,Chamas Tacos ® Mulhouse,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,kP30G5dFoXKm3nVNGOga,Le village indien,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,kQ0P4ibW81XiWoJtcDRY,Le Serpenoise,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,kQXBfBOHmV6m1rMiqIMa,Marmaris kebab,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,kRQ4Zo1BsXO0u7sj2oYC,Chamas Tacos® Reims,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,kS5ArxVWdamkQMK9joTe,Le kebab du bosphore,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,kSn6dfVQjHJS9XV6SiKJ,Restaurant Camlica,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,kUaMbCuRPNBv57uWtsfn,Snack pizza,,,aulnay-sous-bois,France,NO_ADDRESS,Pas d'adresse
+restaurants,kV3K41c4JpOMcM8udM8t,Demi Lune Kebab,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,kVeuIvGRqnhG46xPRe3i,Royal Sandwichs,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,kkYDXUnFuMmXdNkoww2m,Kebap Des Fours A Chaux,,,montlucon,France,NO_ADDRESS,Pas d'adresse
+restaurants,kqy52LvTRmnzmH3MPHuf,Mangal Döner,2 Hohenfelder Straße,,Koblenz,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,kuDNJ8ekRIQsuwGujdQI,Pizza Family,10 Rue de Dijon,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,kx5zM3cd7fhudVijKm7w,Istanbul Kebab 2,,,bron,France,NO_ADDRESS,Pas d'adresse
+restaurants,kySrOu92y5tp8pCE8csP,Gur 2,,,tourcoing,France,NO_ADDRESS,Pas d'adresse
+restaurants,l33KChmxRjfuVp5IkvmY,Moodys Food,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,l3CoeqlNNpqxU5IQbTqY,Le kebab du thabor,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,l3j2uNTonNZU5kTdV48p,Dino Imbiss,37 Bonner Talweg,,Bonn,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,l4cizunfDDYIT3Ei7TL2,Restaurant saray kebab,,,bourg-en-bresse,France,NO_ADDRESS,Pas d'adresse
+restaurants,l65BVpPsH15KRMj5UkWM,Veggi en Grill,32 Belfortstraat,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,l7d5f9ihq6RcQ0rd5ftm,Pizzeria des Alliés,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,lBBPDcYxptGpsVQrdN4X,Vinayaka Restaurant,103 Cours de l'Argonne,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,lBeVVVWqJWzNLp3YnAib,Le Quai Bab d’Aladin,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,lC7p8LL6K26P9wBYNjWx,Döner Yildirim,175 Friedrich-Ebert-Straße,,Wuppertal,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,lCCufQMlmiwgn7xdKO3o,Il Maestro,152 Berger Straße,,Frankfurt am Main,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,lF6tQc2fY7gd1DDsg2lP,Boum Burger,220 Route de Saint-Simon,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,lGV41IypYQ5reUvWmV9T,Chamas Tacos ® Bordeaux,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,lJklCCK6EVbkPEodK94f,Croq’ bozarts,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,lKEGYIrrJUFGE1n3yoUP,Ephèse,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,lL7kmBmzpAHfPfbgUR8f,Au bon appetit,,,givors,France,NO_ADDRESS,Pas d'adresse
+restaurants,lS2l8LP7YGLP6aLwfGFo,Casa di tacos,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,lTrr7nhjdevgxbwWg3uD,Bethune kebab,,,bethune,France,NO_ADDRESS,Pas d'adresse
+restaurants,lVIc8A4amCy9ReM0qgs4,Le méditerranée,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,lW1xZiOihXwvoTmsoI3v,Station resto,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,laVnaM8oUxjVcD7NFQb3,Miss Kebab,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,lbSjvq4XwLrfHVUFfreq,NYEAT,14 Leopold Road,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,lfMJnSDmOo4oR7oM3loC,Restaurant le sultan,,,tourcoing,France,NO_ADDRESS,Pas d'adresse
+restaurants,lhFlPAU9aBHZWs7tNd1k,Plaisir Sucré Salé,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,lj09annl7UTUQjnMKqb9,Royal Délice,,,carcassonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,lk0QC8D8LcbH4DAHKuXZ,Restaurant Le Bosphore,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,lmX8rS0Ly8Vsjy4mk04x,Chez Ludo,,,charleville-mezieres,France,NO_ADDRESS,Pas d'adresse
+restaurants,lnVlesRuTMnNHZDKwusq,Restaurant Kusadas,,,saint-etienne,France,NO_ADDRESS,Pas d'adresse
+restaurants,lqkuv2T02HdAQhH54UqB,Le Zorba,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,lsPPrzngvz4ufyShijEU,Kebab St Sylvestre,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,lswYQFCa8gavJHj1vNY4,L’ardoise,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,lvS2yebCPcTn44S8L7hg,Khartage Kebab,,,melun,France,NO_ADDRESS,Pas d'adresse
+restaurants,lwAd6FNJ1vzp66eiB6TI,Chez Reza,,,poitiers,France,NO_ADDRESS,Pas d'adresse
+restaurants,lwpoOIuAtfelXmxRvwV8,Croc Express 1,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,lxSlbP1ufGSQaUT0uHjh,Kebab Turquoise,,,pau,France,NO_ADDRESS,Pas d'adresse
+restaurants,lzmEUhncZjSIW15T4gaM,Shawarma Stop,21 Tooting High Street,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,m29PMCeIb16jzhv3fPGD,Snack Kebab El Idrysy,,,agde,France,NO_ADDRESS,Pas d'adresse
+restaurants,m2NkUsZJ4HWisckDS2G8,Euro Fast Food,,,charleville-mezieres,France,NO_ADDRESS,Pas d'adresse
+restaurants,m9Clzy7XznBJfZoiNpTV,Millenium,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,mLoaY4nu3GnB8pxSXuDH,Nemrut,,,melun,France,NO_ADDRESS,Pas d'adresse
+restaurants,mWKfJNQwocRok7jHtIBz,Le Meknes,,,saint-quentin,France,NO_ADDRESS,Pas d'adresse
+restaurants,mmRW8TSvhC4h2npLaO00,Aux délices d’Istanbul,,,thionville,France,NO_ADDRESS,Pas d'adresse
+restaurants,mqPL96ByRWPDtCrRJkqK,Lokanta Lounge Kebab,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,mqq4ElUtq5USv7Pvuyx0,Coeur D’orient,,,grande-synthe,France,NO_ADDRESS,Pas d'adresse
+restaurants,muzS7aFFGT93aV27z9kH,Atlas kebab,,,bourges,France,NO_ADDRESS,Pas d'adresse
+restaurants,mz17KDzb7fzxF73xR9S8,Chez Ali Baba,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,mzBo7h4TydNSKVm9GUnU,Thonon kebab,,,thonon-les-bains,France,NO_ADDRESS,Pas d'adresse
+restaurants,mzslmcHbX8yv0GxwX6Lb,L’aparthé,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,n0r0smRhUe02Gc8gfktJ,Snack Anatolie,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,n20ucDhwb1XEYGk2bxPo,Kebab city,,,bron,France,NO_ADDRESS,Pas d'adresse
+restaurants,n5NA80gophPoq2Oula3j,Nanri,3 Rue de Candale,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,n65bEdoYxU1grgEyzWBS,Le shimla,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,nAvIfaNZZwRKTgEwrOkn,Fresh Burritos Grenoble,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,nFm1f4SWMer2IVXPHmwu,Chamas Tacos Montpellier,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,nJLzKJQtArx3ZE84TqAF,Liberty Esperanto,,,le-puy-en-velay,France,NO_ADDRESS,Pas d'adresse
+restaurants,nKdS0yI4kNCrpd40Ltsg,Eclair kebab,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,nO6HmIt0BBWfVgjAz9zC,Le pasha snack,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,nONkV0JonlnPv8ld5bha,Képi Blanc,,,montlucon,France,NO_ADDRESS,Pas d'adresse
+restaurants,nTcEdJPzqaGLNm6RhVyh,Le Mevlana,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,nXiRYZOYMT7b6NvW6P71,Kebab Plage,,,la-grande-motte,France,NO_ADDRESS,Pas d'adresse
+restaurants,nYabW7KpWD0QwaPJEapu,Le Saphir,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,naIMy9gbL2k4F8mZxw5A,Sea Bistro,96 de Smet de Naeyerlaan,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,nh5xM8lipACr7RLhcKUb,Le Pacha d’Istanbul,,,sens,France,NO_ADDRESS,Pas d'adresse
+restaurants,nhGOlyHfUw7JEmY48LlS,Pause Sandwichs,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,nhSNSskNzIYXIe5kVUHn,Ô Capucin'S,60 Place des Capucins,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,nm9tRxgUghd9egzNaBHX,Super Pizza / Chicken land,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,npgtVOCLgmcuCec2d4f6,Crepy Food,4 Place de la République,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,nrUoe8xG1zq4fETHSsmn,Kebab Le cèdre,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,nrcbijGstUI3ZlDFoec9,El Riadh,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,nt10KFSClDiK0OEaYNEO,Lens Kebap,,,lens,France,NO_ADDRESS,Pas d'adresse
+restaurants,nxm1XSrwavS8FBGjHsv0,Kif Kebab,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,nynhOnk0B2dDIoiACUIy,Kebab Mon Désert,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,o2IWD6wwARg6z5dVfekX,Royal Kebab,5 Strada Statale 11 Padana Superiore,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,o3m9f4XkfljmYIINSHem,Le Shalimar,6 Place Saint-Jean,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,o3sd8UK2EACjffiz7fio,L’étoile de Tunis,,,niort,France,NO_ADDRESS,Pas d'adresse
+restaurants,o47WiIBesC34jqhGtW65,Régal kébab,,,saint-fons,France,NO_ADDRESS,Pas d'adresse
+restaurants,o6SN2e60H2lIJUJGGIA0,Taj Mahal,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,o7LBPakfQ8QrPmVSgghU,Alaturkakebab,,,carcassonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,oGDoO1EV1fE20S0kiX2K,Le Milady,,,menton,France,NO_ADDRESS,Pas d'adresse
+restaurants,oGG1zrtr8xwRXIcmMttQ,Blanc Bleu,,,annemasse,France,NO_ADDRESS,Pas d'adresse
+restaurants,oKVwBvfBeDWc45oaCZgP,Planoise Kebab,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,oM8oXb1x686hT3YTNFHV,Les 3 frères,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,oMrcU6JtGH0ZKqTNadvx,Chez Amine,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,oS1FVRYdvLFUvklAXthM,Mangal Kebab,27 Cours de la Libération et du Général de Gaulle,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,oSPmw2zmqRt7H7TCEgCv,Sushi Time’s,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,oX8hwoDflI6iD7dnfBwe,Eclair Kebab II,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,oYUuHy5AD3s5j6LWyELQ,German Doner Kebab,27 George Street,,Croydon,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,oc32NKnZEcdUauTjuKmc,Inesse Kebab,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,of57hB6IlchIiVW8yqbm,Mila’s Kebab,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,ogHk5c2BJJBq7Gae4Gsu,oh!bowls,9 Rue Borde,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,ogOF2vW6izpAhV5RiMoj,Le Bamboo Sushi,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,ohis8ZANl18NACLxBuNd,Urban pizza,,,vaulx-en-velin,France,NO_ADDRESS,Pas d'adresse
+restaurants,oktzLfuNks5sEY4ahgVs,Coq Magic,38 Cours de la Marne,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,on0lv9LQKf5iBUNyp7Xk,Pizza taiba,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,opuL0sqikY0owCLXrLOl,Tandoor,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,orCjtU9s4f9klwUou3eR,Aux 3 fontaines,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,orcsrAS2zFcxt84PwgDW,Crêpes ta folie,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,osQHSMJNvfmx3LAbuO5d,Restaurant Leopol,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,ovPgBHuzz55J6PwCeakh,Le Riad,,,dax,France,NO_ADDRESS,Pas d'adresse
+restaurants,ovz0qT1vsdADThRwmBY6,Planet Kebab,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,ow0qpcFUthovdtzA5Obw,Gur Kebab,,,tourcoing,France,NO_ADDRESS,Pas d'adresse
+restaurants,owWxI6Thdp8gcHJ1a01n,Gokan snack,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,p0VS29BY0xAYbZfSemeO,Meram,,,saint-chamond,France,NO_ADDRESS,Pas d'adresse
+restaurants,p18G1oTSJ5lpluFLvNrN,Aniks Tasty Kitchen,10 Seinestraße,,Raunheim,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,p2ewIIx5XZc62a8pgiAl,Super doner kebab,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,p34F7dsuJaxFlEV5GsZk,Al Derkawi Samih,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,pAdS4UiHOukxA4EvIRWY,Royale Frites,,,calais,France,NO_ADDRESS,Pas d'adresse
+restaurants,pFH9rKduZ86jB99rVwPr,Chicken bawa,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,pFrAKE6yg2FYDpJ1WluJ,Senova – Chez Aziz,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,pFwfhW1DhQJbAXB9Ve86,Cheeken kebab,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,pG9sNKkj5d24uBv47VPR,La Petite Fringale,,,sete,France,NO_ADDRESS,Pas d'adresse
+restaurants,pIbYwc3QfCc5q4qpUUVC,La Luna,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,pRuqoq5Z7xFlN1o0DKlP,Selman Döner & Pizza,58 Kaiser-Wilhelm-Straße,,Ludwigshafen am Rhein,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,pVBmWPerOyvGI6jhDr1K,Sushi day,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,pb3kLci4YjiSB8oGloOz,Anadolu,458 Zwijnaardsesteenweg,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,pfiLyHMjYkb4eyUDvM52,Momo kebab,,,vannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,pgm5Vt1i3XpTMdqCgYdB,Yilmaz,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,phNo8xu51qmmMxgCpkBV,Mister Kebab,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,pipH6a4h8WzHgGhEUq00,Le grand pacha,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,pjTLD97F3gAfGQZ8LswC,Chic’n’food,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,ppN0dV6PCYFxk3AkidIM,K,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,ptBgbBc8QiFtxIqQGgc3,Ali's Kebab,102 Hythe Road,,Ashford,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,q77mn3E6m6bJx2gQx6qB,Jet Kebab,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,qCnF8EA84O1lOrmqqjXS,The Big Taste Cafe,54 Brixton Road,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,qELuT8dPHyA4xu4dR5OM,Le Terre Neuve,363 Boulevard Jean-Jacques Bosc,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,qIJDoo2eQ2MK7VIxCTNJ,El Regal,,,cannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,qKLOfxBTh2RlX1boMIBE,Carnivore Grill,14 Fermin Calbeton kalea,,Eibar,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,qLtT1mvoDtjU7XnTpihu,Snack Selsabile,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,qLtdfVwBtm30ihFPRnIL,33 Carats,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,qN49lYKJGa0cQgRJPsR0,Roanne kebab,,,roanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,qOLJYyOXlUVCJZoON0PE,Space tradition pizza,,,lyon,France,NO_ADDRESS,Pas d'adresse
+restaurants,qPxogQDB5YJJveFwT8hi,Le new delice,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,qQaKtyIpI42UG82cOber,Aux Délices Arméniens,,,cannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,qTNhHASXORKojqmVyGXg,L’Euphrate,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,qbwCNVwTW6oEqO8FwOAL,Abi Kebab,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,qghhAAOHq3oH32ePAWyK,Roma Casdal,,,carcassonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,qil5TA2U6r6GX36pq0e3,Don Doner,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,qkMGGPqwfycWese801Sr,Pizza Mi / Parking de Neptune,Parking de Neptune,,Bourg-Saint-Andéol,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,qlDVstuMWmfE3Kya32vw,Kim long,,,argenteuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,qnmYTNyHWf1SOSZ12CWA,Kebab le clos d’or,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,qo9FvaC25WMtzERk9K9P,Kebap Art,32 Hauptstraße,,Rheinstetten,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,qpgPx1mbUOh9x1oH46iI,Café du Pont Neuf,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,qsoNTV9VgvCwZL2lxZfR,Firat Doner,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,quGVn6yGM7zihitBlOMN,Tout pour le kebab,,,narbonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,quygeScBHPIaWIHqQUdU,48 Lounge,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,qwxVRqqiFD2z7MlMvFF0,Le Confidentiel,6 Rue Robert Estienne,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,r15M2xGvbr6yHErZZo4e,Auxonne Bar,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,r5liLT1y1sBBr2Y7yIB6,Le Constantinople,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,r5vonTnw9hG7jyv81y6C,Ful Kitchen,106 Harkortstraße,,Dortmund,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,r7QLjAWXgTtAT9EQPrnG,Le Figuig,,,poitiers,France,NO_ADDRESS,Pas d'adresse
+restaurants,r9qNARORPTHwKf4uazoB,FOOD BROTHER,1 Lessingstraße,,Hilden,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,rBDb8aJ8AwbVUdgw4X2u,Istanbul Kebab & Pizza,55 Breite Straße,,Saarbrücken,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,rF5io8WSHwJTyeDw2gNB,Torigne kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,rFEvTwROV6r5cax3Ti9Y,Snack Muzo,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,rGKQd0sFlyhyNRfnlVpN,Noë,,,gap,France,NO_ADDRESS,Pas d'adresse
+restaurants,rHHqLRIn6eJ0pFKJvQWy,Ercïyes,,,annemasse,France,NO_ADDRESS,Pas d'adresse
+restaurants,rIxs5oo3ccAfvIrq6WvX,Tok Thaï,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,rL6RUPFAyGHbFMSgrSHw,Euro Star,,,valenciennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,rM2jDObLjQmGM2q2CjpY,Istanbul grill,10 Rue de Tolbiac,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,rMPu4RqeRmaH0eWcJbzs,Chamas Tacos ® Aix,,,aix-en-provence,France,NO_ADDRESS,Pas d'adresse
+restaurants,rNJYiAPonY0gTOiEOjh5,Kebab Yasmine,,,cholet,France,NO_ADDRESS,Pas d'adresse
+restaurants,rPYGSUb77Kfs5wdnH8Ai,Le Régal,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,rSruGaZQ0WJp19KnS56Y,Les kebabs d’anatole,,,narbonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,rUtsNSPhXSCaeguxSsBM,Made in Turkey,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,rWCN5txnR9GxKpaohKM2,La Star,,,selestat,France,NO_ADDRESS,Pas d'adresse
+restaurants,rXFsRJywo4KsyPFdos5Z,Mam Kebab,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,rajd6TcQirzHCMUOTDd2,L’Express,,,bourg-en-bresse,France,NO_ADDRESS,Pas d'adresse
+restaurants,rbYL6MuD4I6xjRg9wuIV,L’Orient express,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,rcF8oSWpZKvcbIzM8nM6,Baba’M,,,blois,France,NO_ADDRESS,Pas d'adresse
+restaurants,rcZ2OMqTsSM5DiIH0WW7,Super pizza,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,rg2rDlNwtIEIPfz3pfvb,Jolie Baguette,5 Kämmererstraße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,rhZFoAnwmnW86MfUi3Qb,Au Falafel,,,cannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,roBje8C9l2XMqYrdqHCM,Le Samos,,,aix-en-provence,France,NO_ADDRESS,Pas d'adresse
+restaurants,rqK0Wc1PAQ8QQLdOVkog,Snooze,64 Rue Sedaine,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,rqzw0dzrxbnVgcPO8YrQ,Resto Folis,,,montpellier,France,NO_ADDRESS,Pas d'adresse
+restaurants,ryR92nIiazMeilwk8Vkj,Sandwicherie du pont royal,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,s0ZDs5EwFRQvk4jGAKI0,Darna,127 Boulevard de Ménilmontant,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,s6Zbvs7yCN0K65XOPjmz,Chez mon Ami,,,niort,France,NO_ADDRESS,Pas d'adresse
+restaurants,s87PmeExQBN45OjRMsJm,Chamas Tacos® Valence – Fontaine,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,sB4qA2vGUAIKzbFZ44oX,Gina’s Traiteur Libanais,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,sBalmPeDF1WOffBWEFmI,Valence kebab,,,valence,France,NO_ADDRESS,Pas d'adresse
+restaurants,sEj5QFQZEjO0hBJ2jlOY,Les jardins d’Albanie,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,sJ8ZJmDhrBJajOTeINyR,Sumac,34 Church Street,,Twickenham,Royaume-Uni,ENRICH_FAILED,Enrichissement impossible
+restaurants,sJrKxjkewP5jdKfq8HJJ,Le Pacha,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,sKwdlv47idWQrgelXNJ9,Cigkoftem,1A Hamstraat,,Roermond,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,sQ1kUBuPm7nZvOwv68rQ,Pizza Cesar,1 Keizervest,,Gent,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,sQex0hAA9yA9bVzwfoBZ,Le Foxy Kebab,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,sQjwZjoZibLwRpWSPgv4,Le bosphore kebab,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,sQosC0jnjOUGdkCjBnwV,Imperial sushi,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,sTOnG0AsEqVmQluSC3cc,Foodbox,3 Rue de la Station,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,sU66La9R1W7Rq9Um43xM,Stan Kebab,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,sVBrpkwSJULVAXH6gQ6V,Chiche Kebab Sandwicherie,,,pau,France,NO_ADDRESS,Pas d'adresse
+restaurants,sWc1ycFRlhH0bXtvoMwg,Sun Burger,,,palavas-les-flots,France,NO_ADDRESS,Pas d'adresse
+restaurants,sdYRBZcXVmTnxnyJGJps,Delice pizza rapido,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,sfuV8hzhY9JxFJKy4Flr,Les délices d’Istanbul,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,srAlDELk51JXZwC3NEJA,La table fleurie,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,surK8UytsieaeHVjW2aj,Kebab duman,,,vannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,swM5TCcx2lshoAXlma3U,Zaki,,,dunkerque,France,NO_ADDRESS,Pas d'adresse
+restaurants,t1saQDjJwI5uGf6z9Hik,Anatolis,,,valenciennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,t8YlsbH6T0NZA0C5KYVo,L’eveil des sens,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,tAPFbP2ShPphsqt8BY0m,Kebab de L’Université,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,tBbVa5QIdeo7tow1LiN0,Kebab-parc,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,tCe9TKJAQ7L8hPb8kI8Q,Le Kebab De Saint Clement,,,macon,France,NO_ADDRESS,Pas d'adresse
+restaurants,tDYtXq6ZL6gPi1BBwGfY,Restaurant Pamukkale,,,thonon-les-bains,France,NO_ADDRESS,Pas d'adresse
+restaurants,tDbKBzkgF5RDKXRdoBVN,Ariane Pizza Kebab,,,strasbourg,France,NO_ADDRESS,Pas d'adresse
+restaurants,tEk9uUjCaLCvFg8Uw3oC,Kebab Elbaraka,,,poitiers,France,NO_ADDRESS,Pas d'adresse
+restaurants,tG4rbRXSvDk1ShqbD4sN,Snack Le Kelya,,,ales,France,NO_ADDRESS,Pas d'adresse
+restaurants,tIHP5VZi9b0izNhxPB9J,Cheesy Mayana Food,,,oullins,France,NO_ADDRESS,Pas d'adresse
+restaurants,tM1k0GAER1Nk1NdDFms9,Le Sympa,,,aix-en-provence,France,NO_ADDRESS,Pas d'adresse
+restaurants,tNSGIGQOc9yH8aDTqVJH,Fresh Burritos Nantes Atlantis,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,tOxwd9BybjpXJcdApx3z,Restaurant Aksaray,,,calais,France,NO_ADDRESS,Pas d'adresse
+restaurants,tQgc0Fb8lOVoK3qgsZrp,Le délice kebab,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,tRJRTKEUlBRKrsp1yfMm,Bat-Mec Kebab,,,grenoble,France,NO_ADDRESS,Pas d'adresse
+restaurants,tUl0eB8B5EInTqJFRits,Brasserie l'Opera,4 Rue Corneille,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,tcpwxyEydILJm7bomtVg,T.O.G Doner & Grill,413 Kingston Road,,Ewell,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,tgSprswoG4xYjEmpszlP,Eray Döner-Pizzeria,347 Kölnstraße,,Bonn,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,th5HPCImYzkn9syYqEz1,L’istanbul,,,poitiers,France,NO_ADDRESS,Pas d'adresse
+restaurants,tjPfF34jF5ADo4RzjzSd,Sully Kebab,,,blois,France,NO_ADDRESS,Pas d'adresse
+restaurants,tk2ccwO5flDJqZZA8LoO,Al Majd,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,tmkiicyWZ51Nb0nQP1CY,Restaurant Konstantina,,,valenciennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,trlcVfirTqn3UuOI1quN,Apla Souvlaki,1 Longford Road,,Bognor Regis,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,tt9vBPFAs1AcW3A5vC86,Aux Délices du Pacha,,,nevers,France,NO_ADDRESS,Pas d'adresse
+restaurants,tuRvdFFmWhdARyRDEXI5,Rest’Orient,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,tzCeNfXnkJfoQ6b4XimY,Arslan Kebab,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,tzcvKhW5c4hZD9FwflLV,Caprice Orientale,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,u2rnmprckHNqY0W5LHf2,Au Délice Express,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,u7A6Fk5lSuKasEwL5jUm,Doner Istanbul Kebap,,,sete,France,NO_ADDRESS,Pas d'adresse
+restaurants,uAFxZAHWIsXUQ3GF7bUp,Chik’N Mixiz,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,uECbNCshyuv9qUcqcQ1z,Marrakesch,3 Fritz-Erler-Straße,,Karlsruhe,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,uHAn8WH8rUKG0POULPee,Antep sofrasi,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,uHpRumxuRNKDUMZVmG6p,Milano's Pizza Fried Chicken,106 Trafalgar Road,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,uKzEVeggOKjabNFAN0QU,Amara Schlemmer Stüble,37 Engelbergerstraße,,Freiburg im Breisgau,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,uMgLkmSM8gAN0Uqp15QI,The wallak food,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,uPqMUMJPeHVIvaJWkHlx,Daar Djerba,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,uRapyNXrsjxDf9Cs5USt,Elf Kebab,,,sens,France,NO_ADDRESS,Pas d'adresse
+restaurants,uSHzRMHioYjakzZHUlhs,Rayan,,,lens,France,NO_ADDRESS,Pas d'adresse
+restaurants,uSYpMqR2LbzxwKhkQWiR,O'Delices,5 Boulevard Gambetta,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,uTmC9jzvZ1NmHN5uMsu0,66 Kebab House,27 Avenue du Recteur Pineau,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,uZfVyQdNBaO4iyfvsoWR,Devran,,,creteil,France,NO_ADDRESS,Pas d'adresse
+restaurants,ufUeBD00y2YyVYXkNDFv,Sultan,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,ufqG1k08QJ5Id7SClZUl,Don Medici,29 Hochstraße,,Korschenbroich,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,uhx3xSwrCrKDLj7yBvim,Steakhouse Buenos,15 Zwembadweg,,Geldrop,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,ukYO4BmBmg03Vdr1LZZh,Subway,84 High Street,,Feltham,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,unpPqy6oQp4z6RcXGY5q,Reims Pizza kebab,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,uoCpVrEj31mR0nB48fVh,Murat kebab,,,aurillac,France,NO_ADDRESS,Pas d'adresse
+restaurants,uokkSMZePke66ocko36O,PSK,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,upkQT0qokk7YuAdOjsh7,Roosters Piri Piri,Wellesley Road,,Croydon,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,uuaJ3cwPvwrnixS08rIX,Le sivas kebab,,,cholet,France,NO_ADDRESS,Pas d'adresse
+restaurants,uvGVNmYLreekN4fJVEsN,Snack Aladin,,,roubaix,France,NO_ADDRESS,Pas d'adresse
+restaurants,v02i2ObSFFuPiuc7EPDj,Restaurant Esan,,,nice,France,NO_ADDRESS,Pas d'adresse
+restaurants,v1ARHvzTvwGthB3SSB68,Doux Frais,,,laval,France,NO_ADDRESS,Pas d'adresse
+restaurants,v1DD5JssMaI80zBCqbdM,Dubai Shawarma,106-108 High Street,,Gillingham,Royaume-Uni,ENRICH_FAILED,Enrichissement impossible
+restaurants,v7UOzsaNzSsTiQqZB0fW,Les délices d’orient,,,vichy,France,NO_ADDRESS,Pas d'adresse
+restaurants,vA4SoJN5zpFQPeydn1O3,Mac Burger,,,montlucon,France,NO_ADDRESS,Pas d'adresse
+restaurants,vD4eDkPY3vbiBGxE8mPw,Best Time,,,versailles,France,NO_ADDRESS,Pas d'adresse
+restaurants,vDLBTPlOx2A9Lf8uMngo,Le tornado,,,vaulx-en-velin,France,NO_ADDRESS,Pas d'adresse
+restaurants,vG1m0ZoUqCmt9P98LCmI,L'Egyptien,48 Cours Lafayette,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,vHPqwPVqr4EtUh6SdLiQ,Le Villars,29 Avenue du Général Leclerc,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,vHy5yyT5MuxB0EjLEkpd,Pacha Kebab,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,vILSUMywFOnJoUje4MR7,Al Wadi,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,vK6BZnCxl23uaM2uqh7B,L’oriental sandwich,,,annecy,France,NO_ADDRESS,Pas d'adresse
+restaurants,vMeM1jF3UypkwYdw2yGn,Noha little india,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,vRXrkIeRlQYw2Fl6VaKK,Saulcy Kebab,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,vSQFC57KkHIYYtdwRyRm,Chick’n bulls,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,vbDyor2hQ3l3EbtYGEjQ,Best kebab,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,vc8Bk8tRInvER8Xg6WGU,Bon Appetit,,,pau,France,NO_ADDRESS,Pas d'adresse
+restaurants,vgv8BqAiPBjbRxWKOIiw,Le Mogador,,,nancy,France,NO_ADDRESS,Pas d'adresse
+restaurants,viZMq6mdyhtruED7PMqN,Pizzeria Sun,6 Victor-Slotosch-Straße,,Frankfurt am Main,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,vifLF7iOafIWW16swAFb,Lexis Alanya,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,vnS6FSHsGu8KijzK5mFY,Viandes a GoGo,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,vpiVWUhkDuoBWRNmO7aG,Five Star Burger,36 Eschborner Landstraße,,Frankfurt am Main,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,vuZAbTLVB4bATJ4spHFx,Capo's Dönerhaus,18 Hauptstraße,,Ebersbach an der Fils,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,vzbjJzaQzS0TiKsLljnz,O Quiet kebab,,,verdun,France,NO_ADDRESS,Pas d'adresse
+restaurants,w0MYQaejlGqonyfx9ZBC,Kebab Cafe,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,w7A6jpg923GSth2ZGp8e,Kebab Sanaa Et Marwan,,,cognac,France,NO_ADDRESS,Pas d'adresse
+restaurants,w9qJkSS2V59sLmjOYbEH,Le Carthage,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,wAYeraPKfscH7RST7SBr,The Good Burger,Tolosa hiribidea,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,wF7l8HM1SRhgO3DR1SgH,Fruit o,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,wFNItQe9akjcQRm1K00p,Bilal bilal,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,wJjL2laVGaCmT38fMwpn,Nazar,,,meaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,wKRxIytdSJazGNWZErXN,Planète Délices,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,wKmqRKjwfDFEyjGfg6Sp,Restaurant Linda,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,wNLI5oOADqBxoQjS9R4g,Pizza Online,,,cannes,France,NO_ADDRESS,Pas d'adresse
+restaurants,wQ1xdpkvc6TzTyZT9xxz,Best Of Burger,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,wZi0155Mbltm0iVTqajA,Fresh Burritos Paris Saint-Lazarre,,,paris,France,NO_ADDRESS,Pas d'adresse
+restaurants,waDEBDntjigXLERmY61q,Chez Nache,,,bordeaux,France,NO_ADDRESS,Pas d'adresse
+restaurants,wbgxBd36GoPWAZEmUTyf,Oriento,6 Rastpfuhl,,Saarbrücken,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,wdtSSrUVWsFJwo2R8Sqy,Le César,,,avignon,France,NO_ADDRESS,Pas d'adresse
+restaurants,wh5VEagfI9bbx2Nwx58V,Restaurant Cagri,,,montreuil,France,NO_ADDRESS,Pas d'adresse
+restaurants,whJ5okCPGR78JByBLvQ3,French pizza,,,versailles,France,NO_ADDRESS,Pas d'adresse
+restaurants,wihIx3Hgqe4tk4s6VTGy,Snack Pamukkale,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,wuJeaf9rD384CHuwHhOR,O’delice,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,wveEfKMR1bfkZeiSr4a3,Blumenhaus,15 Steinenbergstraße,,Nürtingen,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,wxO3L7MTTIUQulx5YPE3,Must,,,ivry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,x10GJkaxwLctCof3ANFN,Les Épices de l'Inde,7 Rue de Mazagran,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,x1LCqYEUDbA2EAbhlZnJ,Best Imbiss,32 Roonstraße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,x1xKFNV9S5CBDISbBDsZ,Damaskus Restaurant (Koblenz Stadtmitte),22-24 Pfuhlgasse,,Koblenz,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,x2TcWoia5YpCzwmevIlT,Afyon Kebab,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,x4wApKLDfHQcVAYjwRJk,Le Safran,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,x52hEYpzBFajvbgOI7JQ,Au brin d’olivier,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,x5PhPC72UhrltqsAe9xv,L’Istanbul,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,x7xciIJgBnk7NGV13xHK,Liberté kebab,,,bron,France,NO_ADDRESS,Pas d'adresse
+restaurants,xEuLT84OHlkce9OIjkDv,Restaurant Gozel,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,xHmuKWUJXxefZOrPapEW,Restaurant Aspendos,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,xIESruKBcz4qM3txlZX4,Universoy,109 Boulevard Descartes,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,xJRhu7kydO3B1wIkXu5Q,Arlequin,,,toulon,France,NO_ADDRESS,Pas d'adresse
+restaurants,xJchg4hIqD2jmmpbW0ZN,Pizz’Eco Kebab,,,roanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,xJj64wfSnaVUtELE5kGn,Orientales Sensations,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,xMfiOhKSILFI1gGqMasb,Flash kebab,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,xPmFjqOneq7BXyPNhokH,Pause-Théâtre,,,dijon,France,NO_ADDRESS,Pas d'adresse
+restaurants,xPuz5DOwf7lvny6z4i0P,Le Pole Café,,,aix-en-provence,France,NO_ADDRESS,Pas d'adresse
+restaurants,xVLCfUaoFaJO2GGQ9m4r,Restaurant Istanbul,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,xVUS2W2Io1jUh7lSI110,Andalous food,,,vitry-sur-seine,France,NO_ADDRESS,Pas d'adresse
+restaurants,xWERLPca29AEBolrA7f5,Metare Kebab,,,saint-etienne,France,NO_ADDRESS,Pas d'adresse
+restaurants,xXCfMyYxNWAHoQK91Gw7,As kebab,,,macon,France,NO_ADDRESS,Pas d'adresse
+restaurants,xbzyV22MGpCbn2Y645We,Healthy Appetite,171 King Street,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,xcCDVkUskNOpo05PhCOq,Fresh Burritos Lille Solférino,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,xf8wWFk1cJdMdev2W7Of,Piz zapping,,,tourcoing,France,NO_ADDRESS,Pas d'adresse
+restaurants,xg9uFdBAwSpE47ZHFh7V,Snack Pizza Lal,,,metz,France,NO_ADDRESS,Pas d'adresse
+restaurants,xhA9Z0Qf57Wh2fmy0uDS,Fillings,Wellesley Road,,Croydon,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,xjfa58NrkceT2DSAhuso,Croc Express 2,,,orleans,France,NO_ADDRESS,Pas d'adresse
+restaurants,xk6yIHGETFwaUbXwCr4D,Au Kumpir,,,colmar,France,NO_ADDRESS,Pas d'adresse
+restaurants,xmryCJmkwDB8yELlUyyQ,Arco steakhouse,119 Rue Saint-Denis,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,xnlJlGuw0okkoHnpB0N6,Le Carera,,,angers,France,NO_ADDRESS,Pas d'adresse
+restaurants,xoFNa0lpKLIsXaQwli3Q,L’Aziza,,,nantes,France,NO_ADDRESS,Pas d'adresse
+restaurants,xsfP26jTCsr9XYB8SihB,Doner kebab de Bale,,,mulhouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,xwthIped3u5VF2cEk0pl,La Médina,,,clermont-ferrand,France,NO_ADDRESS,Pas d'adresse
+restaurants,xyi7UERu1K3yOztPhB58,Favourite Chicken and Ribs,409 Kingston Road,,Ewell,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,xzIjIGPh48hulGQziiTA,CFC,69 Cours de la Marne,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,xziiCn0ObktXQaYRSZEP,Royal Pizza,,,bourg-en-bresse,France,NO_ADDRESS,Pas d'adresse
+restaurants,y2N02UgWVyRqPr3ok2Kz,Cap’ Kebab,,,caen,France,NO_ADDRESS,Pas d'adresse
+restaurants,y2yoAoDZmaWPojSfc3F9,L’etoile de marrakech,,,nevers,France,NO_ADDRESS,Pas d'adresse
+restaurants,y3jUjSUTpfxDZKpt16ev,Kebab Ali Baba,,,le-puy-en-velay,France,NO_ADDRESS,Pas d'adresse
+restaurants,y3yjPoeKrdJvdEe0eciC,Efendi's Kebap Haus,17 Landgraf-Georg-Straße,,Darmstadt,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,y4lLaeEL7op6PmKPqlwb,El Tinglado,4 Calle de San Nicolás,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,y7oXbA7PQCcbJ1Gv5gfE,Restaurant magic kebab,,,thonon-les-bains,France,NO_ADDRESS,Pas d'adresse
+restaurants,y8n6doG7FVq1HkP6wHtw,Yamal AlSham,5 The Boulevard,,London,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,yFrmI81iBL9y3gC34ebx,Snack Emirdag,,,saint-chamond,France,NO_ADDRESS,Pas d'adresse
+restaurants,yFsZfplH1V8eD1hSIGrl,Le Cappadoce,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,yHekRdd15X3r5yBGaCld,BUGGI Döner & Pizza,54 Bugginger Straße,,Freiburg im Breisgau,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,yKZob2FmbJm7wq2ECsvX,Chips Shop,,,narbonne,France,NO_ADDRESS,Pas d'adresse
+restaurants,yLHu49iXGZHZYm3376Jl,Snack Sept Chez Kamel,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,yMjR7ruKVzvpp9D3CR9e,Shalimar,41 Rue de la Capelle,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,yPpsyqFueB7gTpLev5Eu,El Baida,,,tourcoing,France,NO_ADDRESS,Pas d'adresse
+restaurants,yQfxPl4sKaQlzR91u6hX,Naxos,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,yT6AMbVdBiX6kdKm0cKS,Euro Turk Kebab,,,limoges,France,NO_ADDRESS,Pas d'adresse
+restaurants,yU8OmAooOWba8EdkBUEN,Le Maëstro,,,poitiers,France,NO_ADDRESS,Pas d'adresse
+restaurants,ycAxEWQXredskFfFmMEJ,La Diva,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,ydDP1fWSJbpiPVzYr9ky,Kebab Antalya,,,bethune,France,NO_ADDRESS,Pas d'adresse
+restaurants,yi9RDAFq2eOKUoTPFF7a,Au ptit creux,,,vaulx-en-velin,France,NO_ADDRESS,Pas d'adresse
+restaurants,ykZpHMSF3Yb0PF8KYQgX,Pizza Faa,49a Kölner Straße,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,ym62Uu186dK6fhJ15ge0,Oh délice du kebab,,,chalon-sur-saone,France,NO_ADDRESS,Pas d'adresse
+restaurants,yom56U6x7xq8l28i1wO2,Pizza up,,,marseille,France,NO_ADDRESS,Pas d'adresse
+restaurants,ypxiyFkvrQyYTUJZUuio,Bestway tandoori,,,bron,France,NO_ADDRESS,Pas d'adresse
+restaurants,ytDISR1gl7KZ0CqfF1Qi,SUSHI BAR,,,saint-denis,France,NO_ADDRESS,Pas d'adresse
+restaurants,yvuk0hbSnK556lKaKO0i,Parkdeck Arian Grill 2,3 Kaiserstraße,,Saarbrücken,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,ywTSItBUDz1p4vtqiBib,Origine BK,19 Rue du Mirail,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,yygyJmCTUh4hkLpe240a,Topkapi Grill,22 Massenbergstraße,,Bochum,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,z4NHVIyRDvybZsOVXOt8,Pizza Délices 62,,,amiens,France,NO_ADDRESS,Pas d'adresse
+restaurants,zB0bgUuBipqGyAHNUZjb,tat,11 Friedrich-Wilhelm-Platz,,Aachen,Allemagne,ENRICH_FAILED,Enrichissement impossible
+restaurants,zB6ybs3n6Zh8y2bw7ePn,Algerieno,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,zFH9QqgazgnDCcxdtnmX,Ramsgate Fried Chicken,84 Ramsgate Road,,Margate,Royaume-Uni,ENRICH_FAILED,Enrichissement impossible
+restaurants,zFc7cjfkSvQ2FSCqUPQD,Istanbul Barbecue,15 Broad Street,,Teddington,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,zIjoA7iqMHsazh1MFOy6,Timgad,,,lille,France,NO_ADDRESS,Pas d'adresse
+restaurants,zKNTlOGKiu5MFYDIbv1d,Mac Ankara,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,zKcCQ2LGLJxK7AsQYTb9,HFC,66 Cours de Québec,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,zPnd1gsWzVKfSMzIOEO7,Le Regal,,,toulouse,France,NO_ADDRESS,Pas d'adresse
+restaurants,zUDQcJkd2RJQixd0kq0S,Happy Kebab,80 Rue de la Bourgeonnière,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,zWwn5Lggo7aVZr7obQRq,Kebab Burger,,,reims,France,NO_ADDRESS,Pas d'adresse
+restaurants,zbNSJGigRqSabbkk9Ng4,Kayani's,Rue Édouard Vaillant,,,France,ENRICH_FAILED,Enrichissement impossible
+restaurants,zl3q2hQQa8u7MOJoGRt3,Mega Kebab,,,besancon,France,NO_ADDRESS,Pas d'adresse
+restaurants,zmEiiUuFerZGZTigGj8v,Ararat,,,valenciennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,znVMWRqEQNCKlrsdQpEf,Le Narguilé Kebab,,,brest,France,NO_ADDRESS,Pas d'adresse
+restaurants,zosiz3kZ5W8uu5xHwoeE,Flash Kebab,,,villeurbanne,France,NO_ADDRESS,Pas d'adresse
+restaurants,zplCvocamn0niN3YHQMK,Le Miam’s,,,creteil,France,NO_ADDRESS,Pas d'adresse
+restaurants,zzPwG76sdZlUHIDWZOcu,Pronto,89 Stationsstraat,,Menen,Belgique,ENRICH_FAILED,Enrichissement impossible
+restaurants,zzQuJ3cwyrcZg15oytdk,Lorient Couscous – Allo Pizza,,,rennes,France,NO_ADDRESS,Pas d'adresse
+restaurants,zzudlYCIAWvmcaFD7Rjy,Délices Kébab,,,verdun,France,NO_ADDRESS,Pas d'adresse
