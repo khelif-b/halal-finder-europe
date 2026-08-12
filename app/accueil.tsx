@@ -55,6 +55,7 @@ type MenuPrefs = {
   showReligion?: boolean;
   showQuran?: boolean;
   showAds?: boolean;
+  showJeux?: boolean;
 };
 
 type MenuButtonProps = {
@@ -147,6 +148,68 @@ function MenuButton({
   );
 }
 
+type SplitMenuButtonProps = {
+  leftLabel: string;
+  leftIcon?: any;
+  leftOnPress: (event: GestureResponderEvent) => void;
+  rightLabel: string;
+  rightIcon?: any;
+  rightOnPress: (event: GestureResponderEvent) => void;
+  width: number;
+};
+
+function SplitMenuButton({
+  leftLabel,
+  leftIcon,
+  leftOnPress,
+  rightLabel,
+  rightIcon,
+  rightOnPress,
+  width,
+}: SplitMenuButtonProps) {
+  return (
+    <View style={[styles.menuButton, { width, padding: 0 }]}>
+      <View style={styles.splitButtonRow}>
+        <TouchableOpacity
+          style={styles.splitButtonHalf}
+          onPress={leftOnPress}
+          activeOpacity={0.85}
+        >
+          {leftIcon && (
+            <Image source={leftIcon} style={styles.menuIcon} />
+          )}
+          <Text
+            style={styles.buttonText}
+            numberOfLines={2}
+            ellipsizeMode="tail"
+          >
+            {leftLabel}
+          </Text>
+        </TouchableOpacity>
+
+        <View style={styles.splitButtonDivider} />
+
+        <TouchableOpacity
+          style={styles.splitButtonHalf}
+          onPress={rightOnPress}
+          activeOpacity={0.85}
+        >
+          {rightIcon && (
+            <Image source={rightIcon} style={styles.menuIcon} />
+          )}
+          <Text
+            style={[styles.buttonText, styles.splitButtonTextSmall]}
+            numberOfLines={2}
+            ellipsizeMode="tail"
+          >
+            {rightLabel}
+          </Text>
+        </TouchableOpacity>
+      </View>
+    </View>
+  );
+}
+
 export default function Accueil() {
   const router = useRouter();
   const { t, i18n } = useTranslation();
@@ -158,6 +221,7 @@ export default function Accueil() {
   const [showReligion, setShowReligion] = useState<boolean>(true);
   const [showQuran, setShowQuran] = useState<boolean>(true);
   const [showAds, setShowAds] = useState<boolean>(true);
+  const [showJeux, setShowJeux] = useState<boolean>(true);
   const [isAdmin, setIsAdmin] = useState<boolean>(false);
 
   const [userStatus, setUserStatus] = useState<UserStatus>("unknown");
@@ -201,10 +265,14 @@ export default function Accueil() {
             typeof parsed.showQuran === "boolean" ? parsed.showQuran : true
           );
           setShowAds(typeof parsed.showAds === "boolean" ? parsed.showAds : true);
+          setShowJeux(
+            typeof parsed.showJeux === "boolean" ? parsed.showJeux : true
+          );
         } else {
           setShowReligion(true);
           setShowQuran(true);
           setShowAds(true);
+          setShowJeux(true);
         }
 
         if (isAdmin) return;
@@ -295,6 +363,7 @@ export default function Accueil() {
         setShowReligion(true);
         setShowQuran(true);
         setShowAds(true);
+        setShowJeux(true);
         setUserStatus("unknown");
       } finally {
         if (!isAdmin) setUserStatusLoading(false);
@@ -374,6 +443,7 @@ export default function Accueil() {
     APP_VERSION !== "-" &&
     latestStoreVersion !== APP_VERSION;
 
+  // --- BOUTONS "NORMAUX" (grille 2 par ligne) ---
   const menuButtons: Array<{
     key: string;
     label: string;
@@ -415,34 +485,19 @@ export default function Accueil() {
     });
   }
 
-  if (showReligion) {
+  // Jeux : affiché uniquement si showJeux === true
+  if (showJeux) {
     menuButtons.push({
-      key: "religion_dua",
-      label: t("menu.religion_dua"),
-      icon: require("../assets/duas.png"),
-      onPress: () => router.push("/duas/choix-ecole"),
+      key: "jeux",
+      label: "Jeux",
+      subtitle: "Apprendre le Coran",
+      icon: undefined,
+      onPress: () => router.push("/jeux"),
       allowWrap: true,
     });
   }
 
-  if (showAds) {
-    menuButtons.push({
-      key: "pub_coupons",
-      label: t("menu.pub_coupons"),
-      icon: require("../assets/pub.png"),
-      onPress: () => router.push("/publicites"),
-      allowWrap: true,
-    });
-  }
-
-  menuButtons.push({
-    key: "jeux",
-    label: "Jeux",
-    subtitle: "Apprendre le Coran",
-    icon: undefined,
-    onPress: () => router.push("/jeux"),
-    allowWrap: true,
-  });
+  // GPS en DERNIER pour qu'il soit toujours le bouton "seul" si besoin
   menuButtons.push({
     key: "gps_carte",
     label: "Restos+Mosquées sur Carte Map",
@@ -451,10 +506,14 @@ export default function Accueil() {
     allowWrap: true,
     showNewBadge: true,
   });
-  
+
+  // Placeholder si nombre de boutons normaux impair
+  const needPlaceholder = menuButtons.length % 2 === 1;
+
   const horizontalPaddingTotal = 24;
   const buttonWidth = Math.min(220, (screenWidth - horizontalPaddingTotal) / 2);
-    const renderStatusBanner = () => {
+
+  const renderStatusBanner = () => {
     if (userStatusLoading) {
       return (
         <View style={styles.statusBanner}>
@@ -525,7 +584,8 @@ export default function Accueil() {
       >
         <View style={styles.menusBlock}>
           <View style={styles.menuGrid}>
-            {menuButtons.map((btn) => (
+            {/* 2 premières lignes : 4 premiers boutons (Restaurants, Mosquées, Prières, Coran) */}
+            {menuButtons.slice(0, 4).map((btn) => (
               <MenuButton
                 key={btn.key}
                 icon={btn.icon}
@@ -538,6 +598,81 @@ export default function Accueil() {
                 showNewBadge={btn.showNewBadge}
               />
             ))}
+
+            {/* LIGNE SPÉCIALE : Religion + (Pubs | PF et Janazas) */}
+            {showReligion && showAds && (
+              <View style={styles.specialRow}>
+                <MenuButton
+                  key="religion_dua"
+                  label={t("menu.religion_dua")}
+                  icon={require("../assets/duas.png")}
+                  onPress={() => router.push("/duas/choix-ecole")}
+                  allowWrap={true}
+                  width={buttonWidth}
+                />
+
+                <SplitMenuButton
+                  leftLabel="Pubs"
+                  leftIcon={require("../assets/pub.png")}
+                  leftOnPress={() => router.push("/publicites")}
+                  rightLabel="PF et Janazas"
+                  rightIcon={require("../assets/pf.png")}
+                  rightOnPress={() => {
+                    console.log("PF et Janazas pressé");
+                    router.push("/pf");
+                  }}
+                  width={buttonWidth}
+                />
+              </View>
+            )}
+
+            {showReligion && !showAds && (
+              <MenuButton
+                key="religion_dua"
+                label={t("menu.religion_dua")}
+                icon={require("../assets/duas.png")}
+                onPress={() => router.push("/duas/choix-ecole")}
+                allowWrap={true}
+                width={buttonWidth}
+              />
+            )}
+
+            {!showReligion && showAds && (
+              <SplitMenuButton
+                leftLabel="Pubs"
+                leftIcon={require("../assets/pub.png")}
+                leftOnPress={() => router.push("/publicites")}
+                rightLabel="PF et Janazas"
+                rightIcon={require("../assets/pf.png")}
+                rightOnPress={() => {
+                  console.log("PF et Janazas pressé");
+                  router.push("/pf");
+                }}
+                width={buttonWidth}
+              />
+            )}
+
+            {/* Ligne suivante : Jeux + GPS (ou GPS seul si Jeux désactivé) */}
+            {menuButtons.slice(4).map((btn) => (
+              <MenuButton
+                key={btn.key}
+                icon={btn.icon}
+                label={btn.label}
+                subtitle={btn.subtitle}
+                onPress={btn.onPress}
+                allowWrap={btn.allowWrap}
+                width={buttonWidth}
+                iconStyleOverride={btn.iconStyleOverride}
+                showNewBadge={btn.showNewBadge}
+              />
+            ))}
+
+            {/* Placeholder pour garantir un nombre pair de slots (bouton invisible à la fin) */}
+            {needPlaceholder && (
+              <View
+                style={[styles.menuButton, { width: buttonWidth, opacity: 0 }]}
+              />
+            )}
           </View>
         </View>
       </View>
@@ -843,5 +978,33 @@ const styles = StyleSheet.create({
     fontSize: 12,
     fontWeight: "700",
     textAlign: "center",
+  },
+  specialRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    marginHorizontal: 6,
+    marginBottom: 14,
+  },
+  splitButtonRow: {
+    flexDirection: "row",
+    width: "100%",
+    height: "100%",
+  },
+  splitButtonHalf: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+    paddingVertical: 8,
+    paddingHorizontal: 4,
+  },
+  splitButtonDivider: {
+    width: 2,
+    height: "80%",
+    backgroundColor: "#000000",
+    marginHorizontal: 4,
+  },
+  splitButtonTextSmall: {
+    fontSize: 12,
   },
 });

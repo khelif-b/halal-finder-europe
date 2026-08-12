@@ -1,5 +1,4 @@
 // app/duas/pompes-funebres.tsx
-import { Picker } from "@react-native-picker/picker";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import {
   addDoc,
@@ -15,6 +14,7 @@ import React, { useEffect, useMemo, useState } from "react";
 import {
   ActivityIndicator,
   Alert,
+  Modal,
   ScrollView,
   StyleSheet,
   Text,
@@ -84,11 +84,14 @@ type UserDoc = {
 export default function PompesFunebresScreen() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const params = useLocalSearchParams<{ janazaId?: string }>();
+  const params = useLocalSearchParams<{ janazaId?: string; mode?: string }>();
   const { t } = useTranslation();
   const { setAdsEnabled } = useAds();
   const { width: screenWidth } = useWindowDimensions();
   const isTablet = screenWidth >= 768;
+
+  const rawMode = params.mode;
+  const editMosqueOnly = rawMode === "editMosque";
 
   const [janazaId, setJanazaId] = useState<string | null>(
     params.janazaId ? String(params.janazaId) : null
@@ -127,6 +130,8 @@ export default function PompesFunebresScreen() {
   const [allowed, setAllowed] = useState<boolean | null>(null);
   const [currentUserEmail, setCurrentUserEmail] = useState<string | null>(null);
   const [currentUserUid, setCurrentUserUid] = useState<string | null>(null);
+
+  const [mosqueModalVisible, setMosqueModalVisible] = useState(false);
 
   useEffect(() => {
     // pas de pubs sur l'écran PF
@@ -287,6 +292,11 @@ export default function PompesFunebresScreen() {
     });
   }, [mosqueOptions, filterPostcode, filterCity]);
 
+  const selectedMosque = useMemo(
+    () => mosqueOptions.find((m) => m.id === janazaMosqueId) || null,
+    [mosqueOptions, janazaMosqueId]
+  );
+
   const handleSave = async () => {
     if (!allowed) {
       Alert.alert(
@@ -399,6 +409,44 @@ export default function PompesFunebresScreen() {
     }
   };
 
+  const handleSaveMosqueOnly = async () => {
+    if (!allowed || !janazaId || !janazaMosqueId || !currentUserUid) {
+      Alert.alert(
+        t("pompes_funebres.error_title"),
+        "Mosquée invalide ou utilisateur non identifié."
+      );
+      return;
+    }
+
+    setSaving(true);
+    try {
+      const refJanaza = doc(db, "janazas", janazaId);
+      await updateDoc(refJanaza, {
+        mosquee_janaza_id: janazaMosqueId,
+        ownerUid: currentUserUid,
+      });
+
+      Alert.alert(
+        t("pompes_funebres.success_title"),
+        "Mosquée mise à jour.",
+        [
+          {
+            text: "OK",
+            onPress: () => router.back(),
+          },
+        ]
+      );
+    } catch (e) {
+      console.log("Erreur mise à jour mosquée:", e);
+      Alert.alert(
+        t("pompes_funebres.error_title"),
+        "Erreur lors de la mise à jour de la mosquée."
+      );
+    } finally {
+      setSaving(false);
+    }
+  };
+
   if (allowed === null) {
     return (
       <View style={styles.screen}>
@@ -412,6 +460,7 @@ export default function PompesFunebresScreen() {
   }
 
   const isEditMode = !!janazaId;
+  const showOnlyMosque = editMosqueOnly && isEditMode;
 
   return (
     <View
@@ -433,7 +482,9 @@ export default function PompesFunebresScreen() {
           <Text style={styles.headerBackText}>{t("common.back")}</Text>
         </TouchableOpacity>
         <Text style={styles.headerTitle}>
-          {isEditMode
+          {showOnlyMosque
+            ? "Modifier la mosquée"
+            : isEditMode
             ? t("pompes_funebres.edit_mode")
             : t("pompes_funebres.create_mode")}
         </Text>
@@ -445,207 +496,284 @@ export default function PompesFunebresScreen() {
           isTablet && { maxWidth: 720, alignSelf: "center", width: "100%" },
         ]}
       >
-        <Text style={styles.sectionTitle}>
-          {t("pompes_funebres.deceased_info")}
-        </Text>
+        {!showOnlyMosque && (
+          <>
+            <Text style={styles.sectionTitle}>
+              {t("pompes_funebres.deceased_info")}
+            </Text>
 
-        <TextInput
-          style={styles.input}
-          placeholder="Nom du défunt"
-          value={lastName}
-          onChangeText={setLastName}
-        />
-        <TextInput
-          style={styles.input}
-          placeholder="Prénom du défunt"
-          value={firstName}
-          onChangeText={setFirstName}
-        />
-        <TextInput
-          style={styles.input}
-          placeholder="Âge"
-          value={age}
-          onChangeText={setAge}
-          keyboardType="numeric"
-        />
-        <TextInput
-          style={styles.input}
-          placeholder="Nom du père"
-          value={fatherName}
-          onChangeText={setFatherName}
-        />
-        <TextInput
-          style={styles.input}
-          placeholder="Lieu du décès"
-          value={deathPlace}
-          onChangeText={setDeathPlace}
-        />
-        <TextInput
-          style={styles.input}
-          placeholder="Date du décès (JJ/MM/AAAA)"
-          value={deathDate}
-          onChangeText={setDeathDate}
-        />
+            <TextInput
+              style={styles.input}
+              placeholder="Nom du défunt"
+              value={lastName}
+              onChangeText={setLastName}
+            />
+            <TextInput
+              style={styles.input}
+              placeholder="Prénom du défunt"
+              value={firstName}
+              onChangeText={setFirstName}
+            />
+            <TextInput
+              style={styles.input}
+              placeholder="Âge"
+              value={age}
+              onChangeText={setAge}
+              keyboardType="numeric"
+            />
+            <TextInput
+              style={styles.input}
+              placeholder="Nom du père"
+              value={fatherName}
+              onChangeText={setFatherName}
+            />
+            <TextInput
+              style={styles.input}
+              placeholder="Lieu du décès"
+              value={deathPlace}
+              onChangeText={setDeathPlace}
+            />
+            <TextInput
+              style={styles.input}
+              placeholder="Date du décès (JJ/MM/AAAA)"
+              value={deathDate}
+              onChangeText={setDeathDate}
+            />
 
-        {/* Pompe Funèbre */}
-        <Text style={styles.sectionTitle}>
-          Pompe Funèbre
-        </Text>
-        <TextInput
-          style={styles.input}
-          placeholder="Nom des Pompes Funèbres"
-          value={pfName}
-          onChangeText={setPfName}
-        />
-        <TextInput
-          style={styles.input}
-          placeholder="Adresse des Pompes Funèbres"
-          value={pfAddress}
-          onChangeText={setPfAddress}
-        />
-        <TextInput
-          style={styles.input}
-          placeholder="Code postal des Pompes Funèbres"
-          value={pfPostcode}
-          onChangeText={setPfPostcode}
-          keyboardType="numeric"
-        />
-        <TextInput
-          style={styles.input}
-          placeholder="Ville des Pompes Funèbres"
-          value={pfCity}
-          onChangeText={setPfCity}
-        />
-        <TextInput
-          style={styles.input}
-          placeholder="Téléphone des Pompes Funèbres"
-          value={pfPhone}
-          onChangeText={setPfPhone}
-          keyboardType="phone-pad"
-        />
-        <TextInput
-          style={styles.input}
-          placeholder="Nom du contact"
-          value={pfContactName}
-          onChangeText={setPfContactName}
-        />
+            {/* Pompe Funèbre */}
+            <Text style={styles.sectionTitle}>Pompe Funèbre</Text>
+            <TextInput
+              style={styles.input}
+              placeholder="Nom des Pompes Funèbres"
+              value={pfName}
+              onChangeText={setPfName}
+            />
+            <TextInput
+              style={styles.input}
+              placeholder="Adresse des Pompes Funèbres"
+              value={pfAddress}
+              onChangeText={setPfAddress}
+            />
+            <TextInput
+              style={styles.input}
+              placeholder="Code postal des Pompes Funèbres"
+              value={pfPostcode}
+              onChangeText={setPfPostcode}
+              keyboardType="numeric"
+            />
+            <TextInput
+              style={styles.input}
+              placeholder="Ville des Pompes Funèbres"
+              value={pfCity}
+              onChangeText={setPfCity}
+            />
+            <TextInput
+              style={styles.input}
+              placeholder="Téléphone des Pompes Funèbres"
+              value={pfPhone}
+              onChangeText={setPfPhone}
+              keyboardType="phone-pad"
+            />
+            <TextInput
+              style={styles.input}
+              placeholder="Nom du contact"
+              value={pfContactName}
+              onChangeText={setPfContactName}
+            />
 
-        <Text style={styles.sectionTitle}>
-          {t("pompes_funebres.funeral_home_title")}
-        </Text>
-        <TextInput
-          style={styles.input}
-          placeholder={t("pompes_funebres.funeral_home_name")}
-          value={funerariumName}
-          onChangeText={setFunerariumName}
-        />
-        <TextInput
-          style={styles.input}
-          placeholder={t("pompes_funebres.funeral_home_address")}
-          value={funerariumAddress}
-          onChangeText={setFunerariumAddress}
-        />
+            <Text style={styles.sectionTitle}>
+              {t("pompes_funebres.funeral_home_title")}
+            </Text>
+            <TextInput
+              style={styles.input}
+              placeholder={t("pompes_funebres.funeral_home_name")}
+              value={funerariumName}
+              onChangeText={setFunerariumName}
+            />
+            <TextInput
+              style={styles.input}
+              placeholder={t("pompes_funebres.funeral_home_address")}
+              value={funerariumAddress}
+              onChangeText={setFunerariumAddress}
+            />
 
-        <Text style={styles.sectionTitle}>
-          {t("pompes_funebres.washing_info")}
-        </Text>
-        <TextInput
-          style={styles.input}
-          placeholder={t("pompes_funebres.washing_location_placeholder")}
-          value={washingPlace}
-          onChangeText={setWashingPlace}
-        />
-        <TextInput
-          style={styles.input}
-          placeholder={t("pompes_funebres.washing_date_placeholder")}
-          value={washingDate}
-          onChangeText={setWashingDate}
-        />
+            <Text style={styles.sectionTitle}>
+              {t("pompes_funebres.washing_info")}
+            </Text>
+            <TextInput
+              style={styles.input}
+              placeholder={t("pompes_funebres.washing_location_placeholder")}
+              value={washingPlace}
+              onChangeText={setWashingPlace}
+            />
+            <TextInput
+              style={styles.input}
+              placeholder={t("pompes_funebres.washing_date_placeholder")}
+              value={washingDate}
+              onChangeText={setWashingDate}
+            />
 
-        <Text style={styles.sectionTitle}>
-          {t("pompes_funebres.janaza_info")}
-        </Text>
-        <Text style={styles.label}>
-          {t("pompes_funebres.filter_mosques_label")}
-        </Text>
-        <View style={styles.filterRow}>
-          <TextInput
-            style={[styles.input, styles.filterInput]}
-            placeholder={t("pompes_funebres.mosque_postal_code")}
-            value={filterPostcode}
-            onChangeText={setFilterPostcode}
-            keyboardType="numeric"
-          />
-          <TextInput
-            style={[styles.input, styles.filterInput]}
-            placeholder={t("pompes_funebres.mosque_city")}
-            value={filterCity}
-            onChangeText={setFilterCity}
-          />
-        </View>
-
-        {loadingMosques ? (
-          <ActivityIndicator size="small" color="#4E342E" />
-        ) : (
-          <View style={styles.pickerContainer}>
-            <Picker
-              selectedValue={janazaMosqueId}
-              onValueChange={(itemValue) => setJanazaMosqueId(itemValue)}
-            >
-              <Picker.Item
-                label={t("pompes_funebres.mosque_name_placeholder")}
-                value={null}
-              />
-              {filteredMosques.map((m) => (
-                <Picker.Item
-                  key={m.id}
-                  label={`${m.name} - ${m.city || ""} (${m.postcode || ""})`}
-                  value={m.id}
-                />
-              ))}
-            </Picker>
-          </View>
+            <Text style={styles.sectionTitle}>
+              {t("pompes_funebres.janaza_info")}
+            </Text>
+          </>
         )}
 
-        <TextInput
-          style={styles.input}
-          placeholder={t("pompes_funebres.janaza_date_placeholder")}
-          value={janazaDate}
-          onChangeText={setJanazaDate}
-        />
-        <TextInput
-          style={styles.input}
-          placeholder={t("pompes_funebres.janaza_time_placeholder")}
-          value={janazaTime}
-          onChangeText={setJanazaTime}
-        />
-
-        <Text style={styles.sectionTitle}>
-          {t("pompes_funebres.burial_info")}
+        {/* Affichage mosquée sélectionnée + bouton modifier */}
+        <Text style={styles.label}>
+          Mosquée sélectionnée :
         </Text>
-        <TextInput
-          style={styles.input}
-          placeholder={t("pompes_funebres.burial_place")}
-          value={burialPlace}
-          onChangeText={setBurialPlace}
-        />
-
-        <TouchableOpacity
-          style={styles.saveButton}
-          onPress={handleSave}
-          disabled={saving}
-        >
-          {saving ? (
-            <ActivityIndicator size="small" color="#FFFDE7" />
-          ) : (
-            <Text style={styles.saveButtonText}>
-              {isEditMode
-                ? t("pompes_funebres.update")
-                : t("pompes_funebres.submit")}
+        <View style={styles.selectedMosqueRow}>
+          <Text style={styles.selectedMosqueText}>
+            {selectedMosque
+              ? `${selectedMosque.name} - ${selectedMosque.city || ""} (${selectedMosque.postcode || ""})`
+              : "Aucune mosquée sélectionnée"}
+          </Text>
+          <TouchableOpacity
+            style={styles.changeMosqueBtn}
+            onPress={() => setMosqueModalVisible(true)}
+          >
+            <Text style={styles.changeMosqueText}>
+              {selectedMosque ? "Modifier" : "Choisir"}
             </Text>
-          )}
-        </TouchableOpacity>
+          </TouchableOpacity>
+        </View>
+
+        {!showOnlyMosque && (
+          <>
+            <TextInput
+              style={styles.input}
+              placeholder={t("pompes_funebres.janaza_date_placeholder")}
+              value={janazaDate}
+              onChangeText={setJanazaDate}
+            />
+            <TextInput
+              style={styles.input}
+              placeholder={t("pompes_funebres.janaza_time_placeholder")}
+              value={janazaTime}
+              onChangeText={setJanazaTime}
+            />
+
+            <Text style={styles.sectionTitle}>
+              {t("pompes_funebres.burial_info")}
+            </Text>
+            <TextInput
+              style={styles.input}
+              placeholder={t("pompes_funebres.burial_place")}
+              value={burialPlace}
+              onChangeText={setBurialPlace}
+            />
+          </>
+        )}
+
+        {showOnlyMosque ? (
+          <TouchableOpacity
+            style={styles.saveButton}
+            onPress={handleSaveMosqueOnly}
+            disabled={saving}
+          >
+            {saving ? (
+              <ActivityIndicator size="small" color="#FFFDE7" />
+            ) : (
+              <Text style={styles.saveButtonText}>Enregistrer la mosquée</Text>
+            )}
+          </TouchableOpacity>
+        ) : (
+          <TouchableOpacity
+            style={styles.saveButton}
+            onPress={handleSave}
+            disabled={saving}
+          >
+            {saving ? (
+              <ActivityIndicator size="small" color="#FFFDE7" />
+            ) : (
+              <Text style={styles.saveButtonText}>
+                {isEditMode
+                  ? t("pompes_funebres.update")
+                  : t("pompes_funebres.submit")}
+              </Text>
+            )}
+          </TouchableOpacity>
+        )}
       </ScrollView>
+
+      {/* MODAL DE CHOIX DE MOSQUÉE */}
+      <Modal
+        visible={mosqueModalVisible}
+        animationType="slide"
+        transparent={true}
+        onRequestClose={() => setMosqueModalVisible(false)}
+      >
+        <View style={styles.modalOverlay}>
+          <View style={styles.modalContainer}>
+            <Text style={styles.modalTitle}>Choisir la mosquée</Text>
+
+            <View style={styles.filterRow}>
+              <TextInput
+                style={[styles.input, styles.filterInput]}
+                placeholder={t("pompes_funebres.mosque_postal_code")}
+                value={filterPostcode}
+                onChangeText={setFilterPostcode}
+                keyboardType="numeric"
+              />
+              <TextInput
+                style={[styles.input, styles.filterInput]}
+                placeholder={t("pompes_funebres.mosque_city")}
+                value={filterCity}
+                onChangeText={setFilterCity}
+              />
+            </View>
+
+            {loadingMosques ? (
+              <ActivityIndicator size="small" color="#4E342E" />
+            ) : (
+              <ScrollView style={{ maxHeight: 350 }}>
+                {filteredMosques.map((m) => {
+                  const isSelected = m.id === janazaMosqueId;
+                  return (
+                    <TouchableOpacity
+                      key={m.id}
+                      style={[
+                        styles.mosqueOption,
+                        isSelected && styles.mosqueOptionSelected,
+                      ]}
+                      onPress={() => {
+                        setJanazaMosqueId(m.id);
+                        setMosqueModalVisible(false);
+                      }}
+                    >
+                      <Text
+                        style={[
+                          styles.mosqueOptionText,
+                          isSelected && styles.mosqueOptionTextSelected,
+                        ]}
+                      >
+                        {m.name} - {m.city || ""} ({m.postcode || ""})
+                      </Text>
+                      {isSelected && (
+                        <Text style={styles.mosqueCheck}>✓</Text>
+                      )}
+                    </TouchableOpacity>
+                  );
+                })}
+
+                {filteredMosques.length === 0 && !loadingMosques && (
+                  <Text style={{ textAlign: "center", color: "#333", marginTop: 8 }}>
+                    Aucune mosquée trouvée avec ces filtres.
+                  </Text>
+                )}
+              </ScrollView>
+            )}
+
+            <TouchableOpacity
+              style={[styles.saveButton, { marginTop: 12 }]}
+              onPress={() => setMosqueModalVisible(false)}
+            >
+              <Text style={styles.saveButtonText}>Fermer</Text>
+            </TouchableOpacity>
+          </View>
+        </View>
+      </Modal>
     </View>
   );
 }
@@ -712,11 +840,6 @@ const styles = StyleSheet.create({
     flex: 1,
     marginRight: 6,
   },
-  pickerContainer: {
-    backgroundColor: "#FFFDE7",
-    borderRadius: 8,
-    marginBottom: 8,
-  },
   saveButton: {
     marginTop: 16,
     marginBottom: 24,
@@ -729,5 +852,72 @@ const styles = StyleSheet.create({
     color: "#FFFDE7",
     fontSize: 16,
     fontWeight: "bold",
+  },
+  selectedMosqueRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    marginBottom: 10,
+  },
+  selectedMosqueText: {
+    flex: 1,
+    color: "#FFFDE7",
+    fontSize: 14,
+  },
+  changeMosqueBtn: {
+    marginLeft: 8,
+    backgroundColor: "#FFD700",
+    paddingHorizontal: 10,
+    paddingVertical: 6,
+    borderRadius: 16,
+  },
+  changeMosqueText: {
+    fontSize: 12,
+    fontWeight: "600",
+    color: "#181c24",
+  },
+  // Modal
+  modalOverlay: {
+    flex: 1,
+    backgroundColor: "rgba(0,0,0,0.5)",
+    justifyContent: "center",
+    paddingHorizontal: 16,
+  },
+  modalContainer: {
+    backgroundColor: "#FFFDE7",
+    borderRadius: 16,
+    padding: 12,
+  },
+  modalTitle: {
+    fontSize: 16,
+    fontWeight: "700",
+    color: "#4E342E",
+    marginBottom: 8,
+    textAlign: "center",
+  },
+  mosqueOption: {
+    flexDirection: "row",
+    alignItems: "center",
+    paddingVertical: 8,
+    paddingHorizontal: 6,
+    borderBottomWidth: 1,
+    borderBottomColor: "#eee",
+  },
+  mosqueOptionSelected: {
+    backgroundColor: "#C8E6C9",
+  },
+  mosqueOptionText: {
+    flex: 1,
+    fontSize: 14,
+    color: "#333",
+  },
+  mosqueOptionTextSelected: {
+    fontWeight: "700",
+    color: "#1B5E20",
+  },
+  mosqueCheck: {
+    fontSize: 16,
+    fontWeight: "bold",
+    color: "#1B5E20",
+    marginLeft: 6,
   },
 });

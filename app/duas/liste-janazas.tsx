@@ -49,6 +49,13 @@ function isPfEmail(emailRaw: string | null | undefined): boolean {
   return num >= 1 && num <= 50;
 }
 
+type MosqueOption = {
+  id: string;
+  name: string;
+  city?: string;
+  postcode?: string;
+};
+
 type JanazaItem = {
   id: string;
   nom: string;
@@ -69,6 +76,7 @@ type JanazaItem = {
   date_janaza_iso?: string | null;
   autoDeleteAt?: any | null;
 
+  mosquee_janaza_id?: string | null; // ID de la mosquée
   ownerUid?: string | null; // PROPRIÉTAIRE (uid PF)
 };
 
@@ -89,6 +97,8 @@ export default function ListeJanazasScreen() {
 
   const [filterCp, setFilterCp] = useState("");
   const [filterVille, setFilterVille] = useState("");
+
+  const [mosqueMap, setMosqueMap] = useState<Record<string, MosqueOption>>({});
 
   const isAdmin =
     (userEmail || "").trim().toLowerCase() === ADMIN_EMAIL.toLowerCase();
@@ -125,6 +135,29 @@ export default function ListeJanazasScreen() {
     };
   }, []);
 
+  // Charger les mosquées
+  useEffect(() => {
+    const loadMosques = async () => {
+      try {
+        const snap = await getDocs(collection(db, "mosquees"));
+        const map: Record<string, MosqueOption> = {};
+        snap.forEach((d) => {
+          const data = d.data() as any;
+          map[d.id] = {
+            id: d.id,
+            name: data.name || "Mosquée",
+            city: data.city,
+            postcode: data.postcode,
+          };
+        });
+        setMosqueMap(map);
+      } catch (e) {
+        console.log("Erreur chargement mosquées (liste janazas):", e);
+      }
+    };
+    loadMosques();
+  }, []);
+
   useEffect(() => {
     const fetchJanazas = async () => {
       try {
@@ -150,6 +183,7 @@ export default function ListeJanazasScreen() {
             pf_telephone: d.pf_telephone || null,
             date_janaza_iso: d.date_janaza_iso || null,
             autoDeleteAt: d.autoDeleteAt || null,
+            mosquee_janaza_id: d.mosquee_janaza_id || null,
             ownerUid: d.ownerUid || null, // propriétaire
           });
         });
@@ -188,6 +222,13 @@ export default function ListeJanazasScreen() {
     router.push({
       pathname: "/duas/pompes-funebres",
       params: { janazaId: item.id },
+    });
+  };
+
+  const handleEditMosque = (item: JanazaItem) => {
+    router.push({
+      pathname: "/duas/pompes-funebres",
+      params: { janazaId: item.id, mode: "editMosque" },
     });
   };
 
@@ -326,6 +367,14 @@ export default function ListeJanazasScreen() {
           const editable = canEditItem(item);
           const deletable = canDeleteItem(item);
 
+          // Nom de la mosquée : priorité à mosquee_janaza_id + mosqueMap
+          const mosqueFromId =
+            item.mosquee_janaza_id && mosqueMap[item.mosquee_janaza_id]
+              ? mosqueMap[item.mosquee_janaza_id].name
+              : null;
+
+          const mosqueName = mosqueFromId || item.mosquee_nom || "";
+
           return (
             <View style={styles.card}>
               <Text style={styles.name}>
@@ -376,9 +425,9 @@ export default function ListeJanazasScreen() {
               </Text>
 
               <Text style={styles.line}>
-                {item.mosquee_nom
+                {mosqueName
                   ? t("liste_janazas.janaza_location", {
-                      mosque: item.mosquee_nom,
+                      mosque: mosqueName,
                     })
                   : t("liste_janazas.janaza_location_missing")}
               </Text>
@@ -405,6 +454,15 @@ export default function ListeJanazasScreen() {
                     </Text>
                   ) : null}
                 </View>
+              )}
+
+              {editable && (
+                <TouchableOpacity
+                  style={styles.editMosqueBtn}
+                  onPress={() => handleEditMosque(item)}
+                >
+                  <Text style={styles.editMosqueText}>Modifier mosquée</Text>
+                </TouchableOpacity>
               )}
 
               <View style={styles.buttonsRow}>
@@ -557,5 +615,18 @@ const styles = StyleSheet.create({
     fontWeight: "bold",
     fontSize: 14,
     color: "#181c24",
+  },
+  editMosqueBtn: {
+    marginTop: 6,
+    backgroundColor: "#00796B",
+    paddingVertical: 6,
+    paddingHorizontal: 10,
+    borderRadius: 14,
+    alignSelf: "flex-start",
+  },
+  editMosqueText: {
+    color: "#FFFDE7",
+    fontSize: 12,
+    fontWeight: "600",
   },
 });

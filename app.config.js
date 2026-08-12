@@ -6,7 +6,7 @@ export default {
     slug: "halal-finder-eu",
     scheme: "halalvibe",
 
-    version: "1.3.3",
+    version: "1.3.4",
 
     orientation: "portrait",
     platforms: ["ios", "android", "web"],
@@ -24,7 +24,7 @@ export default {
       supportsTablet: true,
       googleServicesFile: "./GoogleService-Info.plist",
       bundleIdentifier: "com.kbeghri.halalfinder",
-      buildNumber: "35",
+      buildNumber: "36", // incrémenté (35 → 36)
       sound: true,
       infoPlist: {
         NSLocationWhenInUseUsageDescription:
@@ -35,7 +35,7 @@ export default {
 
     android: {
       package: "com.kbeghri.halalfinder.android",
-      versionCode: 52,
+      versionCode: 53, // incrémenté (52 → 53)
       adaptiveIcon: {
         foregroundImage: "./app/logo.jpg",
         backgroundColor: "#FFE082",
@@ -58,7 +58,8 @@ export default {
         projectId: "dad7eb5a-194c-4707-8a1c-a65b67a27a75",
       },
       googleMapsApiKeyIos: process.env.EXPO_PUBLIC_GOOGLE_MAPS_API_KEY,
-      googleMapsApiKeyAndroid: process.env.EXPO_PUBLIC_GOOGLE_MAPS_API_KEY_ANDROID,
+      googleMapsApiKeyAndroid:
+        process.env.EXPO_PUBLIC_GOOGLE_MAPS_API_KEY_ANDROID,
     },
 
     owner: "khelif",

@@ -26,6 +26,7 @@ type MenuPrefs = {
   showReligion: boolean;
   showQuran: boolean;
   showAds: boolean;
+  showJeux: boolean;
   enableSunni: boolean;
   enableShia: boolean;
 };
@@ -34,6 +35,7 @@ const DEFAULT_PREFS: MenuPrefs = {
   showReligion: true,
   showQuran: true,
   showAds: true,
+  showJeux: true,
   enableSunni: true,
   enableShia: true,
 };
@@ -66,6 +68,10 @@ export default function SettingsScreen() {
               typeof parsed.showAds === "boolean"
                 ? parsed.showAds
                 : DEFAULT_PREFS.showAds,
+            showJeux:
+              typeof parsed.showJeux === "boolean"
+                ? parsed.showJeux
+                : DEFAULT_PREFS.showJeux,
             enableSunni:
               typeof parsed.enableSunni === "boolean"
                 ? parsed.enableSunni
@@ -120,21 +126,18 @@ export default function SettingsScreen() {
   const handleLogout = async () => {
     const isConnected = !!userEmail || isAdmin;
 
-    // Si déjà déconnecté → aller vers l'écran d'entrée
     if (!isConnected) {
       router.replace("/user-signup");
       return;
     }
 
     try {
-      // Déconnexion Firebase (si utilisée pour admin)
       try {
         await signOut(auth);
       } catch (e) {
         console.log("Erreur signOut Firebase (ignorée):", e);
       }
 
-      // Nettoyage complet des infos de session locales
       await AsyncStorage.removeItem(USER_EMAIL_KEY);
       await AsyncStorage.removeItem(USER_ID_KEY);
       await AsyncStorage.removeItem(ADMIN_FLAG_KEY);
@@ -195,15 +198,22 @@ export default function SettingsScreen() {
           </View>
 
           <View style={styles.row}>
-            <Text style={styles.label}>Publicités / Coupons</Text>
+            <Text style={styles.label}>Pubs/PF</Text>
             <Switch
               value={prefs.showAds}
               onValueChange={(v) => updatePrefs({ showAds: v })}
             />
           </View>
+
+          <View style={styles.row}>
+            <Text style={styles.label}>Jeux</Text>
+            <Switch
+              value={prefs.showJeux}
+              onValueChange={(v) => updatePrefs({ showJeux: v })}
+            />
+          </View>
         </View>
 
-        {/* Options Religion / Duas */}
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>Options Religion / Duas</Text>
           <Text style={styles.infoText}>

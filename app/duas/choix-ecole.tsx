@@ -77,8 +77,25 @@ export default function DuasSchoolChoiceScreen() {
   if (!enableSunni && !enableShia) {
     return (
       <View style={styles.screen}>
+        {/* Barre du haut avec bouton Retour */}
         <View
           style={[
+            styles.topBar,
+            { paddingTop: insets.top || 0 },
+          ]}
+        >
+          <View style={styles.backButtonWrapper}>
+            <TouchableOpacity
+              style={styles.backBtnTop}
+              onPress={() => router.back()}
+            >
+              <Text style={styles.backTextTop}>{t("common.back")}</Text>
+            </TouchableOpacity>
+          </View>
+        </View>
+
+        <ScrollView
+          contentContainerStyle={[
             styles.container,
             isTablet && { maxWidth: 700, alignSelf: "center", width: "100%" },
           ]}
@@ -88,23 +105,7 @@ export default function DuasSchoolChoiceScreen() {
             {t("duas_school.paragraph2")}
           </Text>
 
-          <TouchableOpacity
-            style={styles.schoolButton}
-            onPress={() => router.push("/duas/pompes-funebres")}
-          >
-            <Text style={styles.schoolTitle}>
-              {t("duas_school.funeral_services")}
-            </Text>
-          </TouchableOpacity>
-
-          <TouchableOpacity
-            style={styles.schoolButton}
-            onPress={() => router.push("/duas/liste-janazas")}
-          >
-            <Text style={styles.schoolTitle}>
-              {t("duas_school.janaza_list")}
-            </Text>
-          </TouchableOpacity>
+          {/* Pompes funèbres / Liste des janazas supprimés ici */}
 
           <TouchableOpacity
             style={styles.schoolButton}
@@ -117,27 +118,30 @@ export default function DuasSchoolChoiceScreen() {
               {t("duas_school.school_general_desc")}
             </Text>
           </TouchableOpacity>
-        </View>
-
-        <View
-          style={[
-            styles.footer,
-            { bottom: (insets.bottom || 20) + 0 },
-          ]}
-        >
-          <TouchableOpacity
-            style={styles.backBtn}
-            onPress={() => router.back()}
-          >
-            <Text style={styles.backText}>{t("common.back")}</Text>
-          </TouchableOpacity>
-        </View>
+        </ScrollView>
       </View>
     );
   }
 
   return (
     <View style={styles.screen}>
+      {/* Barre du haut avec bouton Retour */}
+      <View
+        style={[
+          styles.topBar,
+          { paddingTop: insets.top || 0 },
+        ]}
+      >
+        <View style={styles.backButtonWrapper}>
+          <TouchableOpacity
+            style={styles.backBtnTop}
+            onPress={() => router.back()}
+          >
+            <Text style={styles.backTextTop}>{t("common.back")}</Text>
+          </TouchableOpacity>
+        </View>
+      </View>
+
       <ScrollView
         contentContainerStyle={[
           styles.container,
@@ -157,23 +161,7 @@ export default function DuasSchoolChoiceScreen() {
 
         <Text style={styles.paragraph}>{t("duas_school.paragraph2")}</Text>
 
-        <TouchableOpacity
-          style={styles.schoolButton}
-          onPress={() => router.push("/duas/pompes-funebres")}
-        >
-          <Text style={styles.schoolTitle}>
-            {t("duas_school.funeral_services")}
-          </Text>
-        </TouchableOpacity>
-
-        <TouchableOpacity
-          style={styles.schoolButton}
-          onPress={() => router.push("/duas/liste-janazas")}
-        >
-          <Text style={styles.schoolTitle}>
-            {t("duas_school.janaza_list")}
-          </Text>
-        </TouchableOpacity>
+        {/* Pompes funèbres / Liste des janazas supprimés ici */}
 
         <TouchableOpacity
           style={styles.schoolButton}
@@ -215,20 +203,6 @@ export default function DuasSchoolChoiceScreen() {
           </TouchableOpacity>
         )}
       </ScrollView>
-
-      <View
-        style={[
-          styles.footer,
-          { bottom: (insets.bottom || 20) + 0 },
-        ]}
-      >
-        <TouchableOpacity
-          style={styles.backBtn}
-          onPress={() => router.back()}
-        >
-          <Text style={styles.backText}>{t("common.back")}</Text>
-        </TouchableOpacity>
-      </View>
     </View>
   );
 }
@@ -238,10 +212,30 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: "rgb(222,241,237)",
   },
+  topBar: {
+    paddingHorizontal: 16,
+    paddingBottom: 8,
+    backgroundColor: "rgb(222,241,237)",
+  },
+  backButtonWrapper: {
+    marginTop: 20, // bouton retour descendu
+  },
+  backBtnTop: {
+    backgroundColor: "#FFD700",
+    paddingVertical: 10,
+    paddingHorizontal: 20,
+    borderRadius: 20,
+    alignSelf: "flex-start",
+  },
+  backTextTop: {
+    fontWeight: "bold",
+    fontSize: 16,
+    color: "#181c24",
+  },
   container: {
     flexGrow: 1,
     paddingHorizontal: 16,
-    paddingTop: 30,
+    paddingTop: 40, // titre descendu
   },
   loadingContainer: {
     flex: 1,

@@ -39,7 +39,7 @@ type AdItem = {
 };
 
 const STORAGE_KEY_LAST_INDEX = "ads:lastIndex";
-const INITIAL_COUNTDOWN = 15;
+const INITIAL_COUNTDOWN = 7;
 
 export default function PublicitesScreen() {
   const router = useRouter();
