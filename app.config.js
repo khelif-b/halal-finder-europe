@@ -1,12 +1,15 @@
 import "dotenv/config";
 
+
 export default {
   expo: {
     name: "Halal Vibe",
     slug: "halal-finder-eu",
     scheme: "halalvibe",
 
-    version: "1.3.5",
+
+    version: "1.3.6",
+
 
     orientation: "portrait",
     platforms: ["ios", "android", "web"],
@@ -20,11 +23,12 @@ export default {
     assetBundlePatterns: ["**/*"],
     jsEngine: "hermes",
 
+
     ios: {
       supportsTablet: true,
       googleServicesFile: "./GoogleService-Info.plist",
       bundleIdentifier: "com.kbeghri.halalfinder",
-      buildNumber: "37", // 36 → 37
+      buildNumber: "38", // 37 → 38
       sound: true,
       infoPlist: {
         NSLocationWhenInUseUsageDescription:
@@ -33,9 +37,10 @@ export default {
       },
     },
 
+
     android: {
       package: "com.kbeghri.halalfinder.android",
-      versionCode: 54, // 53 → 54
+      versionCode: 55, // 54 → 55
       adaptiveIcon: {
         foregroundImage: "./app/logo.jpg",
         backgroundColor: "#FFE082",
@@ -49,9 +54,11 @@ export default {
       },
     },
 
+
     web: {
       favicon: "./app/logo.jpg",
     },
+
 
     extra: {
       eas: {
@@ -62,6 +69,7 @@ export default {
         process.env.EXPO_PUBLIC_GOOGLE_MAPS_API_KEY_ANDROID,
     },
 
+
     owner: "khelif",
     updates: {
       url: "https://u.expo.dev/dad7eb5a-194c-4707-8a1c-a65b67a27a75",
@@ -69,6 +77,7 @@ export default {
     runtimeVersion: {
       policy: "appVersion",
     },
+
 
     plugins: [
       "expo-router",
