@@ -728,11 +728,6 @@ export default function HorairePriereScreen() {
         <View style={{ height: 20 }} />
         <Text style={styles.titre}>{t("prayer.title")}</Text>
 
-        {/* DEBUG marker */}
-        <Text style={{ textAlign: "center", color: "red", fontSize: 10 }}>
-          DEBUG HORAIRES BUILD
-        </Text>
-
         {/* Bouton Activer la localisation */}
         <View style={styles.locationActivatorBlock}>
           <TouchableOpacity
@@ -887,30 +882,21 @@ export default function HorairePriereScreen() {
         </View>
 
 
-        {/* Méthode de calcul - verrouillée ou modifiable */}
+        {/* Méthode de calcul - toujours modifiable */}
         <View style={styles.methodeBlock}>
-          {methodeLocked ? (
-            <>
-              <Text style={styles.methodeLabel}>
-                {t("prayer.method", "Méthode de calcul")} :{" "}
-                <Text style={styles.methodeValue}>{getMethodeLabel(methode)}</Text>
-              </Text>
-              <TouchableOpacity
-                style={styles.changeMethodeBtn}
-                onPress={handleUnlockMethode}
-                activeOpacity={0.7}
-              >
-                <Text style={styles.changeMethodeBtnText}>
-                  {t("prayer.change_method", "Changer la méthode")}
-                </Text>
-              </TouchableOpacity>
-            </>
-          ) : (
-            <Text style={styles.methodeLabel}>
-              {t("prayer.method", "Méthode de calcul")} :{" "}
-              <Text style={styles.methodeValue}>{getMethodeLabel(methode)}</Text>
+          <Text style={styles.methodeLabel}>
+            {t("prayer.method", "Méthode de calcul")} :{" "}
+            <Text style={styles.methodeValue}>{getMethodeLabel(methode)}</Text>
+          </Text>
+          <TouchableOpacity
+            style={styles.changeMethodeBtn}
+            onPress={handleUnlockMethode}
+            activeOpacity={0.7}
+          >
+            <Text style={styles.changeMethodeBtnText}>
+              {t("prayer.change_method", "Changer la méthode")}
             </Text>
-          )}
+          </TouchableOpacity>
         </View>
 
 
