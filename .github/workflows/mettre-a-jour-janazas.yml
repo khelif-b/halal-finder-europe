@@ -1,0 +1,35 @@
+name: Mettre à jour Janazas
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *"
+    - cron: "0 9 * * *"
+    - cron: "0 12 * * *"
+    - cron: "0 15 * * *"
+    - cron: "0 18 * * *"
+    - cron: "0 21 * * *"
+
+jobs:
+  mettre-a-jour:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Installer les dépendances
+        run: npm install
+
+      - name: Créer la clé Firebase
+        run: |
+          mkdir -p sauve-bases
+          echo "${{ secrets.FIREBASE_SERVICE_ACCOUNT }}" > sauve-bases/serviceAccountKey.json
+
+      - name: Mettre à jour les janazas
+        run: node sauve-bases/mettreAJourJanazas.cjs --apply
